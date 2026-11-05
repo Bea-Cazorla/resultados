@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-picos-de-europa-nieve",
- "title": "¿Tiene hoy el parque menos nieve que a comienzos de siglo?",
+ "title": "Does the park have less snow today than at the beginning of the century?",
  "question": null,
- "summary": "Sí, de noviembre a mayo: −14 puntos de índice de nieve en marzo y −13 en noviembre (2020-2024 frente a 2001-2005), sobre todo en los tres macizos.",
- "answer": "En 2020-2024 hay menos nieve que en 2001-2005 de noviembre a mayo. Las mayores diferencias se dan en marzo (de 32 a 18 puntos, −14), en noviembre (de 20 a 7, −13: la nieve llega más tarde) y en febrero (−11).\n\nEn primavera la diferencia es negativa en casi todo el parque (−7,4 puntos de media) y es máxima en los tres macizos, donde se acumula la nieve.",
- "method": "Datos: índice de nieve (NDSI ×100) de MODIS Terra (MOD10A1, 500 m), 2020-2024 frente a 2001-2005. Herramientas MCP: compare_series y download_comparison; 41 segundos de cálculo en Google Earth Engine.\n\nMedia del parque del índice de nieve medio de cada mes en cada periodo; el mapa es la diferencia del índice medio de marzo a mayo entre los dos periodos. Filtros por píxel de MonitorEO: nubes y agua (el de nieve no se aplica al índice de nieve).",
+ "summary": "Yes, from November to May: −14 points of the snow index in March and −13 in November (2020-2024 against 2001-2005), mostly in the three massifs.",
+ "answer": "In 2020-2024 there is less snow than in 2001-2005 from November to May. The biggest differences are in March (from 32 to 18 points, −14), in November (from 20 to 7, −13: the snow arrives later) and in February (−11).\n\nIn spring the difference is negative in almost all the park (−7.4 points on average) and it is largest in the three massifs, where the snow accumulates.",
+ "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2020-2024 against 2001-2005. MCP tools: compare_series and download_comparison; 41 seconds of computation in Google Earth Engine.\n\nMean of the park of the mean snow index of each month in each period; the map is the difference of the mean index from March to May between the two periods. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "REMOTE no tiene variables de nieve, y sus anomalías se calculan respecto a la media de toda la serie. MonitorEO compara dos periodos cualesquiera, mes a mes, y entrega el mapa de la diferencia con los dos periodos como bandas del GeoTIFF."
+   "title": "Compared with REMOTE",
+   "text": "REMOTE has no snow variables, and its anomalies are computed against the mean of the whole series. MonitorEO compares any two periods, month by month, and delivers the map of the difference with the two periods as bands of the GeoTIFF."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«Compara la nieve de cada mes de 2020-2024 con la de 2001-2005 en el Parque Nacional de los Picos de Europa y haz el mapa de la diferencia en primavera.»"
+   "title": "Request to the AI assistant",
+   "text": "«Compare the snow of each month of 2020-2024 with that of 2001-2005 in the Picos de Europa National Park and make the map of the difference in spring.»"
   }
  ],
  "region": {
   "name": "Picos de Europa",
-  "full_name": "Parque Nacional de los Picos de Europa",
-  "designation": "Parque Nacional",
+  "full_name": "Picos de Europa National Park",
+  "designation": "National Park",
   "area_km2": 660,
   "wdpa_id": 71213,
   "bounds": [
@@ -33,14 +33,14 @@
   {
    "variable": "NDSI",
    "sensor": "MODIS",
-   "name": "Índice de Nieve de Diferencia Normalizada",
+   "name": "Normalized Difference Snow Index",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "comparison",
-   "name": "Comparación de periodos"
+   "name": "Comparison of periods"
   }
  ],
  "periods": [
@@ -62,31 +62,31 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Diferencia del índice de nieve de primavera (marzo a mayo), 2020-2024 menos 2001-2005",
-   "caption": "En rojo, menos nieve en 2020-2024 que en 2001-2005.",
+   "title": "Difference of the spring snow index (March to May), 2020-2024 minus 2001-2005",
+   "caption": "In red, less snow in 2020-2024 than in 2001-2005.",
    "tool": "download_comparison",
    "cog": "maps/comparison_NDSI_Modis_mean_2001-01-01_2005-12-31_2020-01-01_2024-12-31.tif",
    "nodata": -9999,
    "bands": [
     {
      "name": "difference",
-     "label": "Diferencia (2020-2024 − 2001-2005)",
+     "label": "Difference (2020-2024 − 2001-2005)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -113,7 +113,7 @@
     },
     {
      "name": "reference",
-     "label": "Referencia (2001-2005)",
+     "label": "Reference period (2001-2005)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -145,7 +145,7 @@
     },
     {
      "name": "other",
-     "label": "Otro periodo (2020-2024)",
+     "label": "Other period (2020-2024)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -226,7 +226,7 @@
    "id": "r2",
    "kind": "chart",
    "chart": "comparison",
-   "title": "Índice de nieve medio de cada mes en 2001-2005 y en 2020-2024",
+   "title": "Mean snow index of each month in 2001-2005 and in 2020-2024",
    "caption": null,
    "tool": "compare_series",
    "csv": "data/comparison_NDSI_Modis_2001-01-01_2005-12-31_2020-01-01_2024-12-31.csv",
@@ -261,30 +261,30 @@
  "files": [
   {
    "path": "maps/comparison_NDSI_Modis_mean_2001-01-01_2005-12-31_2020-01-01_2024-12-31.tif",
-   "title": "Mapa (GeoTIFF): Diferencia del índice de nieve de primavera (marzo a mayo), 2020-2024 menos 2001-2005",
+   "title": "Map (GeoTIFF): Difference of the spring snow index (March to May), 2020-2024 minus 2001-2005",
    "type": "GeoTIFF",
    "bytes": 34696
   },
   {
    "path": "data/comparison_NDSI_Modis_2001-01-01_2005-12-31_2020-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Índice de nieve medio de cada mes en 2001-2005 y en 2020-2024",
+   "title": "Table (CSV): Mean snow index of each month in 2001-2005 and in 2020-2024",
    "type": "CSV",
    "bytes": 2303
   },
   {
    "path": "files/comparison_NDSI_Modis_2001-01-01_2005-12-31_2020-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Índice de nieve medio de cada mes en 2001-2005 y en 2020-2024",
+   "title": "Chart (PNG): Mean snow index of each month in 2001-2005 and in 2020-2024",
    "type": "PNG",
    "bytes": 72404
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

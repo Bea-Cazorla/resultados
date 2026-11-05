@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-sierra-de-las-nieves-sequia",
- "title": "¿Cuánto verdor perdió el parque en la sequía de 2023?",
+ "title": "How much greenness did the park lose in the drought of 2023?",
  "question": null,
- "summary": "Algo menos de verdor en mayo (−0,05) y octubre (−0,06) que en 2018-2021; en verano la pérdida media es pequeña (−0,015) y se localiza en la mitad sur.",
- "answer": "Respecto a 2018-2021, el NDVI medio de 2023 fue menor sobre todo en mayo (−0,05) y en octubre (−0,06). En agosto, con la vegetación en su mínimo anual, apenas hubo diferencia.\n\nEl mapa del verano localiza el descenso: la media del parque baja 0,015, y 111 ha (el 0,5 %) pierden más de 0,1, sobre todo en la mitad sur. Es un efecto moderado y repartido, más que una pérdida intensa en zonas concretas.",
- "method": "Datos: NDVI de Sentinel-2, 2023 frente a 2018-2021. Herramientas MCP: compare_series y download_comparison; 5,5 minutos de cálculo en Google Earth Engine.\n\nMedia del parque del NDVI medio de cada mes en cada periodo; el mapa es la diferencia de la mediana del NDVI de junio a septiembre entre 2023 y 2018-2021, con píxeles de 20 m. Filtros por píxel de MonitorEO: nubes y sombras (Cloud Score+), agua y nieve.",
+ "summary": "Somewhat less greenness in May (−0.05) and October (−0.06) than in 2018-2021; in summer the mean loss is small (−0.015) and lies in the southern half.",
+ "answer": "Compared with 2018-2021, the mean NDVI of 2023 was lower mostly in May (−0.05) and in October (−0.06). In August, with the vegetation at its annual minimum, there was hardly any difference.\n\nThe summer map locates the decrease: the mean of the park falls by 0.015, and 111 ha (0.5 %) lose more than 0.1, mostly in the southern half. It is a moderate and widespread effect, rather than an intense loss in particular areas.",
+ "method": "Data: NDVI of Sentinel-2, 2023 against 2018-2021. MCP tools: compare_series and download_comparison; 5.5 minutes of computation in Google Earth Engine.\n\nMean of the park of the mean NDVI of each month in each period; the map is the difference of the median NDVI from June to September between 2023 and 2018-2021, with 20 m pixels. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow.",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "REMOTE muestra la anomalía de cada fecha respecto a la media de toda la serie, que incluye los propios años secos. MonitorEO compara con el periodo de referencia que se elija (aquí, los años anteriores a la sequía), a 10 o 20 m."
+   "title": "Compared with REMOTE",
+   "text": "REMOTE shows the anomaly of each date against the mean of the whole series, which includes the dry years themselves. MonitorEO compares with the reference period one chooses (here, the years before the drought), at 10 or 20 m."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«Compara el NDVI de Sentinel-2 de 2023 con el de 2018-2021 en el Parque Nacional de la Sierra de las Nieves, mes a mes, y haz el mapa de la diferencia en verano.»"
+   "title": "Request to the AI assistant",
+   "text": "«Compare the Sentinel-2 NDVI of 2023 with that of 2018-2021 in the Sierra de las Nieves National Park, month by month, and make the map of the difference in summer.»"
   }
  ],
  "region": {
   "name": "Sierra de las Nieves",
-  "full_name": "Parque Nacional de la Sierra de las Nieves",
-  "designation": "Parque Nacional",
+  "full_name": "Sierra de las Nieves National Park",
+  "designation": "National Park",
   "area_km2": 230,
   "wdpa_id": 555700945,
   "bounds": [
@@ -33,14 +33,14 @@
   {
    "variable": "NDVI",
    "sensor": "Sentinel-2",
-   "name": "Índice de Vegetación de Diferencia Normalizada",
+   "name": "Normalized Difference Vegetation Index",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "comparison",
-   "name": "Comparación de periodos"
+   "name": "Comparison of periods"
   }
  ],
  "periods": [
@@ -62,31 +62,31 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Diferencia de la mediana del NDVI de junio a septiembre, 2023 menos 2018-2021",
-   "caption": "En marrón, menos verdor en 2023 que en 2018-2021.",
+   "title": "Difference of the median NDVI from June to September, 2023 minus 2018-2021",
+   "caption": "In brown, less greenness in 2023 than in 2018-2021.",
    "tool": "download_comparison",
    "cog": "maps/comparison_NDVI_Sentinel-2_median_2018-01-01_2021-12-31_2023-01-01_2023-12-31.tif",
    "nodata": -9999,
    "bands": [
     {
      "name": "difference",
-     "label": "Diferencia (2023 − 2018-2021)",
+     "label": "Difference (2023 − 2018-2021)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -113,7 +113,7 @@
     },
     {
      "name": "reference",
-     "label": "Referencia (2018-2021)",
+     "label": "Reference period (2018-2021)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -149,7 +149,7 @@
     },
     {
      "name": "other",
-     "label": "Otro periodo (2023)",
+     "label": "Other period (2023)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -232,7 +232,7 @@
    "id": "r2",
    "kind": "chart",
    "chart": "comparison",
-   "title": "NDVI medio de cada mes en 2018-2021 y en 2023",
+   "title": "Mean NDVI of each month in 2018-2021 and in 2023",
    "caption": null,
    "tool": "compare_series",
    "csv": "data/comparison_NDVI_Sentinel-2_2018-01-01_2021-12-31_2023-01-01_2023-12-31.csv",
@@ -264,30 +264,30 @@
  "files": [
   {
    "path": "maps/comparison_NDVI_Sentinel-2_median_2018-01-01_2021-12-31_2023-01-01_2023-12-31.tif",
-   "title": "Mapa (GeoTIFF): Diferencia de la mediana del NDVI de junio a septiembre, 2023 menos 2018-2021",
+   "title": "Map (GeoTIFF): Difference of the median NDVI from June to September, 2023 minus 2018-2021",
    "type": "GeoTIFF",
    "bytes": 7771807
   },
   {
    "path": "data/comparison_NDVI_Sentinel-2_2018-01-01_2021-12-31_2023-01-01_2023-12-31.csv",
-   "title": "Tabla (CSV): NDVI medio de cada mes en 2018-2021 y en 2023",
+   "title": "Table (CSV): Mean NDVI of each month in 2018-2021 and in 2023",
    "type": "CSV",
    "bytes": 2427
   },
   {
    "path": "files/comparison_NDVI_Sentinel-2_2018-01-01_2021-12-31_2023-01-01_2023-12-31.png",
-   "title": "Gráfico (PNG): NDVI medio de cada mes en 2018-2021 y en 2023",
+   "title": "Chart (PNG): Mean NDVI of each month in 2018-2021 and in 2023",
    "type": "PNG",
    "bytes": 82070
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

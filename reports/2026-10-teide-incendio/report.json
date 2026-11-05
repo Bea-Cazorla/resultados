@@ -1,29 +1,29 @@
 {
  "schema": 1,
  "id": "2026-10-teide-incendio",
- "title": "¿Qué parte del parque quemó el incendio de agosto de 2023, y con qué severidad?",
+ "title": "Which part of the park did the fire of August 2023 burn, and with what severity?",
  "question": null,
- "summary": "956 ha quemadas en el borde nororiental según el dNBR y la escala del USGS: 559 de severidad baja, 318 moderada-baja y 79 moderada-alta.",
- "answer": "La severidad se clasificó con el dNBR y la escala oficial del USGS (Key y Benson, 2006), el método que recomienda UN-SPIDER para Earth Engine. Dentro del parque, 956 ha tienen señal de quemado (dNBR ≥ 0,10): 559 de severidad baja, 318 de moderada-baja y 79 de moderada-alta; apenas hay severidad alta. Todo el daño está en el borde nororiental, junto al Parque Natural de la Corona Forestal.\n\nDurante la emergencia se habló de unas 2.300 ha del parque afectadas: la diferencia debe contrastarse con el perímetro definitivo del incendio, porque el dNBR mide el cambio de la vegetación, que es débil donde el matorral de cumbre es poco denso o donde el fuego pasó con poca intensidad. El rebrote del borde norte refleja la diferencia de estación entre los dos periodos, no efectos del fuego.",
- "method": "Datos: NBR de Sentinel-2 (10 m), mediana del 15 de mayo al 14 de agosto de 2023 (antes del incendio) y del 15 de septiembre al 30 de noviembre de 2023 (después). Herramienta MCP: burn_severity; 1,1 minutos de cálculo en Google Earth Engine.\n\ndNBR = NBR antes − NBR después, clasificado con la escala del USGS (Key y Benson, 2006). Filtros por píxel de MonitorEO: nubes y sombras (Cloud Score+), agua y nieve. Comparar periodos de estaciones distintas mezcla el cambio estacional con el efecto del fuego: conviene elegir periodos equivalentes cuando sea posible.",
+ "summary": "956 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 559 of low severity, 318 moderate-low and 79 moderate-high.",
+ "answer": "The severity was classified with the dNBR and the official scale of the USGS (Key and Benson, 2006), the method that UN-SPIDER recommends for Earth Engine. Within the park, 956 ha have a burn signal (dNBR ≥ 0.10): 559 of low severity, 318 of moderate-low and 79 of moderate-high; there is hardly any high severity. All the damage is on the north-eastern edge, next to the Corona Forestal Natural Park.\n\nDuring the emergency, about 2,300 ha of the park were said to be affected: the difference should be checked against the final perimeter of the fire, because the dNBR measures the change of the vegetation, which is weak where the summit scrub is sparse or where the fire passed with low intensity. The regrowth on the northern edge reflects the difference of season between the two periods, not effects of the fire.",
+ "method": "Data: NBR of Sentinel-2 (10 m), median from 15 May to 14 August 2023 (before the fire) and from 15 September to 30 November 2023 (after). MCP tool: burn_severity; 1.1 minutes of computation in Google Earth Engine.\n\ndNBR = NBR before − NBR after, classified with the scale of the USGS (Key and Benson, 2006) and drawn with the colours of UN-SPIDER. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow. Comparing periods of different seasons mixes the seasonal change with the effect of the fire: equivalent periods should be chosen when possible.",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "REMOTE no tiene índices de incendios. MonitorEO incorpora el NBR (Sentinel-2 y Landsat) y la herramienta burn_severity: con una sola petición da la superficie de cada clase y el GeoTIFF del dNBR y su clase, listos para el SIG, en cuanto hay imágenes después del incendio."
+   "title": "Compared with REMOTE",
+   "text": "REMOTE has no fire indices. MonitorEO includes the NBR (Sentinel-2 and Landsat) and the tool burn_severity: with a single request it gives the area of each class and the GeoTIFF of the dNBR and its class, ready for GIS, as soon as there are images after the fire."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«Calcula la severidad del incendio de agosto de 2023 en el Parque Nacional del Teide con el dNBR de Sentinel-2.»"
+   "title": "Request to the AI assistant",
+   "text": "«Compute the severity of the fire of August 2023 in the Teide National Park with the dNBR of Sentinel-2.»"
   },
   {
-   "title": "Fuentes",
-   "text": "Key, C. H. y Benson, N. C. (2006). Landscape Assessment: ground measure of severity, the Composite Burn Index; and remote sensing of severity, the Normalized Burn Ratio. En: FIREMON. USDA Forest Service, RMRS-GTR-164-CD.\n\nUN-SPIDER. Recommended practice: burn severity mapping in Google Earth Engine.\n\nMinisterio de Industria, Comercio y Turismo. Nota de prensa del 24-8-2023 sobre la visita a Izaña (superficie del Parque Nacional del Teide afectada por el incendio)."
+   "title": "Sources",
+   "text": "Key, C. H. and Benson, N. C. (2006). Landscape Assessment: ground measure of severity, the Composite Burn Index; and remote sensing of severity, the Normalized Burn Ratio. In: FIREMON. USDA Forest Service, RMRS-GTR-164-CD.\n\nUN-SPIDER. Recommended practice: burn severity mapping in Google Earth Engine.\n\nMinisterio de Industria, Comercio y Turismo. Press release of 24-8-2023 on the visit to Izaña (area of the Teide National Park affected by the fire)."
   }
  ],
  "region": {
   "name": "Teide",
-  "full_name": "Parque Nacional del Teide",
-  "designation": "Parque Nacional",
+  "full_name": "Teide National Park",
+  "designation": "National Park",
   "area_km2": 188,
   "wdpa_id": 389013,
   "bounds": [
@@ -37,14 +37,14 @@
   {
    "variable": "NBR",
    "sensor": "Sentinel-2",
-   "name": "Índice Normalizado de Quema",
+   "name": "Normalized Burn Ratio",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "burn_severity",
-   "name": "Severidad de incendio"
+   "name": "Burn severity"
   }
  ],
  "periods": [
@@ -66,31 +66,31 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Severidad del incendio de agosto de 2023 (dNBR y escala del USGS)",
-   "caption": "Clase de severidad de cada píxel de 10 m según el dNBR (NBR antes − NBR después). El GeoTIFF tiene también el dNBR y el NBR antes y después.",
+   "title": "Severity of the fire of August 2023 (dNBR and USGS scale)",
+   "caption": "Severity class of each 10 m pixel according to the dNBR (NBR before − NBR after), with the colours of UN-SPIDER. The GeoTIFF also has the dNBR and the NBR before and after.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.tif",
    "nodata": -9999,
    "bands": [
     {
      "name": "dnbr",
-     "label": "dNBR (NBR antes − NBR después)",
+     "label": "dNBR (NBR before − NBR after)",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -121,57 +121,57 @@
     },
     {
      "name": "severity",
-     "label": "Severidad (escala del USGS)",
+     "label": "Severity (USGS scale)",
      "unit": "",
      "legend": {
       "type": "categories",
       "classes": [
        {
         "value": -2,
-        "label": "Rebrote alto",
-        "color": "#1a9850",
+        "label": "Enhanced regrowth, high",
+        "color": "#7a8737",
         "dnbr_min": null,
         "dnbr_max": -0.25
        },
        {
         "value": -1,
-        "label": "Rebrote bajo",
-        "color": "#91cf60",
+        "label": "Enhanced regrowth, low",
+        "color": "#acbe4d",
         "dnbr_min": -0.25,
         "dnbr_max": -0.1
        },
        {
         "value": 0,
-        "label": "No quemado",
-        "color": "#f2efe6",
+        "label": "Unburned",
+        "color": "#0ae042",
         "dnbr_min": -0.1,
         "dnbr_max": 0.1
        },
        {
         "value": 1,
-        "label": "Severidad baja",
-        "color": "#fee08b",
+        "label": "Low severity",
+        "color": "#fff70b",
         "dnbr_min": 0.1,
         "dnbr_max": 0.27
        },
        {
         "value": 2,
-        "label": "Severidad moderada-baja",
-        "color": "#fdae61",
+        "label": "Moderate-low severity",
+        "color": "#ffaf38",
         "dnbr_min": 0.27,
         "dnbr_max": 0.44
        },
        {
         "value": 3,
-        "label": "Severidad moderada-alta",
-        "color": "#f46d43",
+        "label": "Moderate-high severity",
+        "color": "#ff641b",
         "dnbr_min": 0.44,
         "dnbr_max": 0.66
        },
        {
         "value": 4,
-        "label": "Severidad alta",
-        "color": "#7a0177",
+        "label": "High severity",
+        "color": "#a41fd6",
         "dnbr_min": 0.66,
         "dnbr_max": null
        }
@@ -188,7 +188,7 @@
     },
     {
      "name": "nbr_before",
-     "label": "NBR antes del incendio",
+     "label": "NBR before the fire",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -217,7 +217,7 @@
     },
     {
      "name": "nbr_after",
-     "label": "NBR después del incendio",
+     "label": "NBR after the fire",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -285,8 +285,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "burn_severity",
-   "title": "Superficie de cada clase de severidad dentro del parque",
-   "caption": "Hectáreas de cada clase; la superficie sin quemar no se dibuja.",
+   "title": "Area of each severity class within the park",
+   "caption": "Hectares of each class; the unburned area is not drawn.",
    "tool": "burn_severity",
    "csv": "data/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.csv",
    "png": null,
@@ -308,50 +308,50 @@
    "classes": [
     {
      "value": -2,
-     "label": "Rebrote alto",
-     "color": "#1a9850",
+     "label": "Enhanced regrowth, high",
+     "color": "#7a8737",
      "dnbr_min": null,
      "dnbr_max": -0.25
     },
     {
      "value": -1,
-     "label": "Rebrote bajo",
-     "color": "#91cf60",
+     "label": "Enhanced regrowth, low",
+     "color": "#acbe4d",
      "dnbr_min": -0.25,
      "dnbr_max": -0.1
     },
     {
      "value": 0,
-     "label": "No quemado",
-     "color": "#f2efe6",
+     "label": "Unburned",
+     "color": "#0ae042",
      "dnbr_min": -0.1,
      "dnbr_max": 0.1
     },
     {
      "value": 1,
-     "label": "Severidad baja",
-     "color": "#fee08b",
+     "label": "Low severity",
+     "color": "#fff70b",
      "dnbr_min": 0.1,
      "dnbr_max": 0.27
     },
     {
      "value": 2,
-     "label": "Severidad moderada-baja",
-     "color": "#fdae61",
+     "label": "Moderate-low severity",
+     "color": "#ffaf38",
      "dnbr_min": 0.27,
      "dnbr_max": 0.44
     },
     {
      "value": 3,
-     "label": "Severidad moderada-alta",
-     "color": "#f46d43",
+     "label": "Moderate-high severity",
+     "color": "#ff641b",
      "dnbr_min": 0.44,
      "dnbr_max": 0.66
     },
     {
      "value": 4,
-     "label": "Severidad alta",
-     "color": "#7a0177",
+     "label": "High severity",
+     "color": "#a41fd6",
      "dnbr_min": 0.66,
      "dnbr_max": null
     }
@@ -364,24 +364,24 @@
  "files": [
   {
    "path": "maps/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.tif",
-   "title": "Mapa (GeoTIFF): Severidad del incendio de agosto de 2023 (dNBR y escala del USGS)",
+   "title": "Map (GeoTIFF): Severity of the fire of August 2023 (dNBR and USGS scale)",
    "type": "GeoTIFF",
    "bytes": 30371143
   },
   {
    "path": "data/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.csv",
-   "title": "Tabla (CSV): Severidad del incendio de agosto de 2023 (dNBR y escala del USGS)",
+   "title": "Table (CSV): Severity of the fire of August 2023 (dNBR and USGS scale)",
    "type": "CSV",
    "bytes": 935
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

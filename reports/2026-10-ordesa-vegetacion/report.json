@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-ordesa-vegetacion",
- "title": "¿Cómo ha cambiado la vegetación en 40 años?",
+ "title": "How has the vegetation changed in 40 years?",
  "question": null,
- "summary": "El NDVI de verano sube en el 83 % del parque. La tendencia es significativa incluso solo con Landsat 5 y 7 (1985-2011), lo que descarta que se deba al cambio de satélite.",
- "answer": "El NDVI de verano del parque ha pasado de 0,45 a 0,58 según la recta de Sen, y la tendencia es positiva y significativa en el 83 % del parque (unas 12.600 ha); apenas hay descensos (0,3 %).\n\nPara comprobar que no se debe al cambio de satélite, la tendencia se repitió por generaciones de Landsat. Con Landsat 5 y 7 (1985-2011) sigue siendo significativa (+0,023 por década, p = 0,017); con Landsat 8 y 9 (2013-2024) no lo es. Parte del salto de 2013 se debe, por tanto, al cambio de sensor, cuyo NDVI no está armonizado con el de Landsat 5 y 7. La pendiente de 1985-2011 es la estimación prudente del aumento.",
- "method": "Datos: NDVI de Landsat 5, 7, 8 y 9 (30 m), julio y agosto de 1985 a 2024 (2012 no tiene imágenes). Herramientas MCP: trend_table (tres periodos), download_trend y time_series; 2,6 minutos de cálculo en Google Earth Engine.\n\nTendencia con el test de Mann-Kendall (significativa si p < 0,05) y la pendiente de Sen del NDVI medio de julio y agosto de cada año, para el parque y en cada píxel. Filtros por píxel de MonitorEO: nubes y sombras (banda de calidad de Landsat), agua, nieve y aerosoles.",
+ "summary": "The summer NDVI rises in 83 % of the park. The trend is significant even with Landsat 5 and 7 only (1985-2011), which rules out that it is due to the change of satellite.",
+ "answer": "The summer NDVI of the park has gone from 0.45 to 0.58 according to the Sen line, and the trend is positive and significant in 83 % of the park (about 12,600 ha); there are hardly any decreases (0.3 %).\n\nTo check that it is not due to the change of satellite, the trend was repeated by generations of Landsat. With Landsat 5 and 7 (1985-2011) it is still significant (+0.023 per decade, p = 0.017); with Landsat 8 and 9 (2013-2024) it is not. Part of the jump of 2013 is therefore due to the change of sensor, whose NDVI is not harmonized with that of Landsat 5 and 7. The slope of 1985-2011 is the cautious estimate of the increase.",
+ "method": "Data: NDVI of Landsat 5, 7, 8 and 9 (30 m), July and August of 1985 to 2024 (2012 has no images). MCP tools: trend_table (three periods), download_trend and time_series; 2.6 minutes of computation in Google Earth Engine.\n\nTrend with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean NDVI of July and August of each year, for the park and in each pixel. Per-pixel filters of MonitorEO: clouds and shadows (quality band of Landsat), water, snow and aerosols.",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "Es el producto principal de REMOTE: la tendencia de Landsat desde 1984. MonitorEO lo reproduce con el p-valor de cada píxel y permite, en segundos, cambiar el periodo, la temporada o la zona para comprobar si una tendencia es robusta, algo que un mapa precalculado no permite."
+   "title": "Compared with REMOTE",
+   "text": "It is the main product of REMOTE: the Landsat trend since 1984. MonitorEO reproduces it with the p-value of each pixel and lets one change, in seconds, the period, the season or the area to check whether a trend is robust, which a precomputed map does not allow."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«Calcula la tendencia del NDVI de julio y agosto con Landsat de 1985 a 2024 en el Parque Nacional de Ordesa y Monte Perdido, y repítela solo con Landsat 5 y 7.»"
+   "title": "Request to the AI assistant",
+   "text": "«Compute the trend of the NDVI of July and August with Landsat from 1985 to 2024 in the Ordesa y Monte Perdido National Park, and repeat it with Landsat 5 and 7 only.»"
   }
  ],
  "region": {
   "name": "Ordesa y Monte Perdido",
-  "full_name": "Parque Nacional de Ordesa y Monte Perdido",
-  "designation": "Parque Nacional",
+  "full_name": "Ordesa y Monte Perdido National Park",
+  "designation": "National Park",
   "area_km2": 157,
   "wdpa_id": 893,
   "bounds": [
@@ -33,18 +33,18 @@
   {
    "variable": "NDVI",
    "sensor": "Landsat",
-   "name": "Índice de Vegetación de Diferencia Normalizada",
+   "name": "Normalized Difference Vegetation Index",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "trend",
-   "name": "Tendencia"
+   "name": "Trend"
   },
   {
    "id": "series",
-   "name": "Serie temporal"
+   "name": "Time series"
   }
  ],
  "periods": [
@@ -70,32 +70,32 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Tendencia del NDVI de julio y agosto en cada píxel, 1985-2024",
-   "caption": "Pendiente de Sen en cada píxel de 30 m; en gris, los píxeles sin tendencia significativa (p ≥ 0,05).",
+   "title": "Trend of the NDVI of July and August in each pixel, 1985-2024",
+   "caption": "Sen's slope in each 30 m pixel; in grey, the pixels without a significant trend (p ≥ 0.05).",
    "tool": "download_trend",
    "cog": "maps/trend_NDVI_Landsat_annual_None_1985-01-01_2024-12-31.tif",
    "nodata": -9999,
    "bands": [
     {
      "name": "slope",
-     "label": "Pendiente de Sen",
-     "unit": "por año",
+     "label": "Sen's slope",
+     "unit": "per year",
      "legend": {
       "type": "continuous",
       "min": -0.0058313230983912945,
@@ -121,7 +121,7 @@
     },
     {
      "name": "tau",
-     "label": "τ de Kendall",
+     "label": "Kendall's τ",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -148,7 +148,7 @@
     },
     {
      "name": "z",
-     "label": "Z de Mann-Kendall",
+     "label": "Mann-Kendall Z",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -175,7 +175,7 @@
     },
     {
      "name": "p_value",
-     "label": "p-valor de Mann-Kendall",
+     "label": "Mann-Kendall p-value",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -198,7 +198,7 @@
     },
     {
      "name": "intercept",
-     "label": "Valor de la recta de Sen el primer año",
+     "label": "Value of the Sen line in the first year",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -234,8 +234,8 @@
     },
     {
      "name": "n",
-     "label": "Años con datos",
-     "unit": "años",
+     "label": "Years with data",
+     "unit": "years",
      "legend": {
       "type": "continuous",
       "min": 2.0,
@@ -306,8 +306,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "series",
-   "title": "NDVI medio de julio y agosto del parque, 1985-2024",
-   "caption": "Media del parque en julio y agosto de cada año (2012 no tiene imágenes) y rectas de Sen de toda la serie y de cada generación de Landsat.",
+   "title": "Mean NDVI of July and August of the park, 1985-2024",
+   "caption": "Mean of the park in July and August of each year (2012 has no images) and Sen lines of the whole series and of each generation of Landsat.",
    "tool": "time_series",
    "csv": "data/NDVI_Landsat_annual_mean_1985-01-01_2024-12-31.csv",
    "png": "files/NDVI_Landsat_annual_mean_1985-01-01_2024-12-31.png",
@@ -380,7 +380,7 @@
    "id": "r3",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia 1985-2024 (Landsat 5, 7, 8 y 9)",
+   "title": "Trend 1985-2024 (Landsat 5, 7, 8 and 9)",
    "caption": null,
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2024-12-31.csv",
@@ -405,14 +405,14 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
-   "slope_unit": "por año",
+   "slope_unit": "per year",
    "alpha": 0.05
   },
   {
    "id": "r4",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia 1985-2011 (Landsat 5 y 7)",
+   "title": "Trend 1985-2011 (Landsat 5 and 7)",
    "caption": null,
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2011-12-31.csv",
@@ -437,14 +437,14 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2011-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
-   "slope_unit": "por año",
+   "slope_unit": "per year",
    "alpha": 0.05
   },
   {
    "id": "r5",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia 2013-2024 (Landsat 8 y 9)",
+   "title": "Trend 2013-2024 (Landsat 8 and 9)",
    "caption": null,
    "tool": "trend_table",
    "csv": "data/trend_NDVI_Landsat_annual_2013-01-01_2024-12-31.csv",
@@ -469,73 +469,73 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
-   "slope_unit": "por año",
+   "slope_unit": "per year",
    "alpha": 0.05
   }
  ],
  "files": [
   {
    "path": "maps/trend_NDVI_Landsat_annual_None_1985-01-01_2024-12-31.tif",
-   "title": "Mapa (GeoTIFF): Tendencia del NDVI de julio y agosto en cada píxel, 1985-2024",
+   "title": "Map (GeoTIFF): Trend of the NDVI of July and August in each pixel, 1985-2024",
    "type": "GeoTIFF",
    "bytes": 4269538
   },
   {
    "path": "data/NDVI_Landsat_annual_mean_1985-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): NDVI medio de julio y agosto del parque, 1985-2024",
+   "title": "Table (CSV): Mean NDVI of July and August of the park, 1985-2024",
    "type": "CSV",
    "bytes": 4426
   },
   {
    "path": "files/NDVI_Landsat_annual_mean_1985-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): NDVI medio de julio y agosto del parque, 1985-2024",
+   "title": "Chart (PNG): Mean NDVI of July and August of the park, 1985-2024",
    "type": "PNG",
    "bytes": 76672
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Tendencia 1985-2024 (Landsat 5, 7, 8 y 9)",
+   "title": "Table (CSV): Trend 1985-2024 (Landsat 5, 7, 8 and 9)",
    "type": "CSV",
    "bytes": 357
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Tendencia 1985-2024 (Landsat 5, 7, 8 y 9)",
+   "title": "Chart (PNG): Trend 1985-2024 (Landsat 5, 7, 8 and 9)",
    "type": "PNG",
    "bytes": 28648
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2011-12-31.csv",
-   "title": "Tabla (CSV): Tendencia 1985-2011 (Landsat 5 y 7)",
+   "title": "Table (CSV): Trend 1985-2011 (Landsat 5 and 7)",
    "type": "CSV",
    "bytes": 355
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2011-12-31.png",
-   "title": "Gráfico (PNG): Tendencia 1985-2011 (Landsat 5 y 7)",
+   "title": "Chart (PNG): Trend 1985-2011 (Landsat 5 and 7)",
    "type": "PNG",
    "bytes": 26984
   },
   {
    "path": "data/trend_NDVI_Landsat_annual_2013-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Tendencia 2013-2024 (Landsat 8 y 9)",
+   "title": "Table (CSV): Trend 2013-2024 (Landsat 8 and 9)",
    "type": "CSV",
    "bytes": 359
   },
   {
    "path": "files/trend_NDVI_Landsat_annual_2013-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Tendencia 2013-2024 (Landsat 8 y 9)",
+   "title": "Chart (PNG): Trend 2013-2024 (Landsat 8 and 9)",
    "type": "PNG",
    "bytes": 29106
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

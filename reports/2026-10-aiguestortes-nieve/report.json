@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-aiguestortes-nieve",
- "title": "¿En qué meses se está perdiendo la nieve?",
+ "title": "In which months is snow being lost?",
  "question": null,
- "summary": "El descenso es significativo en abril (−5,8 puntos por década, p = 0,047). Mayo y noviembre bajan más, pero con tanta variación entre años que aún no es significativo.",
- "answer": "El índice de nieve baja en 11 de los 12 meses, pero solo en abril el descenso es significativo: −5,8 puntos por década (p = 0,047), de 68 a 54 según la recta de Sen. Tres de los cuatro abriles con menos nieve de la serie son recientes (2023, 2021 y 2024).\n\nMayo (−8,1 por década) y noviembre (−9,1) bajan más, pero varían tanto de un año a otro que su tendencia aún no es significativa (p = 0,15 y 0,20): conviene seguirlos.",
- "method": "Datos: índice de nieve (NDSI ×100) de MODIS Terra (MOD10A1, 500 m), 2001-2024. Herramientas MCP: trend_table y time_series; 1,1 minutos de cálculo en Google Earth Engine.\n\nTendencia de cada mes con el test de Mann-Kendall (significativa si p < 0,05) y la pendiente de Sen del índice medio del parque en ese mes de cada año. Filtros por píxel de MonitorEO: nubes y agua (el de nieve no se aplica al índice de nieve).",
+ "summary": "The decrease is significant in April (−5.8 points per decade, p = 0.047). May and November fall more, but with so much variation between years that it is not significant yet.",
+ "answer": "The snow index falls in 11 of the 12 months, but only in April is the decrease significant: −5.8 points per decade (p = 0.047), from 68 to 54 according to the Sen line. Three of the four Aprils with the least snow of the series are recent (2023, 2021 and 2024).\n\nMay (−8.1 per decade) and November (−9.1) fall more, but they vary so much from one year to another that their trend is not significant yet (p = 0.15 and 0.20): they should be followed.",
+ "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2001-2024. MCP tools: trend_table and time_series; 1.1 minutes of computation in Google Earth Engine.\n\nTrend of each month with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean index of the park in that month of each year. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "La nieve no está en REMOTE. En MonitorEO, el mismo análisis por meses vale para cualquier variable (verdor, nieve, temperatura, agua) y cualquier periodo, y para cada polígono que se le dé: por ejemplo, cada valle o cada cuenca lacustre del parque."
+   "title": "Compared with REMOTE",
+   "text": "Snow is not in REMOTE. In MonitorEO, the same analysis by months works for any variable (greenness, snow, temperature, water) and any period, and for each polygon it is given: for example, each valley or each lake basin of the park."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«¿En qué meses ha disminuido la nieve en el Parque Nacional de Aigüestortes desde 2001?»"
+   "title": "Request to the AI assistant",
+   "text": "«In which months has snow decreased in the Aigüestortes National Park since 2001?»"
   }
  ],
  "region": {
   "name": "Aigüestortes i Estany de Sant Maurici",
-  "full_name": "Parque Nacional de Aigüestortes i Estany de Sant Maurici",
-  "designation": "Parque Nacional",
+  "full_name": "Aigüestortes i Estany de Sant Maurici National Park",
+  "designation": "National Park",
   "area_km2": 139,
   "wdpa_id": 196014
  },
@@ -27,18 +27,18 @@
   {
    "variable": "NDSI",
    "sensor": "MODIS",
-   "name": "Índice de Nieve de Diferencia Normalizada",
+   "name": "Normalized Difference Snow Index",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "trend",
-   "name": "Tendencia"
+   "name": "Trend"
   },
   {
    "id": "series",
-   "name": "Serie temporal"
+   "name": "Time series"
   }
  ],
  "periods": [
@@ -56,16 +56,16 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
@@ -73,8 +73,8 @@
    "id": "r1",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del índice de nieve medio del parque en cada mes, 2001-2024",
-   "caption": "Pendiente de Sen del índice de nieve medio del parque en cada mes; en color, las tendencias significativas (p < 0,05).",
+   "title": "Trend of the mean snow index of the park in each month, 2001-2024",
+   "caption": "Sen's slope of the mean snow index of the park in each month; in colour, the significant trends (p < 0.05).",
    "tool": "trend_table",
    "csv": "data/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.csv",
    "png": "files/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.png",
@@ -97,14 +97,14 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 196014}, variable=\"NDSI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\", quality={\"snow\": False})"
    },
-   "slope_unit": "por año",
+   "slope_unit": "per year",
    "alpha": 0.05
   },
   {
    "id": "r2",
    "kind": "chart",
    "chart": "series",
-   "title": "Índice de nieve medio mensual del parque, 2001-2024",
+   "title": "Monthly mean snow index of the park, 2001-2024",
    "caption": null,
    "tool": "time_series",
    "csv": "data/NDSI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
@@ -133,36 +133,36 @@
  "files": [
   {
    "path": "data/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Tendencia del índice de nieve medio del parque en cada mes, 2001-2024",
+   "title": "Table (CSV): Trend of the mean snow index of the park in each month, 2001-2024",
    "type": "CSV",
    "bytes": 2947
   },
   {
    "path": "files/trend_NDSI_Modis_monthly_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Tendencia del índice de nieve medio del parque en cada mes, 2001-2024",
+   "title": "Chart (PNG): Trend of the mean snow index of the park in each month, 2001-2024",
    "type": "PNG",
    "bytes": 143252
   },
   {
    "path": "data/NDSI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Índice de nieve medio mensual del parque, 2001-2024",
+   "title": "Table (CSV): Monthly mean snow index of the park, 2001-2024",
    "type": "CSV",
    "bytes": 35377
   },
   {
    "path": "files/NDSI_Modis_monthly_mean_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Índice de nieve medio mensual del parque, 2001-2024",
+   "title": "Chart (PNG): Monthly mean snow index of the park, 2001-2024",
    "type": "PNG",
    "bytes": 153065
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

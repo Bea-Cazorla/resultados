@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-guadarrama-temperatura",
- "title": "¿Se está calentando la superficie del parque en verano? ¿Dónde hace más calor?",
+ "title": "Is the surface of the park warming in summer? Where is it hottest?",
  "question": null,
- "summary": "No hay tendencia significativa entre 2001 y 2024 (p = 0,96); 2003 y 2022 fueron los veranos más cálidos. El mapa a 30 m localiza las zonas más calientes.",
- "answer": "La temperatura de la superficie en verano no muestra tendencia entre 2001 y 2024: domina la variación entre años, con 2003 (31,3 °C) y 2022 (30,5 °C) como los veranos más cálidos y 2014 (27,2 °C) como el más fresco.\n\nEl mapa de Landsat del verano de 2023 baja a 30 m y muestra unos 16 °C de diferencia dentro del parque (de 24 a 40 °C entre los percentiles 2 y 98). Permite localizar las zonas más expuestas al calor, algo imposible con píxeles de 1 km.",
- "method": "Datos: temperatura de superficie de MODIS Terra (1 km, a media mañana), de junio a agosto de 2001 a 2024, y de Landsat 8 y 9 (30 m), del verano de 2023. Herramientas MCP: trend_table, time_series y download_image; 1,8 minutos de cálculo en Google Earth Engine.\n\nTendencia con el test de Mann-Kendall (significativa si p < 0,05) y la pendiente de Sen de la temperatura media del parque de junio a agosto de cada año. Filtros por píxel de MonitorEO: nubes y sombras, agua, nieve y aerosoles.",
+ "summary": "There is no significant trend between 2001 and 2024 (p = 0.96); 2003 and 2022 were the warmest summers. The 30 m map locates the hottest areas.",
+ "answer": "The surface temperature in summer shows no trend between 2001 and 2024: the variation between years dominates, with 2003 (31.3 °C) and 2022 (30.5 °C) as the warmest summers and 2014 (27.2 °C) as the coolest.\n\nThe Landsat map of the summer of 2023 goes down to 30 m and shows a difference of about 16 °C within the park (from 24 to 40 °C between the percentiles 2 and 98). It locates the areas most exposed to heat, which is impossible with 1 km pixels.",
+ "method": "Data: land surface temperature of MODIS Terra (1 km, mid-morning), from June to August of 2001 to 2024, and of Landsat 8 and 9 (30 m), of the summer of 2023. MCP tools: trend_table, time_series and download_image; 1.8 minutes of computation in Google Earth Engine.\n\nTrend with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean temperature of the park from June to August of each year. Per-pixel filters of MonitorEO: clouds and shadows, water, snow and aerosols.",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "REMOTE no incluye la temperatura de superficie. MonitorEO la calcula con MODIS (diaria, desde 2000) y con Landsat (30 m, desde 1984), y lo mismo hace con la evapotranspiración, el albedo, la nieve o los índices de agua."
+   "title": "Compared with REMOTE",
+   "text": "REMOTE does not include the land surface temperature. MonitorEO computes it with MODIS (daily, since 2000) and with Landsat (30 m, since 1984), and does the same with evapotranspiration, albedo, snow or the water indices."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«¿Ha aumentado la temperatura de superficie en verano en el Parque Nacional de la Sierra de Guadarrama desde 2001? Descarga también el mapa de Landsat del verano de 2023.»"
+   "title": "Request to the AI assistant",
+   "text": "«Has the surface temperature in summer increased in the Sierra de Guadarrama National Park since 2001? Also download the Landsat map of the summer of 2023.»"
   }
  ],
  "region": {
   "name": "Sierra de Guadarrama",
-  "full_name": "Parque Nacional de la Sierra de Guadarrama",
-  "designation": "Parque Nacional",
+  "full_name": "Sierra de Guadarrama National Park",
+  "designation": "National Park",
   "area_km2": 340,
   "wdpa_id": 555546231,
   "bounds": [
@@ -33,28 +33,28 @@
   {
    "variable": "LST",
    "sensor": "Landsat",
-   "name": "Temperatura Superficial",
+   "name": "Land Surface Temperature",
    "unit": "°C"
   },
   {
    "variable": "LST",
    "sensor": "MODIS",
-   "name": "Temperatura Superficial",
+   "name": "Land Surface Temperature",
    "unit": "°C"
   }
  ],
  "analyses": [
   {
    "id": "map",
-   "name": "Mapa"
+   "name": "Map"
   },
   {
    "id": "series",
-   "name": "Serie temporal"
+   "name": "Time series"
   },
   {
    "id": "trend",
-   "name": "Tendencia"
+   "name": "Trend"
   }
  ],
  "periods": [
@@ -76,23 +76,23 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Temperatura de superficie media del verano de 2023 (Landsat 8 y 9, 30 m)",
+   "title": "Mean land surface temperature of the summer of 2023 (Landsat 8 and 9, 30 m)",
    "caption": null,
    "tool": "download_image",
    "cog": "maps/LST_Landsat_mean_2023-06-01_2023-08-31.tif",
@@ -100,7 +100,7 @@
    "bands": [
     {
      "name": "value",
-     "label": "Temperatura Superficial",
+     "label": "Land Surface Temperature",
      "unit": "°C",
      "legend": {
       "type": "continuous",
@@ -171,8 +171,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "series",
-   "title": "Temperatura de superficie media de junio a agosto, 2001-2024 (MODIS)",
-   "caption": "Media del parque de junio a agosto de cada año y recta de Sen (+0,04 °C por década, p = 0,96, sin tendencia significativa).",
+   "title": "Mean land surface temperature from June to August, 2001-2024 (MODIS)",
+   "caption": "Mean of the park from June to August of each year and Sen line (+0.04 °C per decade, p = 0.96, no significant trend).",
    "tool": "time_series",
    "csv": "data/LST_Modis_annual_mean_2001-01-01_2024-12-31.csv",
    "png": "files/LST_Modis_annual_mean_2001-01-01_2024-12-31.png",
@@ -217,7 +217,7 @@
    "id": "r3",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia de la temperatura de superficie de verano, 2001-2024",
+   "title": "Trend of the summer land surface temperature, 2001-2024",
    "caption": null,
    "tool": "trend_table",
    "csv": "data/trend_LST_Modis_annual_2001-01-01_2024-12-31.csv",
@@ -242,49 +242,49 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 555546231}, variable=\"LST\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"06-01\", \"08-31\"])"
    },
-   "slope_unit": "°C/año",
+   "slope_unit": "°C/year",
    "alpha": 0.05
   }
  ],
  "files": [
   {
    "path": "maps/LST_Landsat_mean_2023-06-01_2023-08-31.tif",
-   "title": "Mapa (GeoTIFF): Temperatura de superficie media del verano de 2023 (Landsat 8 y 9, 30 m)",
+   "title": "Map (GeoTIFF): Mean land surface temperature of the summer of 2023 (Landsat 8 and 9, 30 m)",
    "type": "GeoTIFF",
    "bytes": 1524503
   },
   {
    "path": "data/LST_Modis_annual_mean_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Temperatura de superficie media de junio a agosto, 2001-2024 (MODIS)",
+   "title": "Table (CSV): Mean land surface temperature from June to August, 2001-2024 (MODIS)",
    "type": "CSV",
    "bytes": 2451
   },
   {
    "path": "files/LST_Modis_annual_mean_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Temperatura de superficie media de junio a agosto, 2001-2024 (MODIS)",
+   "title": "Chart (PNG): Mean land surface temperature from June to August, 2001-2024 (MODIS)",
    "type": "PNG",
    "bytes": 75346
   },
   {
    "path": "data/trend_LST_Modis_annual_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Tendencia de la temperatura de superficie de verano, 2001-2024",
+   "title": "Table (CSV): Trend of the summer land surface temperature, 2001-2024",
    "type": "CSV",
    "bytes": 345
   },
   {
    "path": "files/trend_LST_Modis_annual_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Tendencia de la temperatura de superficie de verano, 2001-2024",
+   "title": "Chart (PNG): Trend of the summer land surface temperature, 2001-2024",
    "type": "PNG",
    "bytes": 23453
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }

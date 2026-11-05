@@ -1,25 +1,25 @@
 {
  "schema": 1,
  "id": "2026-10-sierra-nevada-verdor",
- "title": "¿En qué época del año ha cambiado el verdor desde 2001, y dónde?",
+ "title": "In which season of the year has greenness changed since 2001, and where?",
  "question": null,
- "summary": "Solo septiembre tiene una tendencia significativa del EVI (+0,008 por década, p = 0,015). El verdor anual aumenta en el 30 % del parque y disminuye en el 3 %.",
- "answer": "El EVI medio del parque sube en 9 de los 12 meses, pero solo en septiembre la tendencia es estadísticamente significativa: +0,008 por década (p = 0,015). La vegetación conserva más verdor al final del verano. En cada píxel, el EVI medio anual aumenta de forma significativa en el 30 % del parque (unas 25.800 ha) y disminuye en el 3 % (2.900 ha), sobre todo en el sector oriental.",
- "method": "Datos: EVI de MODIS (250 m), 2001-2024. Herramientas MCP: trend_table, download_trend y time_series; 2 minutos de cálculo en Google Earth Engine.\n\nTendencias con el test de Mann-Kendall (significativa si p < 0,05) y la pendiente de Sen, de cada mes para el EVI medio del parque y del EVI medio anual en cada píxel. Valor del parque: media de sus píxeles de la media de las imágenes de cada mes. Filtros por píxel de MonitorEO: nubes y sombras (banda de calidad de MODIS), agua, nieve y aerosoles.",
+ "summary": "Only September has a significant trend of the EVI (+0.008 per decade, p = 0.015). Annual greenness increases in 30 % of the park and decreases in 3 %.",
+ "answer": "The mean EVI of the park rises in 9 of the 12 months, but only in September is the trend statistically significant: +0.008 per decade (p = 0.015). The vegetation keeps more greenness at the end of summer. In each pixel, the mean annual EVI increases significantly in 30 % of the park (about 25,800 ha) and decreases in 3 % (2,900 ha), mostly in the eastern sector.",
+ "method": "Data: EVI of MODIS (250 m), 2001-2024. MCP tools: trend_table, download_trend and time_series; 2 minutes of computation in Google Earth Engine.\n\nTrends with the Mann-Kendall test (significant if p < 0.05) and Sen's slope, of each month for the mean EVI of the park and of the mean annual EVI in each pixel. Value of the park: mean of its pixels of the mean of the images of each month. Per-pixel filters of MonitorEO: clouds and shadows (quality band of MODIS), water, snow and aerosols.",
  "sections": [
   {
-   "title": "Frente a REMOTE",
-   "text": "Es el mismo tipo de producto que la tendencia del EVI de REMOTE. MonitorEO añade el p-valor de Mann-Kendall en cada mes y en cada píxel, la pendiente en unidades por año y los datos: un CSV por meses y un GeoTIFF con seis bandas (pendiente, τ, Z, p-valor, valor inicial y años con datos)."
+   "title": "Compared with REMOTE",
+   "text": "It is the same kind of product as the EVI trend of REMOTE. MonitorEO adds the Mann-Kendall p-value in each month and in each pixel, the slope in units per year and the data: a CSV by months and a GeoTIFF with six bands (slope, τ, Z, p-value, initial value and years with data)."
   },
   {
-   "title": "Petición al asistente de IA",
-   "text": "«Calcula la tendencia de cada mes del EVI de MODIS entre 2001 y 2024 en el Parque Nacional de Sierra Nevada y descarga el mapa de la tendencia anual por píxel.»"
+   "title": "Request to the AI assistant",
+   "text": "«Compute the trend of each month of the MODIS EVI between 2001 and 2024 in the Sierra Nevada National Park and download the map of the annual trend per pixel.»"
   }
  ],
  "region": {
   "name": "Sierra Nevada",
-  "full_name": "Parque Nacional de Sierra Nevada",
-  "designation": "Parque Nacional",
+  "full_name": "Sierra Nevada National Park",
+  "designation": "National Park",
   "area_km2": 859,
   "wdpa_id": 389011,
   "bounds": [
@@ -33,18 +33,18 @@
   {
    "variable": "EVI",
    "sensor": "MODIS",
-   "name": "Índice de Vegetación Mejorado",
+   "name": "Enhanced Vegetation Index",
    "unit": ""
   }
  ],
  "analyses": [
   {
    "id": "trend",
-   "name": "Tendencia"
+   "name": "Trend"
   },
   {
    "id": "series",
-   "name": "Serie temporal"
+   "name": "Time series"
   }
  ],
  "periods": [
@@ -62,32 +62,32 @@
   "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
   "Universidad de Granada"
  ],
- "collection": "Red de Parques Nacionales, octubre de 2026",
+ "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Red de Parques Nacionales",
+  "Network of National Parks",
   "REMOTE"
  ],
  "license": {
   "id": "CC-BY-4.0",
   "name": "CC BY 4.0",
-  "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
-  "text": "se pueden copiar, redistribuir y adaptar para cualquier fin, también comercial, citando la fuente."
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
  },
  "thumbnail": "thumbnail.png",
  "results": [
   {
    "id": "r1",
    "kind": "map",
-   "title": "Tendencia del EVI medio anual en cada píxel, 2001-2024",
-   "caption": "Pendiente de Sen del EVI medio anual en cada píxel de 250 m; en gris, los píxeles sin tendencia significativa (p ≥ 0,05).",
+   "title": "Trend of the mean annual EVI in each pixel, 2001-2024",
+   "caption": "Sen's slope of the mean annual EVI in each 250 m pixel; in grey, the pixels without a significant trend (p ≥ 0.05).",
    "tool": "download_trend",
    "cog": "maps/trend_EVI_Modis_annual_None_2001-01-01_2024-12-31.tif",
    "nodata": -9999,
    "bands": [
     {
      "name": "slope",
-     "label": "Pendiente de Sen",
-     "unit": "por año",
+     "label": "Sen's slope",
+     "unit": "per year",
      "legend": {
       "type": "continuous",
       "min": -0.0018256290350109339,
@@ -113,7 +113,7 @@
     },
     {
      "name": "tau",
-     "label": "τ de Kendall",
+     "label": "Kendall's τ",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -140,7 +140,7 @@
     },
     {
      "name": "z",
-     "label": "Z de Mann-Kendall",
+     "label": "Mann-Kendall Z",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -167,7 +167,7 @@
     },
     {
      "name": "p_value",
-     "label": "p-valor de Mann-Kendall",
+     "label": "Mann-Kendall p-value",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -190,7 +190,7 @@
     },
     {
      "name": "intercept",
-     "label": "Valor de la recta de Sen el primer año",
+     "label": "Value of the Sen line in the first year",
      "unit": "",
      "legend": {
       "type": "continuous",
@@ -226,8 +226,8 @@
     },
     {
      "name": "n",
-     "label": "Años con datos",
-     "unit": "años",
+     "label": "Years with data",
+     "unit": "years",
      "legend": {
       "type": "continuous",
       "min": 2.0,
@@ -294,8 +294,8 @@
    "id": "r2",
    "kind": "chart",
    "chart": "trends",
-   "title": "Tendencia del EVI medio del parque en cada mes, 2001-2024",
-   "caption": "Pendiente de Sen del EVI medio del parque en cada mes; en color, las tendencias significativas (p < 0,05).",
+   "title": "Trend of the mean EVI of the park in each month, 2001-2024",
+   "caption": "Sen's slope of the mean EVI of the park in each month; in colour, the significant trends (p < 0.05).",
    "tool": "trend_table",
    "csv": "data/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.csv",
    "png": "files/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.png",
@@ -315,14 +315,14 @@
     },
     "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"EVI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\")"
    },
-   "slope_unit": "por año",
+   "slope_unit": "per year",
    "alpha": 0.05
   },
   {
    "id": "r3",
    "kind": "chart",
    "chart": "series",
-   "title": "EVI medio mensual del parque, 2001-2024",
+   "title": "Monthly mean EVI of the park, 2001-2024",
    "caption": null,
    "tool": "time_series",
    "csv": "data/EVI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
@@ -348,42 +348,42 @@
  "files": [
   {
    "path": "maps/trend_EVI_Modis_annual_None_2001-01-01_2024-12-31.tif",
-   "title": "Mapa (GeoTIFF): Tendencia del EVI medio anual en cada píxel, 2001-2024",
+   "title": "Map (GeoTIFF): Trend of the mean annual EVI in each pixel, 2001-2024",
    "type": "GeoTIFF",
    "bytes": 361277
   },
   {
    "path": "data/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): Tendencia del EVI medio del parque en cada mes, 2001-2024",
+   "title": "Table (CSV): Trend of the mean EVI of the park in each month, 2001-2024",
    "type": "CSV",
    "bytes": 2663
   },
   {
    "path": "files/trend_EVI_Modis_monthly_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): Tendencia del EVI medio del parque en cada mes, 2001-2024",
+   "title": "Chart (PNG): Trend of the mean EVI of the park in each month, 2001-2024",
    "type": "PNG",
    "bytes": 152447
   },
   {
    "path": "data/EVI_Modis_monthly_mean_2001-01-01_2024-12-31.csv",
-   "title": "Tabla (CSV): EVI medio mensual del parque, 2001-2024",
+   "title": "Table (CSV): Monthly mean EVI of the park, 2001-2024",
    "type": "CSV",
    "bytes": 28388
   },
   {
    "path": "files/EVI_Modis_monthly_mean_2001-01-01_2024-12-31.png",
-   "title": "Gráfico (PNG): EVI medio mensual del parque, 2001-2024",
+   "title": "Chart (PNG): Monthly mean EVI of the park, 2001-2024",
    "type": "PNG",
    "bytes": 139931
   },
   {
    "path": "files/informe.pdf",
-   "title": "Informe «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF, 12 páginas)",
+   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
    "type": "PDF",
    "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.5"
+  "monitoreo": "0.3.22"
  }
 }
