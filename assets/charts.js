@@ -1,25 +1,30 @@
 // Charts of the reports, made with Vega-Lite from the CSV of each result: time series (with the Sen lines of their
-// trends), trends of each part of the year, comparison of two periods and burn severity, each with its table.
+// trends), trends of each part of the year, comparison of two periods and burn severity (the area of each class),
+// each with its table; or only a table (the statistics of the RBR of each region).
 'use strict';
 
 MO.chart = (() => {
 	const {el} = MO;
 	const NUMERIC = new Set(['value', 'n_pixels', 'n_images', 'n', 'tau', 'z', 'p_value', 'slope', 'intercept', 'first_year',
-		'last_year', 'reference', 'other', 'difference', 'n_reference', 'n_other', 'class', 'dnbr_min', 'dnbr_max', 'ha',
-		'scale_m']);
+		'last_year', 'reference', 'other', 'difference', 'n_reference', 'n_other', 'class', 'dnbr_min', 'dnbr_max',
+		'rdnbr_min', 'rdnbr_max', 'ha', 'scale_m', 'mean', 'median', 'p10', 'p90', 'min', 'max']);
 	const COLUMNS = {
 		region: 'Region', date: 'Date', value: 'Value', n_images: 'Images', n_pixels: 'Valid pixels',
 		label: 'Part of the year', n: 'Years', tau: 'τ', z: 'Z', p_value: 'p-value', significant: 'Significant',
 		slope: 'Slope', intercept: 'Initial value', first_year: 'First year', last_year: 'Last year',
 		reference: 'Reference', other: 'Other period', difference: 'Difference', n_reference: 'Years (ref.)',
-		n_other: 'Years (other)', class: 'Class', dnbr_min: 'dNBR from', dnbr_max: 'dNBR to', ha: 'Hectares',
+		n_other: 'Years (other)', class: 'Class', dnbr_min: 'dNBR from', dnbr_max: 'dNBR to', rdnbr_min: 'RdNBR from',
+		rdnbr_max: 'RdNBR to', ha: 'Hectares', mean: 'Mean', median: 'Median', p10: 'Percentile 10',
+		p90: 'Percentile 90', min: 'Minimum', max: 'Maximum',
 	};
 	const TABLES = {
 		series: ['region', 'date', 'value', 'n_images', 'n_pixels'],
 		trends: ['region', 'label', 'slope', 'p_value', 'significant', 'tau', 'z', 'n', 'intercept', 'first_year', 'last_year'],
 		comparison: ['region', 'label', 'reference', 'other', 'difference', 'n_reference', 'n_other'],
-		burn_severity: ['region', 'label', 'class', 'dnbr_min', 'dnbr_max', 'ha'],
+		burn_severity: ['region', 'label', 'class', 'dnbr_min', 'dnbr_max', 'rdnbr_min', 'rdnbr_max', 'ha'],
 	};
+	// the statistics of the RBR of each region (burn_severity with the index RBR, without classes): a table
+	const RBR_STATS = ['region', 'mean', 'median', 'p10', 'p90', 'min', 'max', 'ha'];
 	const LOCALE = {decimal: '.', thousands: ',', grouping: [3], currency: ['$', ''], minus: '−'};
 	const TIME_LOCALE = {
 		dateTime: '%A, %e %B %Y, %X', date: '%d/%m/%Y', time: '%H:%M:%S', periods: ['AM', 'PM'],
@@ -103,7 +108,7 @@ MO.chart = (() => {
 		const domain = [...new Set(data.map((d) => d.serie).concat(sen.map((d) => d.serie)))];
 		const color = {field: 'serie', type: 'nominal', scale: {domain, range: palette()},
 			legend: domain.length > 1 ? {columns: narrow ? 1 : Math.min(domain.length, 2)} : null};
-		const yTitle = result.unit || result.call?.args?.variable || null;
+		const yTitle = result.ylabel || result.unit || result.call?.args?.variable || null;
 		const x = (brush) => ({field: 't', type: 'temporal', title: null, scale: Object.assign({type: 'utc'},
 			brush ? {domain: {param: 'brush', encoding: 'x'}} : {}), axis: Object.assign({labelOverlap: true}, annual ? {format: '%Y'} : {})});
 		const y = {field: 'value', type: 'quantitative', title: yTitle, scale: {zero: false}};
@@ -202,7 +207,7 @@ MO.chart = (() => {
 		return {
 			vconcat: [
 				{data: {values: long}, height: 240, width: 'container', layer: [
-					{mark: {type: 'line', invalid: 'break-paths-show-domains'}, encoding: {x, y: {field: 'value', type: 'quantitative', title: result.unit || result.call?.args?.variable || null}, color}},
+					{mark: {type: 'line', invalid: 'break-paths-show-domains'}, encoding: {x, y: {field: 'value', type: 'quantitative', title: result.ylabel || result.unit || result.call?.args?.variable || null}, color}},
 					{mark: {type: 'point', filled: true, size: 55, opacity: 1}, encoding: {x, y: {field: 'value', type: 'quantitative'}, color, tooltip}},
 				]},
 				{data: {values: rows}, height: 120, width: 'container',
@@ -219,10 +224,17 @@ MO.chart = (() => {
 		};
 	}
 
-	// Burn severity: hectares of each class (without the unburned one, much bigger), and the burned area. The names of
-	// the classes are those of the legend of the result (its CSV may have been written in another language).
+	// The burn index of a result of burn severity with classes: 'RdNBR' (Miller & Thode 2007: its CSV has rdnbr_min) or
+	// 'dNBR' (the classes of the USGS)
+	const burnIndex = (rows, result) => result.index === 'RdNBR' || rows.some((r) => 'rdnbr_min' in r) ? 'RdNBR' : 'dNBR';
+
+	// Burn severity: hectares of each class (without the unburned or unchanged one, much bigger), and the burned area.
+	// The names of the classes are those of the legend of the result (its CSV may have been written in another
+	// language).
 	function burnSpec(rows, result) {
 		const classes = result.classes || [];
+		const index = burnIndex(rows, result);
+		const key = index.toLowerCase();
 		const names = new Map(classes.map((c) => [c.value, c.label]));
 		const data = rows.filter((r) => r.class !== 0).map((r) => ({...r, label: names.get(r.class) ?? r.label}));
 		return {
@@ -235,7 +247,8 @@ MO.chart = (() => {
 						color: {field: 'label', type: 'nominal', legend: null,
 							scale: {domain: classes.map((c) => c.label), range: classes.map((c) => c.color)}},
 						tooltip: [{field: 'label', title: 'Class'}, {field: 'ha', title: 'Hectares', format: ',.1f'},
-							{field: 'dnbr_min', title: 'dNBR from', format: '.2f'}, {field: 'dnbr_max', title: 'dNBR to', format: '.2f'}]}},
+							{field: `${key}_min`, title: `${index} from`, format: index === 'RdNBR' ? '.3f' : '.2f'},
+							{field: `${key}_max`, title: `${index} to`, format: index === 'RdNBR' ? '.3f' : '.2f'}]}},
 				{mark: {type: 'text', align: 'left', dx: 5, fontSize: 12.5},
 					transform: [{calculate: "datum.ha < 10 ? format(datum.ha, ',.1f') : format(datum.ha, ',.0f')", as: 'text'}],
 					encoding: {y: {field: 'label', type: 'nominal', sort: classes.map((c) => c.label)}, x: {field: 'ha', type: 'quantitative'},
@@ -244,8 +257,17 @@ MO.chart = (() => {
 		};
 	}
 
-	function burnTiles(rows) {
+	function burnTiles(rows, result) {
 		const sum = (f) => rows.filter(f).reduce((s, r) => s + (r.ha || 0), 0);
+		if (burnIndex(rows, result) === 'RdNBR') {  // the classes of Miller & Thode 2007: unchanged, low, moderate, high
+			return el('div', {class: 'stats'},
+				el('div', {class: 'stat'}, el('div', {class: 'label'}, `Changed area (RdNBR ≥ ${result.burned_min ?? 0.069})`),
+					el('div', {class: 'value'}, `${MO.round(sum((r) => r.class >= 1))} ha`)),
+				el('div', {class: 'stat'}, el('div', {class: 'label'}, 'Moderate or high severity'),
+					el('div', {class: 'value'}, `${MO.round(sum((r) => r.class >= 2))} ha`)),
+				el('div', {class: 'stat'}, el('div', {class: 'label'}, 'Unchanged'),
+					el('div', {class: 'value'}, `${MO.round(sum((r) => r.class === 0))} ha`)));
+		}
 		return el('div', {class: 'stats'},
 			el('div', {class: 'stat'}, el('div', {class: 'label'}, 'Burned area (dNBR ≥ 0.1)'),
 				el('div', {class: 'value'}, `${MO.round(sum((r) => r.class >= 1))} ha`)),
@@ -258,7 +280,9 @@ MO.chart = (() => {
 	}
 
 	function table(rows, kind) {
-		const cols = (TABLES[kind] || Object.keys(rows[0] || {})).filter((c) => rows.length && c in rows[0]);
+		const all = Object.keys(rows[0] || {});
+		const cols = (TABLES[kind] || (RBR_STATS.every((c) => all.includes(c)) ? RBR_STATS : all))
+			.filter((c) => rows.length && c in rows[0]);
 		const cell = (c, v) => c === 'significant' ? (v ? 'yes' : 'no') : c === 'p_value' ? MO.pValue(v) :
 			typeof v === 'number' ? (['n', 'n_images', 'n_pixels', 'first_year', 'last_year', 'class', 'n_reference', 'n_other'].includes(c) ? String(v) : MO.num(v)) : (v ?? '–');
 		return el('div', {class: 'table-wrap'}, el('table', {class: 'data'},
@@ -281,7 +305,7 @@ MO.chart = (() => {
 			if (kind === 'trends') return box.append(...trendTiles(subset, result));
 			if (kind === 'comparison') return embed(box, comparisonSpec(subset, result));
 			if (kind === 'burn_severity') {
-				box.append(burnTiles(subset));
+				box.append(burnTiles(subset, result));
 				const inner = el('div');
 				box.append(inner);
 				return embed(inner, burnSpec(subset, result));

@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-05T14:43:48",
+ "updated": "2026-11-13T17:11:04",
  "software": {
-  "monitoreo": "0.3.22"
+  "monitoreo": "0.3.40"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -11,6 +11,8 @@
   "acknowledgements": "MonitorEO is an output of the EVEREST Project (PID2023-151939OB-I00), funded by MICIU/AEI 10.13039/501100011033, and co-funded by ERDF – European Union, as well as of the NevadEO Project (C-EXP-074-UGR23), co-funded by the ERDF 2014-2020 Program and the Regional Ministry of Economy, Knowledge, Enterprise, and Universities of the Regional Government of Andalusia. It is also an output of the PRESINMED Project (Preserving the singularity of Mediterranean high-mountain biodiversity hotspots: a NBS approach, PCI 2025-163175) of the Biodiversa+ NBS 2023 call.",
   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo. https://doi.org/10.5281/zenodo.23814894",
   "doi": "10.5281/zenodo.23814894",
+  "earth_engine": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27. https://doi.org/10.1016/j.rse.2017.06.031",
+  "cite_also": "MonitorEO computes with Google Earth Engine; cite it too, and the references of each result (of its variables, data and methods)",
   "logos": [
    "assets/logos/monitoreo_obsnev.png",
    "assets/logos/nevadeo_feder.jpg",
@@ -33,6 +35,138 @@
   "map": "Map"
  },
  "reports": [
+  {
+   "id": "2026-11-sierra-bermeja-incendio",
+   "title": "How severe was the Sierra Bermeja fire of 2021, and how has the vegetation recovered since?",
+   "question": null,
+   "summary": "The fire of September 2021 burned 8,806 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
+   "region": {
+    "name": "Sierra Bermeja",
+    "full_name": "Sierra Bermeja (Málaga, Spain)",
+    "area_km2": 236,
+    "bounds": [
+     -5.292975,
+     36.421495,
+     -5.072241,
+     36.633977
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "RdNBR",
+     "sensor": "Sentinel-2",
+     "name": "Relative differenced Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "EVI",
+     "sensor": "MODIS",
+     "name": "Enhanced Vegetation Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    }
+   ],
+   "periods": [
+    [
+     "2001-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2018-01-01",
+     "2021-08-31"
+    ],
+    [
+     "2018-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2021-06-01",
+     "2021-08-31"
+    ],
+    [
+     "2021-06-01",
+     "2021-09-07"
+    ],
+    [
+     "2021-09-16",
+     "2021-11-30"
+    ],
+    [
+     "2022-04-01",
+     "2022-06-07"
+    ],
+    [
+     "2022-06-01",
+     "2022-09-07"
+    ],
+    [
+     "2022-06-20",
+     "2022-08-15"
+    ],
+    [
+     "2025-09-01",
+     "2026-08-31"
+    ],
+    [
+     "2026-06-01",
+     "2026-08-31"
+    ]
+   ],
+   "years": [
+    2001,
+    2026
+   ],
+   "published": "2026-11-13",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": null,
+   "keywords": [
+    "fire",
+    "burn severity",
+    "dNBR",
+    "RdNBR",
+    "post-fire recovery",
+    "Sierra Bermeja",
+    "Málaga"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-sierra-bermeja-incendio/report.json",
+   "thumbnail": "reports/2026-11-sierra-bermeja-incendio/thumbnail.png",
+   "maps": 4,
+   "charts": 6
+  },
   {
    "id": "2026-10-aiguestortes-nieve",
    "title": "In which months is snow being lost?",

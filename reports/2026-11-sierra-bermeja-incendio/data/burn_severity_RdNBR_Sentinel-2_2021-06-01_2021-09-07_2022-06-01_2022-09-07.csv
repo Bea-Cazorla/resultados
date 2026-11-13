@@ -1,0 +1,13 @@
+region,class,label,rdnbr_min,rdnbr_max,ha,index,sensor,before,after,metric,scale_m
+Burned in 2021 (September),0,Unchanged,,0.069,389.5859610801194,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Burned in 2021 (September),1,Low severity,0.069,0.316,1820.195590853931,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Burned in 2021 (September),2,Moderate severity,0.316,0.641,4389.193307263296,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Burned in 2021 (September),3,High severity,0.641,,2760.024554628475,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+"Burned in 2022 (June, Pujerra)",0,Unchanged,,0.069,117.77555658510381,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+"Burned in 2022 (June, Pujerra)",1,Low severity,0.069,0.316,521.6114315899027,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+"Burned in 2022 (June, Pujerra)",2,Moderate severity,0.316,0.641,1271.6281376719396,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+"Burned in 2022 (June, Pujerra)",3,High severity,0.641,,3104.5486837451353,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Unburned surroundings (1-3 km),0,Unchanged,,0.069,8979.717436391655,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Unburned surroundings (1-3 km),1,Low severity,0.069,0.316,269.3315571293048,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Unburned surroundings (1-3 km),2,Moderate severity,0.316,0.641,17.954646651054837,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0
+Unburned surroundings (1-3 km),3,High severity,0.641,,1.8836154095847935,RdNBR,Sentinel-2,2021-06-01/2021-09-07,2022-06-01/2022-09-07,median,10.0

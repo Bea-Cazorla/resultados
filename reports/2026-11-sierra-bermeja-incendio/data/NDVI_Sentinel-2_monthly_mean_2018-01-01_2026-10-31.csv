@@ -1,0 +1,319 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Burned in 2021 (September),2018-01-01,0.7241445578105292,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-02-01,0.6833572393277907,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-03-01,0.6848708504317685,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-04-01,0.6404666914512305,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-05-01,0.6328843268347527,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-06-01,0.6239449690529583,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-07-01,0.6116518916261656,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-08-01,0.5774681605448878,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-09-01,0.6219636609674531,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-10-01,0.6898199930845964,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-11-01,0.6730401263851798,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2018-12-01,0.7016013912692652,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-01-01,0.7550293758486082,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-02-01,0.689207701659315,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-03-01,0.6801312546313609,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-04-01,0.65767155812309,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-05-01,0.6235158526966444,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-06-01,0.6166819858184447,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-07-01,0.5690530962558799,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-08-01,0.573890131781713,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-09-01,0.6255165967926116,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-10-01,0.666275185950772,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-11-01,0.679573132664799,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2019-12-01,0.7257413531470099,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-01-01,0.662241999657928,922395,25,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-02-01,0.6882415650294209,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-03-01,0.5854156292689678,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-04-01,0.5464417669640541,673768,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-05-01,0.6560918255116163,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-06-01,0.6459501854855202,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-07-01,0.6131684398069573,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-08-01,0.6019738450082966,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-09-01,0.6145436698866107,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-10-01,0.6339914466899144,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-11-01,0.7018999255358515,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2020-12-01,0.7645423528709906,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-01-01,0.757147804018987,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-02-01,0.6545804728784248,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-03-01,0.6985110258468321,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-04-01,0.6173333203447564,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-05-01,0.6338881978139702,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-06-01,0.6344768413590215,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-07-01,0.5859718792699973,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-08-01,0.5648375687293157,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-09-01,0.41077460633190654,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-10-01,0.2666845050561911,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-11-01,0.3276016270341196,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2021-12-01,0.35129462835373226,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-01-01,0.3076533767557122,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-02-01,0.3265473211436539,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-03-01,0.33663825056719565,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-04-01,0.330138140805635,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-05-01,0.38432568489977903,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-06-01,0.35163344220218373,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-07-01,0.32101647677733763,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-08-01,0.31617276517416726,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-09-01,0.3287023599559371,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-10-01,0.2963102341329146,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-11-01,0.3800509344625964,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2022-12-01,0.4424906728021578,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-01-01,0.4496795098383263,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-02-01,0.4567501807482062,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-03-01,0.45980539399532766,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-04-01,0.44227448432137606,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-05-01,0.40212675207690435,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-06-01,0.4260651650060836,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-07-01,0.37941280317141485,922395,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-08-01,0.36116665485915017,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-09-01,0.406697621570967,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-10-01,0.39652679517047024,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-11-01,0.5246600157136281,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2023-12-01,0.5287512917297487,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-01-01,0.4579881800597776,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-02-01,0.5160573615269223,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-03-01,0.5196676834922876,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-04-01,0.48404430354868794,922395,27,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-05-01,0.4920337595080028,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-06-01,0.4341403142448149,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-07-01,0.395028151494068,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-08-01,0.3741205017906056,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-09-01,0.4000254259538457,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-10-01,0.439679435570228,922395,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-11-01,0.5279933918018079,863512,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2024-12-01,0.5870928111420982,922395,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-01-01,0.5724658508049252,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-02-01,0.559102540675091,922395,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-03-01,0.5378835864217805,922395,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-04-01,0.5205426729491387,922395,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-05-01,0.5432601763623207,922395,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-06-01,0.4763711753654185,922395,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-07-01,0.448189043123671,922395,42,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-08-01,0.42006537094087476,922395,37,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-09-01,0.42997544482794403,922395,33,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-10-01,0.4553052528932125,922395,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-11-01,0.5493688811477664,922395,35,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2025-12-01,0.5643496305794679,922395,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-01-01,0.6089239656645582,922395,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-02-01,0.5848161820648812,922395,30,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-03-01,0.556961300994588,922395,34,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-04-01,0.5067144609840099,922395,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-05-01,0.5428658640763137,922395,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-06-01,0.47697921319589737,922395,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-07-01,0.4275752087353664,922395,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-08-01,0.434765416439352,922395,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-09-01,0.43778147159308,922395,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Burned in 2021 (September),2026-10-01,0.4825774287693279,922395,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-01-01,0.7138162567504862,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-02-01,0.6843803421909821,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-03-01,0.6775788333310014,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-04-01,0.6494737596300219,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-05-01,0.6388230519218638,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-06-01,0.6242928746565402,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-07-01,0.6118520147533357,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-08-01,0.5734225108333796,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-09-01,0.6253275913340083,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-10-01,0.6836105478823393,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-11-01,0.6769247173803199,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2018-12-01,0.6971688666523493,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-01-01,0.7559937863603827,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-02-01,0.6974168999144206,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-03-01,0.6727223755262296,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-04-01,0.6506834874349968,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-05-01,0.6293865259340784,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-06-01,0.6179963824323804,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-07-01,0.5679747701388365,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-08-01,0.5699102687842235,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-09-01,0.6309402831162942,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-10-01,0.6784092534860185,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-11-01,0.6785182597242212,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2019-12-01,0.7196329300135629,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-01-01,0.6785426768858,494553,25,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-02-01,0.6911958609097366,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-03-01,0.6028747290770102,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-04-01,0.5940621262632783,352530,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-05-01,0.6656753608396846,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-06-01,0.6546300367926837,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-07-01,0.6190318527485502,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-08-01,0.6058908105779727,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-09-01,0.6265070428573455,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-10-01,0.6437694751905008,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-11-01,0.708701401624827,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2020-12-01,0.7590047659744904,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-01-01,0.7429032152962887,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-02-01,0.650470615490351,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-03-01,0.6971473221509774,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-04-01,0.630063741047908,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-05-01,0.6454933953416198,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-06-01,0.6435983439360672,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-07-01,0.5916737901895616,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-08-01,0.5667492004394764,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-09-01,0.6395092123500401,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-10-01,0.646445627126701,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-11-01,0.7312509969932744,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2021-12-01,0.7514851223139368,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-01-01,0.698605109939593,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-02-01,0.6960413169067775,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-03-01,0.7005176481447322,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-04-01,0.6278602467652868,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-05-01,0.6613786251829579,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-06-01,0.32570333157093095,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-07-01,0.23244043063771222,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-08-01,0.26509850111431393,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-09-01,0.3075321182080882,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-10-01,0.29675830615930976,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-11-01,0.34681869242349356,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2022-12-01,0.36855419371570375,494525,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-01-01,0.3502822013273886,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-02-01,0.3389111539217753,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-03-01,0.3448994424154564,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-04-01,0.3593744306779148,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-05-01,0.3533515899250773,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-06-01,0.3703594105206118,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-07-01,0.35595237833774024,494553,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-08-01,0.34885735116602173,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-09-01,0.3838957030909678,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-10-01,0.3717877485796493,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-11-01,0.47650308406766145,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2023-12-01,0.4810441175696642,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-01-01,0.4413330742432614,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-02-01,0.47039470961394386,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-03-01,0.4799955983982807,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-04-01,0.46432478785987225,494553,27,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-05-01,0.47443285875158686,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-06-01,0.44206917501482557,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-07-01,0.4076272365045062,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-08-01,0.3895697160869775,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-09-01,0.40402731447388174,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-10-01,0.4520174415356826,494553,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-11-01,0.5402552955350173,493374,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2024-12-01,0.5906264041160697,494553,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-01-01,0.5807987029189693,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-02-01,0.5771379495097503,494553,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-03-01,0.546115396922864,494553,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-04-01,0.5350012008070566,494553,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-05-01,0.5678005773326965,494553,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-06-01,0.4951823253099652,494553,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-07-01,0.4723687409523613,494553,42,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-08-01,0.441926743254633,494553,37,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-09-01,0.4577671420494637,494553,33,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-10-01,0.4839712095552816,494553,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-11-01,0.5748280984655598,494553,35,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2025-12-01,0.6055224129035862,494553,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-01-01,0.6311977385156435,494553,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-02-01,0.6064754957823615,494548,30,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-03-01,0.585770646589395,494553,34,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-04-01,0.5319594728615186,494553,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-05-01,0.5617245304499369,494553,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-06-01,0.4945547158912444,494553,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-07-01,0.4418511184547315,494553,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-08-01,0.4519773173636304,494553,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-09-01,0.44900882143536625,494553,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+"Burned in 2022 (June, Pujerra)",2026-10-01,0.509852154504143,494553,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-01-01,0.6939636772527804,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-02-01,0.652143009498845,869628,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-03-01,0.6735223273934697,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-04-01,0.6413910603136332,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-05-01,0.6672727563322266,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-06-01,0.6341938846971888,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-07-01,0.62569055854957,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-08-01,0.5952857464926123,869628,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-09-01,0.6121474136206821,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-10-01,0.6851978320262821,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-11-01,0.6757845610956082,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2018-12-01,0.6776114914823234,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-01-01,0.7240319809126096,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-02-01,0.6808660261234054,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-03-01,0.6524826842830372,869616,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-04-01,0.6639710771716507,869620,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-05-01,0.631530031652391,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-06-01,0.6140188550757949,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-07-01,0.5732505511250631,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-08-01,0.5738150451763286,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-09-01,0.6100964674637007,869617,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-10-01,0.653969428916619,869626,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-11-01,0.6619266905436144,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2019-12-01,0.7054590019657742,869618,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-01-01,0.6360517957352452,869628,25,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-02-01,0.6547354236716474,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-03-01,0.5871380606943372,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-04-01,0.5678586660839092,828720,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-05-01,0.6881433807525941,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-06-01,0.6544010432240845,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-07-01,0.6172083266566456,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-08-01,0.6020999588849641,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-09-01,0.6014311079217285,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-10-01,0.614419970199223,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-11-01,0.6670137531097087,869622,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2020-12-01,0.7371877366955313,869580,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-01-01,0.7266406520143991,869571,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-02-01,0.6379563890322811,869628,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-03-01,0.6776062943437349,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-04-01,0.6329699000060145,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-05-01,0.6521271796477518,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-06-01,0.6392365731250552,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-07-01,0.6001285698721449,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-08-01,0.5699227436717,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-09-01,0.6231417334079845,869626,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-10-01,0.6331703964002094,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-11-01,0.6952383970137849,869616,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2021-12-01,0.7045863116019956,869562,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-01-01,0.6612213286898819,869505,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-02-01,0.6798106764066233,869552,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-03-01,0.652252769731806,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-04-01,0.6256779104441244,869623,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-05-01,0.6747742389068481,869624,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-06-01,0.634574619428653,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-07-01,0.6032064276363855,869625,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-08-01,0.5989778181885832,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-09-01,0.6179997594224917,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-10-01,0.5384103448690977,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-11-01,0.6436725841467361,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2022-12-01,0.6908560130550613,869611,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-01-01,0.6863903454539152,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-02-01,0.6743003409153312,869605,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-03-01,0.6728811556822775,869623,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-04-01,0.6437513701225485,869628,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-05-01,0.6098977359215352,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-06-01,0.6211558429474261,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-07-01,0.5829665177281623,869628,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-08-01,0.5630394845555083,869626,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-09-01,0.5875127178007512,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-10-01,0.5514791081189081,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-11-01,0.6957243334367526,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2023-12-01,0.6522432982067449,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-01-01,0.5567753851695579,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-02-01,0.6172770639812466,869607,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-03-01,0.6411482448847905,869628,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-04-01,0.6005264696051049,869628,27,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-05-01,0.6445190040784955,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-06-01,0.6055053803927005,869624,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-07-01,0.5753948746840726,869628,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-08-01,0.5549658629067524,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-09-01,0.5876473260898389,869626,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-10-01,0.6146789423454291,869628,24,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-11-01,0.667416770604053,869609,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2024-12-01,0.7163674901787388,869623,28,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-01-01,0.6875123655841706,869617,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-02-01,0.6792503766786133,869597,22,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-03-01,0.6675476308163365,869627,32,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-04-01,0.6554340496517617,869628,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-05-01,0.6914199712055502,869628,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-06-01,0.6268972029197061,869628,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-07-01,0.6276158866849072,869627,42,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-08-01,0.5921641447741538,869624,37,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-09-01,0.5814202610872357,869628,33,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-10-01,0.6202045996220804,869625,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-11-01,0.6960684310661047,869628,35,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2025-12-01,0.6826092762985504,869628,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-01-01,0.7357903674591215,869581,26,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-02-01,0.711218404910532,869617,30,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-03-01,0.6775462913683445,869618,34,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-04-01,0.635963730774143,869628,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-05-01,0.676372375663605,869627,40,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-06-01,0.6248663807878925,869628,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-07-01,0.5909572309051169,869628,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-08-01,0.6175829213760637,869628,36,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-09-01,0.6134906933645743,869628,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0
+Unburned surroundings (1-3 km),2026-10-01,0.6278697352013631,869628,38,NDVI,Sentinel-2,monthly,mean,mean,1,10.0

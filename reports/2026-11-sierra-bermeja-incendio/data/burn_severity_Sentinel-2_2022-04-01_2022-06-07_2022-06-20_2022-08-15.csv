@@ -1,0 +1,22 @@
+region,class,label,dnbr_min,dnbr_max,ha,sensor,before,after,metric,scale_m
+"Burned in 2022 (June, Pujerra)",-2,"Enhanced regrowth, high",,-0.25,0.0999917091369629,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",-1,"Enhanced regrowth, low",-0.25,-0.1,5.568102338837269,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",0,Unburned,-0.1,0.1,201.3079665360695,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",1,Low severity,0.1,0.27,694.0760573869799,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",2,Moderate-low severity,0.27,0.44,1255.3092136427554,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",3,Moderate-high severity,0.44,0.66,1509.4189418040833,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+"Burned in 2022 (June, Pujerra)",4,High severity,0.66,,1349.7835361780374,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),-2,"Enhanced regrowth, high",,-0.25,13.556265255459055,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),-1,"Enhanced regrowth, low",-0.25,-0.1,576.3689812797069,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),0,Unburned,-0.1,0.1,8381.5031485244,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),1,Low severity,0.1,0.27,369.0981324813068,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),2,Moderate-low severity,0.27,0.44,18.352194316322485,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),3,Moderate-high severity,0.44,0.66,0.1206919779698989,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Burned in 2021 (September),4,High severity,0.66,,0.0,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),-2,"Enhanced regrowth, high",,-0.25,2.308792461906882,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),-1,"Enhanced regrowth, low",-0.25,-0.1,341.3153721345939,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),0,Unburned,-0.1,0.1,7579.999734076424,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),1,Low severity,0.1,0.27,1232.9963094808647,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),2,Moderate-low severity,0.27,0.44,93.00909545420335,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),3,Moderate-high severity,0.44,0.66,9.453272066847862,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
+Unburned surroundings (1-3 km),4,High severity,0.66,,0.03999668502807617,Sentinel-2,2022-04-01/2022-06-07,2022-06-20/2022-08-15,median,10.0
