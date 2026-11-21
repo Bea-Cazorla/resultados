@@ -1,30 +1,54 @@
 // Charts of the reports, made with Vega-Lite from the CSV of each result: time series (with the Sen lines of their
-// trends), trends of each part of the year, comparison of two periods and burn severity (the area of each class),
-// each with its table; or only a table (the statistics of the RBR of each region).
+// trends, or a line per year over the days of the year), the seasonal profile of one or two variables by day of the
+// year (on two y axes), trends of each part of the year, comparison of two periods and burn severity (the area of each
+// class), each with its table; or only a table (the statistics of the RBR of each region).
 'use strict';
 
 MO.chart = (() => {
 	const {el} = MO;
 	const NUMERIC = new Set(['value', 'n_pixels', 'n_images', 'n', 'tau', 'z', 'p_value', 'slope', 'intercept', 'first_year',
 		'last_year', 'reference', 'other', 'difference', 'n_reference', 'n_other', 'class', 'dnbr_min', 'dnbr_max',
-		'rdnbr_min', 'rdnbr_max', 'ha', 'scale_m', 'mean', 'median', 'p10', 'p90', 'min', 'max']);
+		'rdnbr_min', 'rdnbr_max', 'ha', 'scale_m', 'mean', 'median', 'std', 'cv', 'p10', 'p90', 'min', 'max', 'percent',
+		'value_from', 'value_to', 'year', 'zone', 'zone_from', 'zone_to', 'p25', 'p50', 'p75', 'p5', 'p95', 'distance_m',
+		'lon', 'lat', 'elevation', 'n_pixels', 'doy', 'n_years', 'mode', 'group', 'count', 'n_ratio', 'r1']);
 	const COLUMNS = {
 		region: 'Region', date: 'Date', value: 'Value', n_images: 'Images', n_pixels: 'Valid pixels',
 		label: 'Part of the year', n: 'Years', tau: 'τ', z: 'Z', p_value: 'p-value', significant: 'Significant',
 		slope: 'Slope', intercept: 'Initial value', first_year: 'First year', last_year: 'Last year',
 		reference: 'Reference', other: 'Other period', difference: 'Difference', n_reference: 'Years (ref.)',
 		n_other: 'Years (other)', class: 'Class', dnbr_min: 'dNBR from', dnbr_max: 'dNBR to', rdnbr_min: 'RdNBR from',
-		rdnbr_max: 'RdNBR to', ha: 'Hectares', mean: 'Mean', median: 'Median', p10: 'Percentile 10',
-		p90: 'Percentile 90', min: 'Minimum', max: 'Maximum',
+		rdnbr_max: 'RdNBR to', ha: 'Hectares', mean: 'Mean', median: 'Median', std: 'Standard deviation',
+		cv: 'Coefficient of variation (%)', p10: 'Percentile 10',
+		p90: 'Percentile 90', min: 'Minimum', max: 'Maximum', percent: '% of the area with classes',
+		landcover: 'Land cover', value_from: 'From', value_to: 'To', map: 'Map', year: 'Year',
+		from_label: 'From (first year)', to_label: 'To (other year)', other_year: 'Other year',
+		zone_label: 'Zone', p25: 'Percentile 25', p50: 'Median (percentile 50)', p75: 'Percentile 75',
+		p5: 'Percentile 5', p95: 'Percentile 95', distance_m: 'Distance (m)', lon: 'Longitude', lat: 'Latitude',
+		elevation: 'Elevation (m)', variable: 'Variable', part: 'Step of the year', doy: 'Day of the year',
+		n_years: 'Years', mode: 'Majority class', mode_label: 'Majority class (name)', group: 'Biome (code)',
+		group_label: 'Biome', count: 'Pixels', n_ratio: 'n/n* (Hamed-Rao)', r1: 'r1 (TFPW)',
 	};
+	const OPTIONAL = ['n_ratio', 'r1'];  // columns of some trend tests only: left out when they are empty
+	// the trend tests (monitoreo.trends.TEST_SHORT)
+	const TESTS = {mk: 'Mann-Kendall', 'hamed-rao': 'Hamed-Rao', tfpw: 'TFPW'};
 	const TABLES = {
 		series: ['region', 'date', 'value', 'n_images', 'n_pixels'],
-		trends: ['region', 'label', 'slope', 'p_value', 'significant', 'tau', 'z', 'n', 'intercept', 'first_year', 'last_year'],
+		trends: ['region', 'label', 'slope', 'p_value', 'significant', 'tau', 'z', 'n', 'intercept', 'first_year', 'last_year',
+			'n_ratio', 'r1'],
 		comparison: ['region', 'label', 'reference', 'other', 'difference', 'n_reference', 'n_other'],
 		burn_severity: ['region', 'label', 'class', 'dnbr_min', 'dnbr_max', 'rdnbr_min', 'rdnbr_max', 'ha'],
+		areas: ['region', 'label', 'group_label', 'landcover', 'value_from', 'value_to', 'ha', 'percent'],
+		transitions: ['region', 'from_label', 'to_label', 'ha', 'percent'],
+		transect: ['distance_m', 'value', 'elevation', 'lon', 'lat'],
+		doy: ['region', 'date', 'value', 'n_images', 'n_pixels'],
+		doy_profile: ['region', 'variable', 'label', 'doy', 'value', 'n_years'],
 	};
-	// the statistics of the RBR of each region (burn_severity with the index RBR, without classes): a table
-	const RBR_STATS = ['region', 'mean', 'median', 'p10', 'p90', 'min', 'max', 'ha'];
+	// the titles of the columns of a table that are not those of COLUMNS
+	const HEADS = {doy_profile: {label: 'Step of the year'}};
+	// the statistics of the RBR of each region (burn_severity with the index RBR, without classes): a table, with the
+	// standard deviation and the coefficient of variation (RBR_BASE: those of the reports published before them)
+	const RBR_STATS = ['region', 'mean', 'median', 'std', 'cv', 'p10', 'p90', 'min', 'max', 'ha'];
+	const RBR_BASE = ['region', 'mean', 'median', 'p10', 'p90', 'min', 'max', 'ha'];
 	const LOCALE = {decimal: '.', thousands: ',', grouping: [3], currency: ['$', ''], minus: '−'};
 	const TIME_LOCALE = {
 		dateTime: '%A, %e %B %Y, %X', date: '%d/%m/%Y', time: '%H:%M:%S', periods: ['AM', 'PM'],
@@ -92,9 +116,33 @@ MO.chart = (() => {
 	};
 	const regionsOf = (rows) => [...new Set(rows.map((r) => r.region))];
 
+	// The snow cover days (metric days, result.bars): a bar per step from 0, those of the regions side by side, as the
+	// charts of the package (charts.time_series_png); with the step daily, a bar per day with images (the share of its
+	// clear pixels with snow, 0 to 1 day), and an empty place where a step has no value (a day all clouds).
+	function barsSpec(rows, result) {
+		const regions = regionsOf(rows);
+		const cut = {annual: 4, monthly: 7}[result.step] || 10;  // the label of a step: its year, month or day
+		const stepOf = (r) => String(r.date).slice(0, cut);
+		const data = rows.filter((r) => Number.isFinite(r.value)).map((r) => ({...r, step: stepOf(r)}));
+		const steps = [...new Set(rows.map(stepOf))].sort();  // also those without a value: an empty place
+		const color = {field: 'region', type: 'nominal', title: null, scale: {domain: regions, range: palette()},
+			legend: regions.length > 1 ? {columns: narrow ? 1 : Math.min(regions.length, 2)} : null};
+		return {data: {values: data}, height: 280, width: 'container', mark: {type: 'bar'},
+			encoding: Object.assign({
+				x: {field: 'step', type: 'ordinal', sort: steps, scale: {domain: steps}, title: null, axis: {labelOverlap: true}},
+				y: {field: 'value', type: 'quantitative', title: result.ylabel || result.unit || null},
+				color,
+				tooltip: [{field: 'date', title: 'Date'}].concat(regions.length > 1 ? [{field: 'region', title: 'Region'}] : [],
+					[{field: 'value', type: 'quantitative', title: 'Value', format: '.4~g'},
+						{field: 'n_images', type: 'quantitative', title: 'Images'},
+						{field: 'n_pixels', type: 'quantitative', title: 'Valid pixels', format: ',d'}]),
+			}, regions.length > 1 ? {xOffset: {field: 'region', sort: regions}} : {})};
+	}
+
 	// Time series, with the Sen lines of the trends of the report over it (annual series) and, if it is long, an
-	// overview to choose the years shown.
+	// overview to choose the years shown; the snow cover days with bars (barsSpec).
 	function seriesSpec(rows, result) {
+		if (result.bars) return barsSpec(rows, result);
 		const regions = regionsOf(rows);
 		const annual = result.step === 'annual';
 		const label = (r) => regions.length > 1 ? r : (annual ? 'Mean of each year' : 'Mean of each month');
@@ -165,7 +213,7 @@ MO.chart = (() => {
 						tooltip: [{field: 'label', title: monthly ? 'Month' : 'Part of the year'},
 							{field: 'slope', title: 'Slope per year', format: '+.3~g'},
 							{field: 'decade', title: 'Slope per decade', format: '+.3~g'},
-							{field: 'p_value', title: 'p-value', format: '.2~g'}, {field: 'tau', title: "Kendall's τ", format: '.2f'},
+							{field: 'p_value', title: `p-value (${TESTS[result.test] || TESTS.mk})`, format: '.2~g'}, {field: 'tau', title: "Kendall's τ", format: '.2f'},
 							{field: 'n', title: 'Years with data'}]}},
 				{mark: {type: 'rule', color: MO.css('--baseline')}, encoding: {y: {datum: 0}}},
 			],
@@ -181,7 +229,7 @@ MO.chart = (() => {
 				el('div', {class: 'stat'}, el('div', {class: 'label'}, `Sen's slope (${unit})`),
 					el('div', {class: 'value'}, MO.signed(r.slope, 3)),
 					el('div', {class: 'sub'}, `${MO.signed(r.slope * 10, 3)} per decade`)),
-				el('div', {class: 'stat'}, el('div', {class: 'label'}, 'Mann-Kendall p-value'),
+				el('div', {class: 'stat'}, el('div', {class: 'label'}, `${TESTS[result.test] || TESTS.mk} p-value`),
 					el('div', {class: 'value'}, MO.pValue(r.p_value)),
 					el('div', {class: 'sub'}, el('span', {class: `badge ${r.significant ? 'yes' : 'no'}`},
 						r.significant ? `Significant (p < ${MO.num(result.alpha || 0.05)})` : 'Not significant'))),
@@ -257,6 +305,182 @@ MO.chart = (() => {
 		};
 	}
 
+	// The hectares of each class of a land cover map, of the classes of a variable or of a trend (area_by_class), with
+	// the colours of its chart of Python
+	function areasSpec(rows, result) {
+		const classes = result.classes || [];
+		const labels = classes.map((c) => c.label);
+		const data = rows.filter((r) => r.ha > 0);
+		return {
+			data: {values: data}, width: 'container', height: {step: 24},
+			layer: [
+				{mark: {type: 'bar', height: {band: 0.7}},
+					encoding: {
+						y: {field: 'label', type: 'nominal', sort: labels, title: null},
+						x: {field: 'ha', type: 'quantitative', title: 'Hectares'},
+						color: {field: 'label', type: 'nominal', legend: null,
+							scale: {domain: labels, range: classes.map((c) => `#${c.colour || '6baed6'}`)}},
+						tooltip: [{field: 'label', title: 'Class'}, {field: 'ha', title: 'Hectares', format: ',.1f'},
+							{field: 'percent', title: '% of the area with classes', format: '.1f'}]}},
+				{mark: {type: 'text', align: 'left', dx: 5, fontSize: 12},
+					transform: [{calculate: "format(datum.percent, '.1f') + ' %'", as: 'text'}],
+					encoding: {y: {field: 'label', type: 'nominal', sort: labels}, x: {field: 'ha', type: 'quantitative'},
+						text: {field: 'text', type: 'nominal'}}},
+			],
+		};
+	}
+
+	// The range [min, max] of a y axis of a result (ylim, other_ylim), or null (from the data)
+	const range = (lim) => Array.isArray(lim) && lim.length === 2 && lim.every(Number.isFinite) && lim[0] < lim[1] ?
+		lim : null;
+	const yScale = (lim) => lim ? {domain: lim, nice: false, zero: false} : {zero: false};
+
+	// A time series with a line per year over the days of the year (time_series with doy), from the oldest year (light)
+	// to the newest (dark, thicker); its y axis, that of the result (ylim) if one was given
+	function doySpec(rows, result) {
+		const data = rows.map((r) => {
+			const d = new Date(`${r.date}T00:00:00Z`);
+			const doy = Math.round((d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5) + 1;
+			return {...r, year: String(d.getUTCFullYear()), doy, day: new Date(Date.UTC(2000, 0, doy))};
+		});
+		const newest = data.reduce((y, r) => r.year > y ? r.year : y, '');
+		const lim = range(result.ylim);
+		return {
+			data: {values: data}, width: 'container', height: 260,
+			mark: {type: 'line', point: {size: 18}, clip: Boolean(lim)},
+			encoding: {
+				x: {field: 'day', type: 'temporal', title: null, axis: {format: '%b', tickCount: 12}},
+				y: {field: 'value', type: 'quantitative', title: result.ylabel || result.unit || 'Value', scale: yScale(lim)},
+				color: {field: 'year', type: 'ordinal', title: 'Year', scale: {scheme: 'viridis', reverse: true}},
+				strokeWidth: {condition: {test: {field: 'year', equal: newest}, value: 2.5}, value: 1.2},
+				tooltip: [{field: 'date', title: 'Date'}, {field: 'value', title: 'Value', format: '.4~g'}],
+			},
+		};
+	}
+
+	// The day of the year of the first day of each month (that of a year of 365 days, as charts.MONTH_STARTS of Python)
+	const MONTH_STARTS = [1, 32, 60, 91, 121, 152, 182, 213, 244, 274, 305, 335];
+	// the colours of the line of the left axis and of the right axis of a profile (those of charts.doy_profile_png of
+	// Python if the theme has none)
+	const PROFILE_COLOURS = [['--series-1', '#1f77b4'], ['--series-other', '#d62728']];
+	// the metric between the years of a profile, as the texts say it
+	const BETWEEN = {mean: 'mean', median: 'median', min: 'minimum', max: 'maximum', std: 'standard deviation',
+		cv: 'coefficient of variation'};
+	const betweenText = (m) => BETWEEN[m] || (/^p\d/.test(m) ? `percentile ${m.slice(1)}` : m);
+
+	// The seasonal profile by day of the year of one or two variables (time_series with doy and interannual or
+	// other_variable): for each step of the year (each month, 16-day period or calendar day), the metric between the
+	// years of its values, at its day of the year, a line per variable (result.variables, as the column variable of its
+	// CSV names them). The first one on the left axis and the other one on the right axis, each with its own scale (the
+	// range of the result, ylim and other_ylim, if given; else from the minimum to the maximum of its variable) and,
+	// with two, its title and labels in the colour of its line; a line at 0 where it is inside an axis (that of the
+	// right axis, dotted, only if its range is not that of the left one), as charts.doy_profile_png of Python.
+	function doyProfileSpec(rows, result) {
+		const names = (result.variables || []).length ? result.variables.slice(0, 2) :
+			[...new Set(rows.map((r) => r.variable))].slice(0, 2);
+		const labels = names.map((n, i) => (result.labels || [])[i] || n);
+		const two = names.length > 1;
+		const colours = PROFILE_COLOURS.map(([v, c]) => MO.css(v) || c);
+		const lims = [range(result.ylim), two ? range(result.other_ylim) : null];
+		const titles = [result.ylabel || labels[0], result.other_ylabel || labels[1]];
+		const data = rows.filter((r) => r.doy !== null && names.includes(r.variable))
+			.map((r) => ({...r, serie: labels[names.indexOf(r.variable)]}));
+		const months = JSON.stringify(MO.MONTHS), starts = JSON.stringify(MONTH_STARTS);
+		const month = `${months}[indexof(${starts}, datum.value)]`;
+		const x = {field: 'doy', type: 'quantitative', title: null, scale: {domain: [1, 366], nice: false, zero: false},
+			axis: {values: MONTH_STARTS, grid: false, labelExpr: narrow ? `slice(${month}, 0, 1)` : month}};
+		const color = {field: 'serie', type: 'nominal', scale: {domain: labels, range: colours.slice(0, labels.length)},
+			legend: two ? {columns: narrow ? 1 : 2} : null};
+		const tooltip = [{field: 'label', title: 'Step of the year'}, {field: 'serie', title: 'Variable'},
+			{field: 'value', title: `Value (${betweenText(result.interannual || 'median')} of the years)`, format: '.4~g'},
+			{field: 'n_years', title: 'Years with a value'}, {field: 'doy', title: 'Day of the year'}];
+		const axis = (k) => {
+			const lim = lims[k], c = colours[k];
+			const only = {filter: {field: 'variable', equal: names[k]}};
+			const values = data.filter((d) => d.variable === names[k] && Number.isFinite(d.value)).map((d) => d.value);
+			const [lo, hi] = lim || (values.length ? [Math.min(...values), Math.max(...values)] : [0, 0]);
+			const y = (more) => Object.assign({type: 'quantitative', title: titles[k], scale: yScale(lim),
+				axis: Object.assign({orient: k ? 'right' : 'left', grid: !k}, two ? {titleColor: c, labelColor: c} : {})}, more);
+			const layer = [
+				{transform: [only], mark: {type: 'line', clip: Boolean(lim), invalid: 'break-paths-show-domains'},
+					encoding: {x, y: y({field: 'value'}), color}},
+				{transform: [only], mark: {type: 'point', filled: true, size: 30, opacity: 1, clip: Boolean(lim)},
+					encoding: {x, y: y({field: 'value'}), color, tooltip}},
+			];
+			const same = k && lim && lims[0] && lim[0] === lims[0][0] && lim[1] === lims[0][1];
+			if (lo < 0 && 0 < hi && !same) {  // below the lines; that of the right axis, dotted in its colour
+				const zero = k ? {color: c, strokeDash: [2, 3]} : {color: MO.css('--baseline') || '#888888'};
+				layer.unshift({data: {values: [{}]}, mark: Object.assign({type: 'rule', strokeWidth: 1}, zero),
+					encoding: {y: y({datum: 0})}});
+			}
+			return {layer};
+		};
+		const spec = {data: {values: data}, width: 'container', height: 280};
+		return two ? Object.assign(spec, {layer: [axis(0), axis(1)], resolve: {scale: {y: 'independent'}}}) :
+			Object.assign(spec, axis(0));
+	}
+
+	// A profile along a line (transect): the variable against the distance, over the elevation in grey
+	function transectSpec(rows, result) {
+		const data = rows.map((r) => ({...r, km: r.distance_m / 1000}));
+		return {
+			data: {values: data}, width: 'container', height: 260, resolve: {scale: {y: 'independent'}},
+			layer: [
+				{mark: {type: 'area', color: '#bdbdbd', opacity: 0.5},
+					encoding: {x: {field: 'km', type: 'quantitative', title: 'Distance along the line (km)'},
+						y: {field: 'elevation', type: 'quantitative', title: 'Elevation (m)', axis: {orient: 'right'},
+							scale: {zero: false}}}},
+				{mark: {type: 'line', point: true, color: '#1f77b4'},
+					encoding: {x: {field: 'km', type: 'quantitative'},
+						y: {field: 'value', type: 'quantitative', title: result.ylabel || result.unit || 'Value',
+							scale: {zero: false}},
+						tooltip: [{field: 'km', title: 'km', format: '.2f'}, {field: 'value', title: 'Value', format: '.4~g'},
+							{field: 'elevation', title: 'Elevation (m)', format: '.0f'}]}},
+			],
+		};
+	}
+
+	// The statistics of each zone (region_stats with zones: e.g. the elevation bands): the median (or else the mean, or
+	// the first statistic) with the band of the percentiles 25 and 75 (or else 5 and 95) when they are there, in grey;
+	// the legend says which
+	function zonesSpec(rows, result) {
+		const stats = result.stats || [];
+		const mid = ['p50', 'median', 'mean'].find((s) => stats.includes(s)) || stats[0] || 'mean';
+		const band = stats.includes('p25') && stats.includes('p75') ? ['p25', 'p75'] :
+			stats.includes('p5') && stats.includes('p95') ? ['p5', 'p95'] : null;
+		const order = [...new Set(rows.map((r) => r.zone_label))];
+		const x = {field: 'zone_label', type: 'ordinal', sort: order, title: null, axis: {labelAngle: -20}};
+		const name = COLUMNS[mid] || mid;
+		const spread = band && `Percentiles ${band[0].slice(1)} to ${band[1].slice(1)}`;
+		const scale = {domain: band ? [name, spread] : [name], range: [palette()[0], '#9e9e9e']};
+		const layer = [{mark: {type: 'line', point: true}, encoding: {x,
+			y: {field: mid, type: 'quantitative', title: result.ylabel || result.unit || mid, scale: {zero: false}},
+			color: {datum: name, scale},
+			tooltip: [{field: 'zone_label', title: 'Zone'}, {field: mid, title: name, format: '.4~g'},
+				...(band || []).map((s) => ({field: s, title: COLUMNS[s] || s, format: '.4~g'})),
+				{field: 'n_pixels', title: 'Pixels'}]}}];
+		if (band) layer.unshift({mark: {type: 'area', opacity: 0.3}, encoding: {x,
+			y: {field: band[0], type: 'quantitative'}, y2: {field: band[1]}, color: {datum: spread, scale}}});
+		return {data: {values: rows}, width: 'container', height: 240, layer};
+	}
+
+	// The feature of each row of an area by class (a function of the row), as the panels of its chart of Python: a new
+	// one where the region changes or a class comes again; those with the same name numbered ('Sierra Nevada (2)')
+	function features(rows) {
+		const of = new Map(), seen = new Map();
+		let name, labels;
+		rows.forEach((r, i) => {
+			if (!i || r.region !== rows[i - 1].region || labels.has(r.label)) {
+				seen.set(r.region, (seen.get(r.region) || 0) + 1);
+				name = seen.get(r.region) > 1 ? `${r.region} (${seen.get(r.region)})` : r.region;
+				labels = new Set();
+			}
+			labels.add(r.label);
+			of.set(r, name);
+		});
+		return (r) => of.get(r);
+	}
+
 	function burnTiles(rows, result) {
 		const sum = (f) => rows.filter(f).reduce((s, r) => s + (r.ha || 0), 0);
 		if (burnIndex(rows, result) === 'RdNBR') {  // the classes of Miller & Thode 2007: unchanged, low, moderate, high
@@ -281,12 +505,13 @@ MO.chart = (() => {
 
 	function table(rows, kind) {
 		const all = Object.keys(rows[0] || {});
-		const cols = (TABLES[kind] || (RBR_STATS.every((c) => all.includes(c)) ? RBR_STATS : all))
-			.filter((c) => rows.length && c in rows[0]);
+		const cols = (TABLES[kind] || (RBR_BASE.every((c) => all.includes(c)) ? RBR_STATS : all))
+			.filter((c) => rows.length && c in rows[0] && (!OPTIONAL.includes(c) || rows.some((r) => r[c] != null && r[c] !== '')));
 		const cell = (c, v) => c === 'significant' ? (v ? 'yes' : 'no') : c === 'p_value' ? MO.pValue(v) :
-			typeof v === 'number' ? (['n', 'n_images', 'n_pixels', 'first_year', 'last_year', 'class', 'n_reference', 'n_other'].includes(c) ? String(v) : MO.num(v)) : (v ?? '–');
+			typeof v === 'number' ? (['n', 'n_images', 'n_pixels', 'first_year', 'last_year', 'class', 'n_reference', 'n_other',
+				'doy', 'n_years'].includes(c) ? String(v) : MO.num(v)) : (v ?? '–');
 		return el('div', {class: 'table-wrap'}, el('table', {class: 'data'},
-			el('thead', {}, el('tr', {}, cols.map((c) => el('th', {scope: 'col'}, COLUMNS[c] || c)))),
+			el('thead', {}, el('tr', {}, cols.map((c) => el('th', {scope: 'col'}, (HEADS[kind] || {})[c] || COLUMNS[c] || c)))),
 			el('tbody', {}, rows.map((r) => el('tr', {}, cols.map((c) => el('td', {}, cell(c, r[c]))))))));
 	}
 
@@ -294,7 +519,9 @@ MO.chart = (() => {
 	async function render(container, result, base) {
 		const rows = parse(await MO.text(base + result.csv));
 		const kind = result.chart;
-		const regions = regionsOf(rows);
+		// the region of each row; of an area by class, its feature (one chart each, also those with the same name)
+		const regionOf = kind === 'areas' ? features(rows) : (r) => r.region;
+		const regions = [...new Set(rows.map(regionOf))];
 		const box = el('div', {class: 'chart'});
 		const draw = async (subset) => {
 			box.replaceChildren();
@@ -304,6 +531,19 @@ MO.chart = (() => {
 			if (kind === 'trends' && parts > 1) return embed(box, trendsSpec(subset, result));
 			if (kind === 'trends') return box.append(...trendTiles(subset, result));
 			if (kind === 'comparison') return embed(box, comparisonSpec(subset, result));
+			if (kind === 'areas') return embed(box, areasSpec(subset, result));
+			if (kind === 'transect') return embed(box, transectSpec(subset, result));
+			if (kind === 'doy') return embed(box, doySpec(subset, result));
+			if (kind === 'doy_profile') return embed(box, doyProfileSpec(subset, result));
+			if (kind === 'zones') return embed(box, zonesSpec(subset, result));
+			if (kind === 'transitions') {  // its Sankey diagram (of the first region, by Python), the pairs of classes
+				if (result.png && MO.safePath(result.png) && (regions.length < 2 || subset[0]?.region === regions[0])) {
+					box.append(el('img', {class: 'sankey', src: base + result.png, loading: 'lazy',
+						alt: `${result.title}: Sankey diagram of the changes of the broad land covers` +
+							(regions.length > 1 ? ` (${regions[0]})` : '')}));
+				}
+				return box.append(table(subset.filter((r) => r.ha > 0), kind));
+			}
 			if (kind === 'burn_severity') {
 				box.append(burnTiles(subset, result));
 				const inner = el('div');
@@ -313,13 +553,14 @@ MO.chart = (() => {
 			return box.append(table(subset, kind));
 		};
 		let current = rows;
-		if (regions.length > 1 && ['comparison', 'burn_severity'].includes(kind) ||
+		if (regions.length > 1 &&
+			['comparison', 'burn_severity', 'areas', 'transitions', 'zones', 'doy', 'doy_profile'].includes(kind) ||
 			regions.length > 1 && kind === 'trends' && new Set(rows.map((r) => r.key)).size > 1) {
 			const id = `c-${result.id}-region`;
-			current = rows.filter((r) => r.region === regions[0]);
+			current = rows.filter((r) => regionOf(r) === regions[0]);
 			container.append(el('div', {class: 'map-controls'}, el('div', {class: 'field grow'},
 				el('label', {for: id}, 'Region'),
-				el('select', {id, onchange: (e) => { current = rows.filter((r) => r.region === e.target.value); draw(current); }},
+				el('select', {id, onchange: (e) => { current = rows.filter((r) => regionOf(r) === e.target.value); draw(current); }},
 					regions.map((r) => el('option', {value: r}, r))))));
 		}
 		container.append(box);

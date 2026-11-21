@@ -113,8 +113,8 @@
      "stats": {
       "min": -0.071730837225914,
       "max": 0.17411792278289795,
-      "p2": -0.0009344881982542574,
-      "p98": 0.007085741506889462,
+      "p_low": -0.0020994546939618886,
+      "p_high": 0.008022704813629385,
       "mean": 0.002815753219003799,
       "count": 168792
      }
@@ -140,8 +140,8 @@
      "stats": {
       "min": -1.0,
       "max": 1.0,
-      "p2": -0.3333333432674408,
-      "p98": 0.7860962748527527,
+      "p_low": -1.0,
+      "p_high": 1.0,
       "mean": 0.4414044991520469,
       "count": 168792
      }
@@ -152,8 +152,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -6.211441516876221,
-      "max": 6.211441516876221,
+      "min": -6.461651802062988,
+      "max": 6.461651802062988,
       "palette": [
        "#8c510a",
        "#bf812d",
@@ -162,13 +162,14 @@
        "#80cdc1",
        "#35978f",
        "#01665e"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
       "min": -4.076722145080566,
       "max": 7.664224147796631,
-      "p2": -1.0,
-      "p98": 6.211441516876221,
+      "p_low": -1.3587324619293213,
+      "p_high": 6.461651802062988,
       "mean": 3.613595483004572,
       "count": 168792
      }
@@ -190,8 +191,8 @@
      "stats": {
       "min": 1.7985612998927536e-14,
       "max": 1.0,
-      "p2": 5.250064827322376e-10,
-      "p98": 0.7142302453517906,
+      "p_low": 1.0356637769604049e-10,
+      "p_high": 0.8806164264678955,
       "mean": 0.0626362324562599,
       "count": 168792
      }
@@ -202,8 +203,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.05075552098453045,
-      "max": 0.7911672377586364,
+      "min": 0.03966470323503017,
+      "max": 0.8084135168790817,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -221,13 +222,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
       "min": -3.418940544128418,
       "max": 1.3259046077728271,
-      "p2": 0.05075552098453045,
-      "p98": 0.7911672377586364,
+      "p_low": 0.03966470323503017,
+      "p_high": 0.8084135168790817,
       "mean": 0.4167294395530486,
       "count": 168792
      }
@@ -251,8 +253,8 @@
      "stats": {
       "min": 2.0,
       "max": 39.0,
-      "p2": 3.0,
-      "p98": 38.0,
+      "p_low": 2.0,
+      "p_high": 38.0,
       "mean": 31.112647518839754,
       "count": 168792
      }
@@ -300,7 +302,28 @@
     696,
     702
    ],
-   "resolution": 30.0
+   "resolution": 30.0,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -331,6 +354,24 @@
     },
     "python": "mo.time_series(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    11
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ],
    "sen": [
     {
      "region": "Ordesa y Monte Perdido",
@@ -406,7 +447,29 @@
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
    "slope_unit": "per year",
-   "alpha": 0.05
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r4",
@@ -438,7 +501,28 @@
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2011-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
    "slope_unit": "per year",
-   "alpha": 0.05
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r5",
@@ -470,7 +554,27 @@
     "python": "mo.trend_table(region={\"wdpa_id\": 893}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2024-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
    },
    "slope_unit": "per year",
-   "alpha": 0.05
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
   }
  ],
  "files": [
@@ -536,6 +640,66 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey"
+ ]
 }

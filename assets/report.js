@@ -59,7 +59,18 @@
 		const content = el('div', {class: 'result-body'});
 		section.append(content);
 		const tools = el('div', {class: 'result-tools'});
-		if (r.kind === 'map' && MO.safePath(r.cog)) {
+		if (r.kind === 'figure' && MO.safePath(r.file)) {  // a figure of a map for reports and papers
+			if (r.image && MO.safePath(r.image)) {
+				content.append(el('figure', {class: 'animation'}, el('img', {src: base + r.image, alt: r.title, loading: 'lazy'})));
+			}
+			tools.append(...[link(r.file, 'Download the figure')].filter(Boolean));
+		} else if (r.kind === 'animation' && MO.safePath(r.gif)) {
+			// an animation (a timelapse): the GIF of Earth Engine with its dates, title, colour ramp and credits on it
+			content.append(el('figure', {class: 'animation'},
+				el('img', {src: base + r.gif, alt: `${r.title}: a frame per time step` +
+					(r.frames?.length ? ` (${r.frames[0]} to ${r.frames[r.frames.length - 1]})` : ''), loading: 'lazy'})));
+			tools.append(...[link(r.gif, 'Download the GIF'), r.mp4 && link(r.mp4, 'Video (MP4)')].filter(Boolean));
+		} else if (r.kind === 'map' && MO.safePath(r.cog)) {
 			try {
 				MO.map.render(content, r, base);
 			} catch (e) {
@@ -85,6 +96,10 @@
 			tools.append(...[r.chart !== 'table' && toggle, link(r.csv, 'Download the CSV'), r.png && link(r.png, 'Chart (PNG)')].filter(Boolean));
 		}
 		section.append(tools);
+		if (r.manual?.length) {  // what each variable is: its section of the manual (the wiki)
+			section.append(el('p', {class: 'result-refs'}, 'What it is (manual): ', r.manual.map((m, i) =>
+				[i ? ' · ' : '', el('a', {href: m.url, target: '_blank', rel: 'noopener'}, m.title)])));
+		}
 		if (r.references?.length && report.references?.length) {
 			section.append(el('p', {class: 'result-refs'}, 'References: ', r.references.map((n, i) =>
 				[i ? ', ' : '', el('a', {href: `#ref-${n}`}, `[${n}]`)])));

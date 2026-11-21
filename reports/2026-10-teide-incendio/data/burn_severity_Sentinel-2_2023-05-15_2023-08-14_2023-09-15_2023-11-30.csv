@@ -1,8 +1,8 @@
 region,class,label,dnbr_min,dnbr_max,ha,sensor,before,after,metric,scale_m
-El Teide,-2,Rebrote alto,,-0.25,5.857578231006696,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,-1,Rebrote bajo,-0.25,-0.1,525.7863883203884,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,0,No quemado,-0.1,0.1,17204.36127228931,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,1,Severidad baja,0.1,0.27,558.9691401549035,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,2,Severidad moderada-baja,0.27,0.44,317.8702139795729,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,3,Severidad moderada-alta,0.44,0.66,79.32100089545729,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
-El Teide,4,Severidad alta,0.66,,0.2576727945215562,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,10.0
+El Teide,-2,"Enhanced regrowth, high",,-0.25,2.8002191438203696,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,-1,"Enhanced regrowth, low",-0.25,-0.1,517.7047127717036,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,0,Unburned,-0.1,0.1,17322.096333916383,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,1,Low severity,0.1,0.27,471.1957127565871,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,2,Moderate-low severity,0.27,0.44,303.5681712192786,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,3,Moderate-high severity,0.44,0.66,74.84204000868847,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0
+El Teide,4,High severity,0.66,,0.1776151177140778,Sentinel-2,2023-05-15/2023-08-14,2023-09-15/2023-11-30,median,20.0

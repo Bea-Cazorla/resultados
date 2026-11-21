@@ -3,9 +3,9 @@
  "id": "2026-11-sierra-bermeja-incendio",
  "title": "How severe was the Sierra Bermeja fire of 2021, and how has the vegetation recovered since?",
  "question": null,
- "summary": "The fire of September 2021 burned 8,806 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
- "answer": "Inside the perimeter of the fire (9,360 ha), the dNBR of Sentinel-2 and the scale of the USGS (Key and Benson, 2006) give 8,806 ha with a burn signal (dNBR ≥ 0.10): 1,185 ha of low severity, 2,147 of moderate-low, 2,660 of moderate-high and 2,814 of high severity. The official figure is 8,401 ha (Junta de Andalucía) and Copernicus EMS gives about 9,500 ha. One year later, the RdNBR of Miller and Thode (2007), which weighs the change by the vegetation there was before, gives almost the same high severity: 2,760 ha, with 4,389 ha of moderate and 1,820 of low severity.\n\nNine months later, on 8 June 2022, the fire of Pujerra burned the eastern slopes of the same mountains, next to the area of 2021 but hardly inside it (they share 30 ha): 4,809 ha with a burn signal, 59 % of them with moderate-high or high severity.\n\nBefore the fire, the mean NDVI of summer (June to August) of the burned area was 0.59–0.62, the same as in its unburned surroundings. It fell to 0.27 in October 2021 and was 0.33 in the summer of 2022; since then it has risen to 0.39 (2023), 0.40 (2024), 0.45 (2025) and 0.45 (2026). Five summers after the fire it has 74 % of its former greenness: it has recovered 43 % of what it lost, and the summer of 2026 was no greener than that of 2025. The surroundings stayed at 0.58–0.62 all these years, so the loss is due to the fire and not to the weather. The area of Pujerra follows the same path one year behind (0.27 in the summer of 2022, 0.46 in 2026).\n\nThe deficit is smallest from February to May (−0.09 to −0.11 of NDVI, September 2025–August 2026 against 2018–2021), when herbs and resprouting shrubs are green, and biggest at the end of the dry season (−0.19 in September and −0.21 in October), which suggests that the green of the wet season has come back sooner than the evergreen cover of trees and shrubs. On the map of the summer NDVI, 2026 minus 2021, 66 % of the burned area is still more than 0.1 below, and the deficit grows with the severity of the fire: a median of −0.04 where it was low, −0.11 moderate-low, −0.15 moderate-high and −0.23 high.\n\nThe 20 years of MODIS before the fire show a stable vegetation, slowly greener (annual EVI of 0.28 in 2001 and 0.33 in 2020). In 2025, the annual EVI of the area burned in 2021 was 81 % of its mean of 2016–2020, that of Pujerra 85 % and that of the surroundings 97 %.",
- "method": "Data: Sentinel-2 (10 m) and MODIS (250 m). MCP tools: burn_severity, time_series, compare_series and download_comparison; 11 minutes of computation in Google Earth Engine (and 4 more for two preliminary runs of burn_severity). Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+ in Sentinel-2, quality band in MODIS), water and snow.\n\nRegions: the perimeter of each fire is the biggest patch of pixels with dNBR ≥ 0.10 in a preliminary run of burn_severity over a rectangle around it (patches under 20 ha removed, gaps under 60 m closed, holes under 25 ha filled): 9,360 ha for the fire of 2021 (without the 30 ha that burned again in 2022) and 5,016 ha for that of Pujerra. The reference is a ring from 1 to 3 km around the fire of 2021, without the area of Pujerra and other patches with a burn signal (9,271 ha). The GeoJSON of the regions (and a copy with the fire of 2022 first, for its severity) and the script that makes them are in the downloads.\n\nSeverity: dNBR = NBR before − NBR after (median of the images of each period), with the classes of the USGS (Key and Benson, 2006). Fire of 2021: 1 June–7 September 2021 against 16 September–30 November 2021. Fire of Pujerra: 1 April–7 June 2022 against 20 June–15 August 2022. RdNBR = dNBR / √|NBR before| (Miller and Thode, 2007), one year after the fire and in the same season: 1 June–7 September 2021 against 1 June–7 September 2022, with the classes of the article and without the offset of the unburned area.\n\nRecovery: mean NDVI of each month from 2018 to October 2026 (Sentinel-2) and mean EVI of each year from 2001 to 2025 (MODIS) in each region; comparison of each month of September 2025–August 2026 with 2018–August 2021; map of the difference of the median NDVI of June to August, 2026 minus 2021. The NDVI of summer of the text is the mean of the values of June, July and August of the series. The series and the comparison of Sentinel-2 use only the pixels with vegetation before the fire (median NDVI of 1 June–7 September 2021 ≥ 0.25): 98 % of each burned area and 94 % of the surroundings. The deficit by severity class crosses the map of the NDVI difference with that of the dNBR.",
+ "summary": "The fire of September 2021 burned 8,816 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
+ "answer": "Inside the perimeter of the fire (9,360 ha), the dNBR of Sentinel-2 and the scale of the USGS (Key and Benson, 2006) give 8,816 ha with a burn signal (dNBR ≥ 0.10): 1,186 ha of low severity, 2,184 of moderate-low, 2,679 of moderate-high and 2,768 of high severity. The official figure is 8,401 ha (Junta de Andalucía) and Copernicus EMS gives about 9,500 ha. One year later, the RdNBR of Miller and Thode (2007), which weighs the change by the vegetation there was before, gives almost the same high severity: 2,733 ha, with 4,449 ha of moderate and 1,791 of low severity.\n\nNine months later, on 8 June 2022, the fire of Pujerra burned the eastern slopes of the same mountains, next to the area of 2021 but hardly inside it (they share 30 ha): 4,817 ha with a burn signal, 59 % of them with moderate-high or high severity.\n\nBefore the fire, the mean NDVI of summer (June to August) of the burned area was 0.59–0.62, the same as in its unburned surroundings. It fell to 0.27 in October 2021 and was 0.33 in the summer of 2022; since then it has risen to 0.39 (2023), 0.40 (2024), 0.45 (2025) and 0.45 (2026). Five summers after the fire it has 74 % of its former greenness: it has recovered 43 % of what it lost, and the summer of 2026 was no greener than that of 2025. The surroundings stayed at 0.58–0.62 all these years, so the loss is due to the fire and not to the weather. The area of Pujerra follows the same path one year behind (0.27 in the summer of 2022, 0.46 in 2026).\n\nThe deficit is smallest from February to May (−0.09 to −0.11 of NDVI, September 2025–August 2026 against 2018–2021), when herbs and resprouting shrubs are green, and biggest at the end of the dry season (−0.19 in September and −0.21 in October), which suggests that the green of the wet season has come back sooner than the evergreen cover of trees and shrubs. On the map of the summer NDVI, 2026 minus 2021, 66 % of the burned area is still more than 0.1 below, and the deficit grows with the severity of the fire: a median of −0.05 where it was low, −0.11 moderate-low, −0.15 moderate-high and −0.24 high.\n\nThe 20 years of MODIS before the fire show a stable vegetation, slowly greener (annual EVI of 0.28 in 2001 and 0.33 in 2020). In 2025, the annual EVI of the area burned in 2021 was 81 % of its mean of 2016–2020, that of Pujerra 85 % and that of the surroundings 97 %.",
+ "method": "Data: Sentinel-2 (20 m the severity, the pixel of its band B12; 10 m the NDVI) and MODIS (250 m). MCP tools: burn_severity, time_series, compare_series and download_comparison; 7 minutes of computation in Google Earth Engine (and 4 more for two preliminary runs of burn_severity, at 10 m, which drew the perimeters). Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+ in Sentinel-2, quality band in MODIS), water and snow.\n\nRegions: the perimeter of each fire is the biggest patch of pixels with dNBR ≥ 0.10 in a preliminary run of burn_severity over a rectangle around it (patches under 20 ha removed, gaps under 60 m closed, holes under 25 ha filled): 9,360 ha for the fire of 2021 (without the 30 ha that burned again in 2022) and 5,016 ha for that of Pujerra. The reference is a ring from 1 to 3 km around the fire of 2021, without the area of Pujerra and other patches with a burn signal (9,271 ha). The GeoJSON of the regions (and a copy with the fire of 2022 first, for its severity) and the script that makes them are in the downloads.\n\nSeverity: dNBR = NBR before − NBR after (median of the images of each period), with the classes of the USGS (Key and Benson, 2006). Fire of 2021: 1 June–7 September 2021 against 16 September–30 November 2021. Fire of Pujerra: 1 April–7 June 2022 against 20 June–15 August 2022. RdNBR = dNBR / √|NBR before| (Miller and Thode, 2007), one year after the fire and in the same season: 1 June–7 September 2021 against 1 June–7 September 2022, with the classes of the article and without the offset of the unburned area.\n\nRecovery: mean NDVI of each month from 2018 to October 2026 (Sentinel-2) and mean EVI of each year from 2001 to 2025 (MODIS) in each region; comparison of each month of September 2025–August 2026 with 2018–August 2021; map of the difference of the median NDVI of June to August, 2026 minus 2021. The NDVI of summer of the text is the mean of the values of June, July and August of the series. The series and the comparison of Sentinel-2 use only the pixels with vegetation before the fire (median NDVI of 1 June–7 September 2021 ≥ 0.25): 98 % of each burned area and 94 % of the surroundings. The deficit by severity class crosses the map of the NDVI difference with that of the dNBR.",
  "sections": [
   {
    "title": "The fires",
@@ -13,7 +13,7 @@
   },
   {
    "title": "Limits of the analysis",
-   "text": "The perimeters come from the dNBR and have not been checked in the field or against the official perimeters. The 8,806 ha with a burn signal lie between the official 8,401 ha and the 9,500 ha of Copernicus EMS. The low severity class can include changes that are not due to fire: in the unburned surroundings, 626 ha have low severity in the autumn of 2021 (the leaves of the chestnut trees and the grass) and 1,233 ha in the summer of 2022 (the drying of the grass from spring to summer, as the periods of the fire of Pujerra are of different seasons).\n\nThe RdNBR is computed without the offset of the dNBR of the unburned area that Miller and Thode (2007) subtract, and its classes were made for the forests of the Sierra Nevada of California. Recovery here is greenness (NDVI and EVI), not the structure of the forest or the species that come back."
+   "text": "The perimeters come from the dNBR and have not been checked in the field or against the official perimeters. The 8,816 ha with a burn signal lie between the official 8,401 ha and the 9,500 ha of Copernicus EMS. The low severity class can include changes that are not due to fire: in the unburned surroundings, 487 ha have low severity in the autumn of 2021 (the leaves of the chestnut trees and the grass) and 1,229 ha in the summer of 2022 (the drying of the grass from spring to summer, as the periods of the fire of Pujerra are of different seasons).\n\nThe RdNBR is computed without the offset of the dNBR of the unburned area that Miller and Thode (2007) subtract, and its classes were made for the forests of the Sierra Nevada of California. Recovery here is greenness (NDVI and EVI), not the structure of the forest or the species that come back."
   },
   {
    "title": "Request to the AI assistant",
@@ -30,9 +30,9 @@
   "area_km2": 236,
   "bounds": [
    -5.292975,
-   36.421495,
-   -5.072241,
-   36.633977
+   36.421405,
+   -5.072127,
+   36.633979
   ]
  },
  "variables": [
@@ -152,7 +152,7 @@
    "id": "r1",
    "kind": "map",
    "title": "Severity of the fire of September 2021 (dNBR and USGS scale)",
-   "caption": "Severity class of each 10 m pixel according to the dNBR of Sentinel-2 (NBR of 1 June–7 September 2021 minus NBR of 16 September–30 November 2021), with the colours of UN-SPIDER. The area of Pujerra had not burned yet. The GeoTIFF also has the dNBR and the NBR before and after.",
+   "caption": "Severity class of each 20 m pixel according to the dNBR of Sentinel-2 (NBR of 1 June–7 September 2021 minus NBR of 16 September–30 November 2021), with the colours of UN-SPIDER. The area of Pujerra had not burned yet. The GeoTIFF also has the dNBR and the NBR before and after.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_Sentinel-2_2021-06-01_2021-09-07_2021-09-16_2021-11-30.tif",
    "nodata": -9999,
@@ -163,8 +163,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -1.0573113250732415,
-      "max": 1.0573113250732415,
+      "min": -1.1249948978424058,
+      "max": 1.1249948978424058,
       "palette": [
        "#a50026",
        "#d73027",
@@ -177,15 +177,16 @@
        "#66bd63",
        "#1a9850",
        "#006837"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
-      "min": -0.7605118751525879,
-      "max": 1.4395074844360352,
-      "p2": -0.12956881761550904,
-      "p98": 1.0573113250732415,
-      "mean": 0.1959471467002388,
-      "count": 2381815
+      "min": -0.6678619980812073,
+      "max": 1.3868515491485596,
+      "p_low": -0.1414816349744797,
+      "p_high": 1.1249948978424058,
+      "mean": 0.19191720460745756,
+      "count": 599631
      }
     },
     {
@@ -249,10 +250,10 @@
      "stats": {
       "min": -2.0,
       "max": 4.0,
-      "p2": -1.0,
-      "p98": 4.0,
-      "mean": 1.0164933044757885,
-      "count": 2381815
+      "p_low": -1.0,
+      "p_high": 4.0,
+      "mean": 1.0068842338037893,
+      "count": 599631
      }
     },
     {
@@ -261,8 +262,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.46006343960762025,
-      "max": 0.7154435944557189,
+      "min": -0.4788627630472183,
+      "max": 0.740005320310593,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -273,15 +274,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.8682352900505066,
-      "max": 0.8117432594299316,
-      "p2": 0.06419502794742583,
-      "p98": 0.705041742324829,
-      "mean": 0.40702973608996085,
-      "count": 2381831
+      "min": -0.30303242802619934,
+      "max": 0.8094069957733154,
+      "p_low": 0.030635046921670437,
+      "p_high": 0.7224980342388155,
+      "mean": 0.4074586986967421,
+      "count": 599635
      }
     },
     {
@@ -290,8 +292,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.46006343960762025,
-      "max": 0.7154435944557189,
+      "min": -0.4788627630472183,
+      "max": 0.740005320310593,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -302,15 +304,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.7680934071540833,
-      "max": 0.8605709075927734,
-      "p2": -0.46006343960762025,
-      "p98": 0.7154435944557189,
-      "mean": 0.2110828503101138,
-      "count": 2381827
+      "min": -0.6875578165054321,
+      "max": 0.8557696342468262,
+      "p_low": -0.4788627630472183,
+      "p_high": 0.740005320310593,
+      "mean": 0.21554098924848278,
+      "count": 599635
      }
     }
    ],
@@ -336,21 +339,21 @@
    "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
    "extent": [
     294980.0,
-    4033130.0,
-    314230.0,
+    4033120.0,
+    314240.0,
     4056280.0
    ],
    "bounds": [
     -5.292975,
-    36.421495,
-    -5.072241,
-    36.633977
+    36.421405,
+    -5.072127,
+    36.633979
    ],
    "size": [
-    1925,
-    2315
+    963,
+    1158
    ],
-   "resolution": 10.0,
+   "resolution": 20.0,
    "references": [
     2,
     3,
@@ -359,6 +362,14 @@
     8,
     10,
     11
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
    ]
   },
   {
@@ -439,9 +450,9 @@
     }
    ],
    "burned_ha": {
-    "Burned in 2021 (September)": 8806.384601166226,
-    "Burned in 2022 (June, Pujerra)": 81.01423068843765,
-    "Unburned surroundings (1-3 km)": 641.1097186453139
+    "Burned in 2021 (September)": 8815.941471295097,
+    "Burned in 2022 (June, Pujerra)": 64.0015925860476,
+    "Unburned surroundings (1-3 km)": 495.45945735898454
    },
    "index": "dNBR",
    "burned_min": 0.1,
@@ -453,6 +464,14 @@
     8,
     10,
     11
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
    ]
   },
   {
@@ -470,8 +489,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -1.1855756044387815,
-      "max": 1.1855756044387815,
+      "min": -1.2230250692367557,
+      "max": 1.2230250692367557,
       "palette": [
        "#006837",
        "#1a9850",
@@ -484,15 +503,16 @@
        "#f46d43",
        "#d73027",
        "#a50026"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
-      "min": -15.953400611877441,
-      "max": 9.292962074279785,
-      "p2": -0.1722669005393982,
-      "p98": 1.1855756044387815,
-      "mean": 0.3379265999568922,
-      "count": 2381831
+      "min": -10.004274368286133,
+      "max": 6.311985969543457,
+      "p_low": -0.23517697781324387,
+      "p_high": 1.2230250692367557,
+      "mean": 0.3352242742529705,
+      "count": 599635
      }
     },
     {
@@ -535,10 +555,10 @@
      "stats": {
       "min": 0.0,
       "max": 3.0,
-      "p2": 0.0,
-      "p98": 3.0,
-      "mean": 1.3284720872303704,
-      "count": 2381831
+      "p_low": 0.0,
+      "p_high": 3.0,
+      "mean": 1.3209085527028943,
+      "count": 599635
      }
     },
     {
@@ -547,8 +567,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.8770269274711602,
-      "max": 0.8770269274711602,
+      "min": -0.9291357123851779,
+      "max": 0.9291357123851779,
       "palette": [
        "#a50026",
        "#d73027",
@@ -561,15 +581,16 @@
        "#66bd63",
        "#1a9850",
        "#006837"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
-      "min": -0.6183448433876038,
-      "max": 1.1882874965667725,
-      "p2": -0.0827743649482727,
-      "p98": 0.8770269274711602,
-      "mean": 0.22238751244688124,
-      "count": 2381831
+      "min": -0.5827544927597046,
+      "max": 1.1793798208236694,
+      "p_low": -0.09748402386903762,
+      "p_high": 0.9291357123851779,
+      "mean": 0.2208286535766347,
+      "count": 599635
      }
     },
     {
@@ -578,8 +599,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.3306342661380768,
-      "max": 0.705041742324829,
+      "min": -0.35689528107643126,
+      "max": 0.7224980342388155,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -590,15 +611,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.8682352900505066,
-      "max": 0.8117432594299316,
-      "p2": 0.06419502794742583,
-      "p98": 0.705041742324829,
-      "mean": 0.40702973608996085,
-      "count": 2381831
+      "min": -0.30303242802619934,
+      "max": 0.8094069957733154,
+      "p_low": 0.030635046921670437,
+      "p_high": 0.7224980342388155,
+      "mean": 0.4074586986967421,
+      "count": 599635
      }
     },
     {
@@ -607,8 +629,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.3306342661380768,
-      "max": 0.705041742324829,
+      "min": -0.35689528107643126,
+      "max": 0.7224980342388155,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -619,15 +641,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.5580964684486389,
-      "max": 0.806857168674469,
-      "p2": -0.3306342661380768,
-      "p98": 0.6439719772338868,
-      "mean": 0.184641836919891,
-      "count": 2381843
+      "min": -0.5235776901245117,
+      "max": 0.8011103272438049,
+      "p_low": -0.35689528107643126,
+      "p_high": 0.664900027513504,
+      "mean": 0.18662956283960658,
+      "count": 599639
      }
     }
    ],
@@ -654,21 +677,21 @@
    "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
    "extent": [
     294980.0,
-    4033130.0,
-    314230.0,
+    4033120.0,
+    314240.0,
     4056280.0
    ],
    "bounds": [
     -5.292975,
-    36.421495,
-    -5.072241,
-    36.633977
+    36.421405,
+    -5.072127,
+    36.633979
    ],
    "size": [
-    1925,
-    2315
+    963,
+    1158
    ],
-   "resolution": 10.0,
+   "resolution": 20.0,
    "references": [
     2,
     4,
@@ -676,7 +699,16 @@
     8,
     9,
     10,
-    11
+    11,
+    12
+   ],
+   "manual": [
+    {
+     "variable": "RdNBR",
+     "title": "RdNBR: relative dNBR (fires)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#rdnbr-relative-dnbr-fires",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#rdnbr-dnbr-relativo-incendios"
+    }
    ]
   },
   {
@@ -737,9 +769,9 @@
     }
    ],
    "burned_ha": {
-    "Burned in 2021 (September)": 8969.413452745703,
-    "Burned in 2022 (June, Pujerra)": 4897.788253006978,
-    "Unburned surroundings (1-3 km)": 289.16981918994446
+    "Burned in 2021 (September)": 8973.27500202272,
+    "Burned in 2022 (June, Pujerra)": 4900.832918928186,
+    "Unburned surroundings (1-3 km)": 256.43209252707084
    },
    "index": "RdNBR",
    "burned_min": 0.069,
@@ -750,7 +782,16 @@
     8,
     9,
     10,
-    11
+    11,
+    12
+   ],
+   "manual": [
+    {
+     "variable": "RdNBR",
+     "title": "RdNBR: relative dNBR (fires)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#rdnbr-relative-dnbr-fires",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#rdnbr-dnbr-relativo-incendios"
+    }
    ]
   },
   {
@@ -768,8 +809,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.8358595705032346,
-      "max": 0.8358595705032346,
+      "min": -0.899149990081787,
+      "max": 0.899149990081787,
       "palette": [
        "#a50026",
        "#d73027",
@@ -782,15 +823,16 @@
        "#66bd63",
        "#1a9850",
        "#006837"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
-      "min": -0.744989275932312,
-      "max": 1.1849234104156494,
-      "p2": -0.12248257160186768,
-      "p98": 0.8358595705032346,
-      "mean": 0.10897831166505183,
-      "count": 2380809
+      "min": -0.6233220100402832,
+      "max": 1.1674854755401611,
+      "p_low": -0.14380317866802214,
+      "p_high": 0.899149990081787,
+      "mean": 0.10850697044983106,
+      "count": 599369
      }
     },
     {
@@ -854,10 +896,10 @@
      "stats": {
       "min": -2.0,
       "max": 4.0,
-      "p2": -1.0,
-      "p98": 4.0,
-      "mean": 0.5906840909959598,
-      "count": 2380809
+      "p_low": -1.0,
+      "p_high": 4.0,
+      "mean": 0.5892914047940417,
+      "count": 599369
      }
     },
     {
@@ -866,8 +908,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.3383939266204834,
-      "max": 0.6480048060417174,
+      "min": -0.363511788547039,
+      "max": 0.6651623564958573,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -878,15 +920,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.6611883640289307,
-      "max": 0.7963305711746216,
-      "p2": -0.19405204057693481,
-      "p98": 0.6480048060417174,
-      "mean": 0.2915501264546882,
-      "count": 2381157
+      "min": -0.6302729249000549,
+      "max": 0.78887939453125,
+      "p_low": -0.23279733553528786,
+      "p_high": 0.6649253231287003,
+      "mean": 0.2931672606492502,
+      "count": 599458
      }
     },
     {
@@ -895,8 +938,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.3383939266204834,
-      "max": 0.6480048060417174,
+      "min": -0.363511788547039,
+      "max": 0.6651623564958573,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -907,15 +950,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.5565690994262695,
-      "max": 0.807919979095459,
-      "p2": -0.3383939266204834,
-      "p98": 0.6437159132957455,
-      "mean": 0.1825907564128613,
-      "count": 2381307
+      "min": -0.5250411629676819,
+      "max": 0.80124831199646,
+      "p_low": -0.363511788547039,
+      "p_high": 0.6651623564958573,
+      "mean": 0.18467933627976377,
+      "count": 599500
      }
     }
    ],
@@ -941,21 +985,21 @@
    "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
    "extent": [
     294980.0,
-    4033130.0,
-    314230.0,
+    4033120.0,
+    314240.0,
     4056280.0
    ],
    "bounds": [
     -5.292975,
-    36.421495,
-    -5.072241,
-    36.633977
+    36.421405,
+    -5.072127,
+    36.633979
    ],
    "size": [
-    1925,
-    2315
+    963,
+    1158
    ],
-   "resolution": 10.0,
+   "resolution": 20.0,
    "references": [
     2,
     3,
@@ -964,6 +1008,14 @@
     8,
     10,
     11
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
    ]
   },
   {
@@ -1044,9 +1096,9 @@
     }
    ],
    "burned_ha": {
-    "Burned in 2022 (June, Pujerra)": 4808.5877490118555,
-    "Burned in 2021 (September)": 387.57101877559916,
-    "Unburned surroundings (1-3 km)": 1335.498673686944
+    "Burned in 2022 (June, Pujerra)": 4817.12880832661,
+    "Burned in 2021 (September)": 389.1597180958108,
+    "Unburned surroundings (1-3 km)": 1327.7264377862314
    },
    "index": "dNBR",
    "burned_min": 0.1,
@@ -1058,6 +1110,14 @@
     8,
     10,
     11
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
    ]
   },
   {
@@ -1104,7 +1164,15 @@
     8,
     10,
     11,
-    12
+    13
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
    ]
   },
   {
@@ -1157,7 +1225,15 @@
     8,
     10,
     11,
-    12
+    13
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
    ]
   },
   {
@@ -1190,8 +1266,8 @@
      "stats": {
       "min": -0.8106968998908997,
       "max": 0.6943517923355103,
-      "p2": -0.3779585361480713,
-      "p98": 0.10873799324035642,
+      "p_low": -0.4063272476196289,
+      "p_high": 0.15850600004196247,
       "mean": -0.09245208346730174,
       "count": 2381831
      }
@@ -1202,8 +1278,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.17220627248287204,
-      "max": 0.8503517508506775,
+      "min": 0.12057715937495232,
+      "max": 0.8697557151317596,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -1221,13 +1297,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": -0.1551499366760254,
       "max": 0.9771443605422974,
-      "p2": 0.19272114038467406,
-      "p98": 0.8503517508506775,
+      "p_low": 0.13927874714136124,
+      "p_high": 0.8697557151317596,
       "mean": 0.593582217413623,
       "count": 2381831
      }
@@ -1238,8 +1315,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.17220627248287204,
-      "max": 0.8503517508506775,
+      "min": 0.12057715937495232,
+      "max": 0.8697557151317596,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -1257,13 +1334,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": -0.517957329750061,
       "max": 0.9582644701004028,
-      "p2": 0.17220627248287204,
-      "p98": 0.8448443698883057,
+      "p_low": 0.12057715937495232,
+      "p_high": 0.8624865198135376,
       "mean": 0.5011274038206625,
       "count": 2381843
      }
@@ -1314,7 +1392,15 @@
     8,
     10,
     11,
-    12
+    13
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
    ]
   },
   {
@@ -1348,6 +1434,14 @@
     4,
     6,
     10
+   ],
+   "manual": [
+    {
+     "variable": "EVI",
+     "title": "EVI: Enhanced Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#evi-enhanced-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#evi-índice-de-vegetación-mejorado"
+    }
    ]
   }
  ],
@@ -1356,19 +1450,19 @@
    "path": "maps/burn_severity_Sentinel-2_2021-06-01_2021-09-07_2021-09-16_2021-11-30.tif",
    "title": "Map (GeoTIFF): Severity of the fire of September 2021 (dNBR and USGS scale)",
    "type": "GeoTIFF",
-   "bytes": 37030415
+   "bytes": 9546934
   },
   {
    "path": "data/burn_severity_Sentinel-2_2021-06-01_2021-09-07_2021-09-16_2021-11-30.csv",
    "title": "Table (CSV): Severity of the fire of September 2021 (dNBR and USGS scale)",
    "type": "CSV",
-   "bytes": 3141
+   "bytes": 3149
   },
   {
    "path": "maps/burn_severity_RdNBR_Sentinel-2_2021-06-01_2021-09-07_2022-06-01_2022-09-07.tif",
    "title": "Map (GeoTIFF): Severity one year later (RdNBR, Miller and Thode 2007)",
    "type": "GeoTIFF",
-   "bytes": 47682011
+   "bytes": 12335911
   },
   {
    "path": "data/burn_severity_RdNBR_Sentinel-2_2021-06-01_2021-09-07_2022-06-01_2022-09-07.csv",
@@ -1380,13 +1474,13 @@
    "path": "maps/burn_severity_Sentinel-2_2022-04-01_2022-06-07_2022-06-20_2022-08-15.tif",
    "title": "Map (GeoTIFF): Severity of the fire of Pujerra, June 2022 (dNBR and USGS scale)",
    "type": "GeoTIFF",
-   "bytes": 37287921
+   "bytes": 9680884
   },
   {
    "path": "data/burn_severity_Sentinel-2_2022-04-01_2022-06-07_2022-06-20_2022-08-15.csv",
    "title": "Table (CSV): Severity of the fire of Pujerra, June 2022 (dNBR and USGS scale)",
    "type": "CSV",
-   "bytes": 3143
+   "bytes": 3131
   },
   {
    "path": "data/NDVI_Sentinel-2_monthly_mean_2018-01-01_2026-10-31.csv",
@@ -1450,7 +1544,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.40"
+  "monitoreo": "0.3.77"
  },
  "references": [
   {
@@ -1507,6 +1601,11 @@
    "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
    "doi": "10.1109/CVPRW59228.2023.00206",
    "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Pearson, K. (1896). Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Philosophical Transactions of the Royal Society of London. Series A, 187, 253–318.",
+   "doi": "10.1098/rsta.1896.0007",
+   "url": "https://doi.org/10.1098/rsta.1896.0007"
   },
   {
    "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",

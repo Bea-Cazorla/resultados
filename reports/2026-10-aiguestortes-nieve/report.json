@@ -98,7 +98,27 @@
     "python": "mo.trend_table(region={\"wdpa_id\": 196014}, variable=\"NDSI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\", quality={\"snow\": False})"
    },
    "slope_unit": "per year",
-   "alpha": 0.05
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "manual": [
+    {
+     "variable": "NDSI",
+     "title": "NDSI: Normalized Difference Snow Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndsi-normalized-difference-snow-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndsi-índice-de-nieve-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -127,7 +147,23 @@
      }
     },
     "python": "mo.time_series(region={\"wdpa_id\": 196014}, variable=\"NDSI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\", quality={\"snow\": False})"
-   }
+   },
+   "references": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9
+   ],
+   "manual": [
+    {
+     "variable": "NDSI",
+     "title": "NDSI: Normalized Difference Snow Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndsi-normalized-difference-snow-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndsi-índice-de-nieve-de-diferencia-normalizada"
+    }
+   ]
   }
  ],
  "files": [
@@ -163,6 +199,54 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Riggs, G. A., Hall, D. K., & Román, M. O. (2017). Overview of NASA's MODIS and Visible Infrared Imaging Radiometer Suite (VIIRS) snow-cover Earth System Data Records. Earth System Science Data, 9(2), 765–777.",
+   "doi": "10.5194/essd-9-765-2017",
+   "url": "https://doi.org/10.5194/essd-9-765-2017"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": []
 }

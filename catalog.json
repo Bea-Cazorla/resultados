@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-13T17:11:04",
+ "updated": "2026-11-21T17:35:55",
  "software": {
-  "monitoreo": "0.3.40"
+  "monitoreo": "0.3.77"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -32,23 +32,27 @@
   "trend": "Trend",
   "comparison": "Comparison of periods",
   "burn_severity": "Burn severity",
-  "map": "Map"
+  "map": "Map",
+  "animation": "Animation",
+  "areas": "Area by class",
+  "gradients": "Gradients",
+  "profile": "Seasonal profile"
  },
  "reports": [
   {
    "id": "2026-11-sierra-bermeja-incendio",
    "title": "How severe was the Sierra Bermeja fire of 2021, and how has the vegetation recovered since?",
    "question": null,
-   "summary": "The fire of September 2021 burned 8,806 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
+   "summary": "The fire of September 2021 burned 8,816 ha (dNBR), 62 % of them with moderate-high or high severity. Five summers later the burned area has 74 % of the greenness it had before (summer NDVI 0.45 against 0.60), while its unburned surroundings are as before.",
    "region": {
     "name": "Sierra Bermeja",
     "full_name": "Sierra Bermeja (Málaga, Spain)",
     "area_km2": 236,
     "bounds": [
      -5.292975,
-     36.421495,
-     -5.072241,
-     36.633977
+     36.421405,
+     -5.072127,
+     36.633979
     ]
    },
    "variables": [
@@ -589,7 +593,7 @@
    "id": "2026-10-teide-incendio",
    "title": "Which part of the park did the fire of August 2023 burn, and with what severity?",
    "question": null,
-   "summary": "956 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 559 of low severity, 318 moderate-low and 79 moderate-high.",
+   "summary": "850 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 471 of low severity, 304 moderate-low and 75 moderate-high.",
    "region": {
     "name": "Teide",
     "full_name": "Teide National Park",
@@ -597,10 +601,10 @@
     "area_km2": 188,
     "wdpa_id": 389013,
     "bounds": [
-     -16.731392,
-     28.188829,
-     -16.479614,
-     28.344075
+     -16.731495,
+     28.188737,
+     -16.47951,
+     28.344167
     ]
    },
    "variables": [

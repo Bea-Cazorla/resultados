@@ -105,8 +105,8 @@
      "stats": {
       "min": -0.047300003468990326,
       "max": 0.013040000572800636,
-      "p2": -0.0016044530784711242,
-      "p98": 0.0023322701919823888,
+      "p_low": -0.0021669222740456464,
+      "p_high": 0.0028335109353065414,
       "mean": 0.00047290379677070453,
       "count": 13846
      }
@@ -132,8 +132,8 @@
      "stats": {
       "min": -1.0,
       "max": 1.0,
-      "p2": -0.36231884360313416,
-      "p98": 0.6231883764266968,
+      "p_low": -0.43478259444236755,
+      "p_high": 0.695652186870575,
       "mean": 0.15638446289986782,
       "count": 13845
      }
@@ -144,8 +144,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -4.067922115325928,
-      "max": 4.067922115325928,
+      "min": -4.464792728424072,
+      "max": 4.464792728424072,
       "palette": [
        "#8c510a",
        "#bf812d",
@@ -154,13 +154,14 @@
        "#80cdc1",
        "#35978f",
        "#01665e"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
       "min": -3.9687044620513916,
       "max": 6.052274227142334,
-      "p2": -2.2820050716400146,
-      "p98": 4.067922115325928,
+      "p_low": -2.67887544631958,
+      "p_high": 4.464792728424072,
       "mean": 1.0466680470298413,
       "count": 13845
      }
@@ -182,8 +183,8 @@
      "stats": {
       "min": 1.4281498206258902e-09,
       "max": 1.0,
-      "p2": 4.743423414765857e-05,
-      "p98": 0.9604341387748718,
+      "p_low": 8.014637387532275e-06,
+      "p_high": 1.0,
       "mean": 0.2866708075134932,
       "count": 13845
      }
@@ -194,8 +195,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.040798747912049294,
-      "max": 0.35459385514259345,
+      "min": 0.027383859828114514,
+      "max": 0.36630768328905106,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -213,13 +214,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
       "min": -0.12380001693964005,
       "max": 0.47060003876686096,
-      "p2": 0.040798747912049294,
-      "p98": 0.35459385514259345,
+      "p_low": 0.027383859828114514,
+      "p_high": 0.36630768328905106,
       "mean": 0.2085236308588012,
       "count": 13846
      }
@@ -243,8 +245,8 @@
      "stats": {
       "min": 2.0,
       "max": 24.0,
-      "p2": 6.0,
-      "p98": 24.0,
+      "p_low": 4.0,
+      "p_high": 24.0,
       "mean": 23.0526505850065,
       "count": 13846
      }
@@ -288,7 +290,25 @@
     315,
     121
    ],
-   "resolution": 250.0
+   "resolution": 250.0,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "EVI",
+     "title": "EVI: Enhanced Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#evi-enhanced-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#evi-índice-de-vegetación-mejorado"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -316,7 +336,26 @@
     "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"EVI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\")"
    },
    "slope_unit": "per year",
-   "alpha": 0.05
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "EVI",
+     "title": "EVI: Enhanced Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#evi-enhanced-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#evi-índice-de-vegetación-mejorado"
+    }
+   ]
   },
   {
    "id": "r3",
@@ -342,7 +381,22 @@
      "step": "monthly"
     },
     "python": "mo.time_series(region={\"wdpa_id\": 389011}, variable=\"EVI\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"monthly\")"
-   }
+   },
+   "references": [
+    1,
+    2,
+    3,
+    6,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "EVI",
+     "title": "EVI: Enhanced Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#evi-enhanced-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#evi-índice-de-vegetación-mejorado"
+    }
+   ]
   }
  ],
  "files": [
@@ -384,6 +438,49 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "Didan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD13Q1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD13Q1.061"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Huete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213.",
+   "doi": "10.1016/S0034-4257(02)00096-2",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00096-2"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": []
 }

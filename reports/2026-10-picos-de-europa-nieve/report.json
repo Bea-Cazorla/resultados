@@ -105,8 +105,8 @@
      "stats": {
       "min": -31.465787887573242,
       "max": 0.004448920488357544,
-      "p2": -22.01844177246094,
-      "p98": -0.7229493021965028,
+      "p_low": -24.227195739746094,
+      "p_high": -0.41851851940155144,
       "mean": -7.4318953184007714,
       "count": 2841
      }
@@ -118,7 +118,7 @@
      "legend": {
       "type": "continuous",
       "min": 0.0,
-      "max": 65.3427322387695,
+      "max": 68.6578140258789,
       "palette": [
        "#ff0000",
        "#ff2d00",
@@ -132,13 +132,14 @@
        "#09a8ff",
        "#045fb4",
        "#000000"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": 0.0,
       "max": 77.30357360839844,
-      "p2": 0.9194074630737304,
-      "p98": 65.3427322387695,
+      "p_low": 0.5174036502838135,
+      "p_high": 68.6578140258789,
       "mean": 14.90129461082532,
       "count": 2841
      }
@@ -150,7 +151,7 @@
      "legend": {
       "type": "continuous",
       "min": 0.0,
-      "max": 65.3427322387695,
+      "max": 68.6578140258789,
       "palette": [
        "#ff0000",
        "#ff2d00",
@@ -164,13 +165,14 @@
        "#09a8ff",
        "#045fb4",
        "#000000"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": 0.0,
       "max": 67.56700897216797,
-      "p2": 0.0,
-      "p98": 47.22276306152342,
+      "p_low": 0.0,
+      "p_high": 55.08558349609369,
       "mean": 7.469399290521908,
       "count": 2841
      }
@@ -220,7 +222,23 @@
     83,
     55
    ],
-   "resolution": 500.0
+   "resolution": 500.0,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "manual": [
+    {
+     "variable": "NDSI",
+     "title": "NDSI: Normalized Difference Snow Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndsi-normalized-difference-snow-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndsi-índice-de-nieve-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -255,6 +273,22 @@
    "names": [
     "2001-2005",
     "2020-2024"
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "manual": [
+    {
+     "variable": "NDSI",
+     "title": "NDSI: Normalized Difference Snow Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndsi-normalized-difference-snow-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndsi-índice-de-nieve-de-diferencia-normalizada"
+    }
    ]
   }
  ],
@@ -285,6 +319,39 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Riggs, G. A., Hall, D. K., & Román, M. O. (2017). Overview of NASA's MODIS and Visible Infrared Imaging Radiometer Suite (VIIRS) snow-cover Earth System Data Records. Earth System Science Data, 9(2), 765–777.",
+   "doi": "10.5194/essd-9-765-2017",
+   "url": "https://doi.org/10.5194/essd-9-765-2017"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": []
 }

@@ -105,8 +105,8 @@
      "stats": {
       "min": -0.44755661487579346,
       "max": 0.37012672424316406,
-      "p2": -0.07032674789428711,
-      "p98": 0.03305582523345945,
+      "p_low": -0.08313575267791748,
+      "p_high": 0.042157033681869543,
       "mean": -0.01531138816302479,
       "count": 578397
      }
@@ -117,8 +117,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.15426991403102874,
-      "max": 0.8178587865829466,
+      "min": 0.13499994039535523,
+      "max": 0.8329822921752932,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -136,13 +136,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": 0.011182434856891632,
       "max": 0.9236525893211365,
-      "p2": 0.1624135810136795,
-      "p98": 0.8178587865829466,
+      "p_low": 0.14293198466300963,
+      "p_high": 0.8329822921752932,
       "mean": 0.509841384106552,
       "count": 578397
      }
@@ -153,8 +154,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": 0.15426991403102874,
-      "max": 0.8178587865829466,
+      "min": 0.13499994039535523,
+      "max": 0.8329822921752932,
       "palette": [
        "#0000ff",
        "#df923d",
@@ -172,13 +173,14 @@
        "#012e01",
        "#011d01",
        "#011301"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
       "min": 0.013118108734488487,
       "max": 0.9209572076797485,
-      "p2": 0.15426991403102874,
-      "p98": 0.791537675857544,
+      "p_low": 0.13499994039535523,
+      "p_high": 0.8078917121887208,
       "mean": 0.4945299959435401,
       "count": 578397
      }
@@ -226,7 +228,24 @@
     925,
     1353
    ],
-   "resolution": 20.0
+   "resolution": 20.0,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -258,6 +277,23 @@
    "names": [
     "2018-2021",
     "2023"
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
    ]
   }
  ],
@@ -288,6 +324,46 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], October 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2018-2023"
+ ]
 }

@@ -3,9 +3,9 @@
  "id": "2026-10-teide-incendio",
  "title": "Which part of the park did the fire of August 2023 burn, and with what severity?",
  "question": null,
- "summary": "956 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 559 of low severity, 318 moderate-low and 79 moderate-high.",
- "answer": "The severity was classified with the dNBR and the official scale of the USGS (Key and Benson, 2006), the method that UN-SPIDER recommends for Earth Engine. Within the park, 956 ha have a burn signal (dNBR ≥ 0.10): 559 of low severity, 318 of moderate-low and 79 of moderate-high; there is hardly any high severity. All the damage is on the north-eastern edge, next to the Corona Forestal Natural Park.\n\nDuring the emergency, about 2,300 ha of the park were said to be affected: the difference should be checked against the final perimeter of the fire, because the dNBR measures the change of the vegetation, which is weak where the summit scrub is sparse or where the fire passed with low intensity. The regrowth on the northern edge reflects the difference of season between the two periods, not effects of the fire.",
- "method": "Data: NBR of Sentinel-2 (10 m), median from 15 May to 14 August 2023 (before the fire) and from 15 September to 30 November 2023 (after). MCP tool: burn_severity; 1.1 minutes of computation in Google Earth Engine.\n\ndNBR = NBR before − NBR after, classified with the scale of the USGS (Key and Benson, 2006) and drawn with the colours of UN-SPIDER. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow. Comparing periods of different seasons mixes the seasonal change with the effect of the fire: equivalent periods should be chosen when possible.",
+ "summary": "850 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 471 of low severity, 304 moderate-low and 75 moderate-high.",
+ "answer": "The severity was classified with the dNBR and the official scale of the USGS (Key and Benson, 2006), the method that UN-SPIDER recommends for Earth Engine. Within the park, 850 ha have a burn signal (dNBR ≥ 0.10): 471 of low severity, 304 of moderate-low and 75 of moderate-high; there is hardly any high severity. All the damage is on the north-eastern edge, next to the Corona Forestal Natural Park.\n\nDuring the emergency, about 2,300 ha of the park were said to be affected: the difference should be checked against the final perimeter of the fire, because the dNBR measures the change of the vegetation, which is weak where the summit scrub is sparse or where the fire passed with low intensity. The regrowth on the northern edge reflects the difference of season between the two periods, not effects of the fire.",
+ "method": "Data: NBR of Sentinel-2 (20 m, the pixel of its band B12), median from 15 May to 14 August 2023 (before the fire) and from 15 September to 30 November 2023 (after). MCP tool: burn_severity; 0.9 minutes of computation in Google Earth Engine.\n\ndNBR = NBR before − NBR after, classified with the scale of the USGS (Key and Benson, 2006) and drawn with the colours of UN-SPIDER. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow. Comparing periods of different seasons mixes the seasonal change with the effect of the fire: equivalent periods should be chosen when possible.",
  "sections": [
   {
    "title": "Compared with REMOTE",
@@ -27,10 +27,10 @@
   "area_km2": 188,
   "wdpa_id": 389013,
   "bounds": [
-   -16.731392,
-   28.188829,
-   -16.479614,
-   28.344075
+   -16.731495,
+   28.188737,
+   -16.47951,
+   28.344167
   ]
  },
  "variables": [
@@ -83,7 +83,7 @@
    "id": "r1",
    "kind": "map",
    "title": "Severity of the fire of August 2023 (dNBR and USGS scale)",
-   "caption": "Severity class of each 10 m pixel according to the dNBR (NBR before − NBR after), with the colours of UN-SPIDER. The GeoTIFF also has the dNBR and the NBR before and after.",
+   "caption": "Severity class of each 20 m pixel according to the dNBR (NBR before − NBR after), with the colours of UN-SPIDER. The GeoTIFF also has the dNBR and the NBR before and after.",
    "tool": "burn_severity",
    "cog": "maps/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.tif",
    "nodata": -9999,
@@ -94,8 +94,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.2790324378013609,
-      "max": 0.2790324378013609,
+      "min": -0.3502530011534686,
+      "max": 0.3502530011534686,
       "palette": [
        "#a50026",
        "#d73027",
@@ -108,15 +108,16 @@
        "#66bd63",
        "#1a9850",
        "#006837"
-      ]
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
      },
      "stats": {
-      "min": -0.4349820613861084,
-      "max": 0.7742763757705688,
-      "p2": -0.1172573147714138,
-      "p98": 0.2790324378013609,
-      "mean": 0.014000180136729242,
-      "count": 1874630
+      "min": -0.314838171005249,
+      "max": 0.6917816400527954,
+      "p_low": -0.14054665490984916,
+      "p_high": 0.3502530011534686,
+      "mean": 0.013766266454191132,
+      "count": 470040
      }
     },
     {
@@ -180,10 +181,10 @@
      "stats": {
       "min": -2.0,
       "max": 4.0,
-      "p2": -1.0,
-      "p98": 2.0,
-      "mean": 0.04828899569515051,
-      "count": 1874630
+      "p_low": -1.0,
+      "p_high": 2.0,
+      "mean": 0.04250276572206621,
+      "count": 470040
      }
     },
     {
@@ -192,8 +193,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.33026549220085144,
-      "max": 0.2378512513637539,
+      "min": -0.36753850638866425,
+      "max": 0.28248763978481295,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -204,15 +205,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.6105263233184814,
-      "max": 0.4932630658149719,
-      "p2": -0.1676020249724388,
-      "p98": 0.17023749798536278,
-      "mean": 0.005542916371228664,
-      "count": 1874630
+      "min": -0.563960611820221,
+      "max": 0.4340288043022156,
+      "p_low": -0.2037246210873127,
+      "p_high": 0.19387246295809726,
+      "mean": 0.00616109461579437,
+      "count": 470040
      }
     },
     {
@@ -221,8 +223,8 @@
      "unit": "",
      "legend": {
       "type": "continuous",
-      "min": -0.33026549220085144,
-      "max": 0.2378512513637539,
+      "min": -0.36753850638866425,
+      "max": 0.28248763978481295,
       "palette": [
        "#7a0403",
        "#c0392b",
@@ -233,15 +235,16 @@
        "#7fbc41",
        "#4d9221",
        "#276419"
-      ]
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
      },
      "stats": {
-      "min": -0.74748694896698,
-      "max": 0.574492335319519,
-      "p2": -0.33026549220085144,
-      "p98": 0.2378512513637539,
-      "mean": -0.008299634925373762,
-      "count": 1888058
+      "min": -0.6167883276939392,
+      "max": 0.556563138961792,
+      "p_low": -0.36753850638866425,
+      "p_high": 0.28248763978481295,
+      "mean": -0.007438852946698566,
+      "count": 473395
      }
     }
    ],
@@ -264,22 +267,40 @@
    "crs": "EPSG:32628",
    "proj4": "+proj=utm +zone=28 +datum=WGS84 +units=m +no_defs",
    "extent": [
-    330290.0,
-    3119330.0,
-    354770.0,
-    3136210.0
+    330280.0,
+    3119320.0,
+    354780.0,
+    3136220.0
    ],
    "bounds": [
-    -16.731392,
-    28.188829,
-    -16.479614,
-    28.344075
+    -16.731495,
+    28.188737,
+    -16.47951,
+    28.344167
    ],
    "size": [
-    2448,
-    1688
+    1225,
+    845
    ],
-   "resolution": 10.0
+   "resolution": 20.0,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
   },
   {
    "id": "r2",
@@ -357,8 +378,28 @@
     }
    ],
    "burned_ha": {
-    "El Teide": 956.4180278244552
-   }
+    "El Teide": 849.7835391022683
+   },
+   "index": "dNBR",
+   "burned_min": 0.1,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
   }
  ],
  "files": [
@@ -366,13 +407,13 @@
    "path": "maps/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.tif",
    "title": "Map (GeoTIFF): Severity of the fire of August 2023 (dNBR and USGS scale)",
    "type": "GeoTIFF",
-   "bytes": 30371143
+   "bytes": 7622014
   },
   {
    "path": "data/burn_severity_Sentinel-2_2023-05-15_2023-08-14_2023-09-15_2023-11-30.csv",
    "title": "Table (CSV): Severity of the fire of August 2023 (dNBR and USGS scale)",
    "type": "CSV",
-   "bytes": 935
+   "bytes": 954
   },
   {
    "path": "files/informe.pdf",
@@ -382,6 +423,51 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.22"
- }
+  "monitoreo": "0.3.77"
+ },
+ "references": [
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "García, M. J. L., & Caselles, V. (1991). Mapping burns and natural reforestation using Thematic Mapper data. Geocarto International, 6(1), 31–37.",
+   "doi": "10.1080/10106049109354290",
+   "url": "https://doi.org/10.1080/10106049109354290"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Key, C. H., & Benson, N. C. (2006). Landscape assessment (LA): Sampling and analysis methods. In D. C. Lutes, R. E. Keane, J. F. Caratti, C. H. Key, N. C. Benson, S. Sutherland, & L. J. Gangi (Eds.), FIREMON: Fire effects monitoring and inventory system (Gen. Tech. Rep. RMRS-GTR-164-CD, pp. LA-1–LA-55). USDA Forest Service, Rocky Mountain Research Station.",
+   "doi": null,
+   "url": "https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr164/rmrs_gtr164_13_land_assess.pdf"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2023"
+ ]
 }
