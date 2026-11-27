@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-27T16:16:04",
+ "updated": "2026-11-27T16:20:51",
  "software": {
   "monitoreo": "0.3.88"
  },
@@ -224,7 +224,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -301,7 +302,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -370,7 +372,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -453,7 +456,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -522,7 +526,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -591,7 +596,8 @@
     "Network of National Parks"
    ],
    "tags": [
-    "borrador"
+    "borrador",
+    "EVEREST"
    ],
    "license": {
     "id": "CC-BY-4.0",
