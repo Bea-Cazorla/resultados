@@ -8,10 +8,6 @@
  "method": "Data: EVI of MODIS (250 m), 2001-2024. MCP tools: trend_table, download_trend and time_series; 2 minutes of computation in Google Earth Engine.\n\nTrends with the Mann-Kendall test (significant if p < 0.05) and Sen's slope, of each month for the mean EVI of the park and of the mean annual EVI in each pixel. Value of the park: mean of its pixels of the mean of the images of each month. Per-pixel filters of MonitorEO: clouds and shadows (quality band of MODIS), water, snow and aerosols.",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "It is the same kind of product as the EVI trend of REMOTE. MonitorEO adds the Mann-Kendall p-value in each month and in each pixel, the slope in units per year and the data: a CSV by months and a GeoTIFF with six bands (slope, τ, Z, p-value, initial value and years with data)."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«Compute the trend of each month of the MODIS EVI between 2001 and 2024 in the Sierra Nevada National Park and download the map of the annual trend per pixel.»"
   }
@@ -64,8 +60,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -291,6 +289,7 @@
     121
    ],
    "resolution": 250.0,
+   "basemap": "osm",
    "references": [
     1,
     2,
@@ -429,16 +428,10 @@
    "title": "Chart (PNG): Monthly mean EVI of the park, 2001-2024",
    "type": "PNG",
    "bytes": 139931
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {

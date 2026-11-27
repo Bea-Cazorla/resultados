@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-21T17:35:55",
+ "updated": "2026-11-27T16:16:04",
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -160,6 +160,9 @@
     "Sierra Bermeja",
     "Málaga"
    ],
+   "tags": [
+    "borrador"
+   ],
    "license": {
     "id": "CC-BY-4.0",
     "name": "CC BY 4.0",
@@ -218,8 +221,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -293,8 +298,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -360,8 +367,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -441,8 +450,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -508,8 +519,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -575,8 +588,10 @@
    ],
    "collection": "Network of National Parks, October 2026",
    "keywords": [
-    "Network of National Parks",
-    "REMOTE"
+    "Network of National Parks"
+   ],
+   "tags": [
+    "borrador"
    ],
    "license": {
     "id": "CC-BY-4.0",
@@ -588,73 +603,6 @@
    "thumbnail": "reports/2026-10-sierra-nevada-verdor/thumbnail.png",
    "maps": 1,
    "charts": 2
-  },
-  {
-   "id": "2026-10-teide-incendio",
-   "title": "Which part of the park did the fire of August 2023 burn, and with what severity?",
-   "question": null,
-   "summary": "850 ha burned on the north-eastern edge according to the dNBR and the USGS scale: 471 of low severity, 304 moderate-low and 75 moderate-high.",
-   "region": {
-    "name": "Teide",
-    "full_name": "Teide National Park",
-    "designation": "National Park",
-    "area_km2": 188,
-    "wdpa_id": 389013,
-    "bounds": [
-     -16.731495,
-     28.188737,
-     -16.47951,
-     28.344167
-    ]
-   },
-   "variables": [
-    {
-     "variable": "NBR",
-     "sensor": "Sentinel-2",
-     "name": "Normalized Burn Ratio",
-     "unit": ""
-    }
-   ],
-   "analyses": [
-    {
-     "id": "burn_severity",
-     "name": "Burn severity"
-    }
-   ],
-   "periods": [
-    [
-     "2023-05-15",
-     "2023-08-14"
-    ],
-    [
-     "2023-09-15",
-     "2023-11-30"
-    ]
-   ],
-   "years": [
-    2023,
-    2023
-   ],
-   "published": "2026-10-29",
-   "authors": [
-    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
-    "Universidad de Granada"
-   ],
-   "collection": "Network of National Parks, October 2026",
-   "keywords": [
-    "Network of National Parks",
-    "REMOTE"
-   ],
-   "license": {
-    "id": "CC-BY-4.0",
-    "name": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
-    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
-   },
-   "path": "reports/2026-10-teide-incendio/report.json",
-   "thumbnail": "reports/2026-10-teide-incendio/thumbnail.png",
-   "maps": 1,
-   "charts": 1
   }
  ]
 }

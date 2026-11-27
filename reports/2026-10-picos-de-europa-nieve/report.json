@@ -8,10 +8,6 @@
  "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2020-2024 against 2001-2005. MCP tools: compare_series and download_comparison; 41 seconds of computation in Google Earth Engine.\n\nMean of the park of the mean snow index of each month in each period; the map is the difference of the mean index from March to May between the two periods. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "REMOTE has no snow variables, and its anomalies are computed against the mean of the whole series. MonitorEO compares any two periods, month by month, and delivers the map of the difference with the two periods as bands of the GeoTIFF."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«Compare the snow of each month of 2020-2024 with that of 2001-2005 in the Picos de Europa National Park and make the map of the difference in spring.»"
   }
@@ -64,8 +60,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -223,6 +221,7 @@
     55
    ],
    "resolution": 500.0,
+   "basemap": "osm",
    "references": [
     1,
     2,
@@ -310,16 +309,10 @@
    "title": "Chart (PNG): Mean snow index of each month in 2001-2005 and in 2020-2024",
    "type": "PNG",
    "bytes": 72404
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {

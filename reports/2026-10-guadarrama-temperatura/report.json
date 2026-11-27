@@ -8,10 +8,6 @@
  "method": "Data: land surface temperature of MODIS Terra (1 km, mid-morning), from June to August of 2001 to 2024, and of Landsat 8 and 9 (30 m), of the summer of 2023. MCP tools: trend_table, time_series and download_image; 1.8 minutes of computation in Google Earth Engine.\n\nTrend with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean temperature of the park from June to August of each year. Per-pixel filters of MonitorEO: clouds and shadows, water, snow and aerosols.",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "REMOTE does not include the land surface temperature. MonitorEO computes it with MODIS (daily, since 2000) and with Landsat (30 m, since 1984), and does the same with evapotranspiration, albedo, snow or the water indices."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«Has the surface temperature in summer increased in the Sierra de Guadarrama National Park since 2001? Also download the Landsat map of the summer of 2023.»"
   }
@@ -78,8 +74,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -166,6 +164,7 @@
     1112
    ],
    "resolution": 30.0,
+   "basemap": "osm",
    "references": [
     1,
     2,
@@ -328,16 +327,10 @@
    "title": "Chart (PNG): Trend of the summer land surface temperature, 2001-2024",
    "type": "PNG",
    "bytes": 23453
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {

@@ -8,10 +8,6 @@
  "method": "Data: NDVI of Sentinel-2, 2023 against 2018-2021. MCP tools: compare_series and download_comparison; 5.5 minutes of computation in Google Earth Engine.\n\nMean of the park of the mean NDVI of each month in each period; the map is the difference of the median NDVI from June to September between 2023 and 2018-2021, with 20 m pixels. Per-pixel filters of MonitorEO: clouds and shadows (Cloud Score+), water and snow.",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "REMOTE shows the anomaly of each date against the mean of the whole series, which includes the dry years themselves. MonitorEO compares with the reference period one chooses (here, the years before the drought), at 10 or 20 m."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«Compare the Sentinel-2 NDVI of 2023 with that of 2018-2021 in the Sierra de las Nieves National Park, month by month, and make the map of the difference in summer.»"
   }
@@ -64,8 +60,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -229,6 +227,7 @@
     1353
    ],
    "resolution": 20.0,
+   "basemap": "osm",
    "references": [
     1,
     2,
@@ -315,16 +314,10 @@
    "title": "Chart (PNG): Mean NDVI of each month in 2018-2021 and in 2023",
    "type": "PNG",
    "bytes": 82070
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {

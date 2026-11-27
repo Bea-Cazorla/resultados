@@ -8,10 +8,6 @@
  "method": "Data: NDVI of Landsat 5, 7, 8 and 9 (30 m), July and August of 1985 to 2024 (2012 has no images). MCP tools: trend_table (three periods), download_trend and time_series; 2.6 minutes of computation in Google Earth Engine.\n\nTrend with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean NDVI of July and August of each year, for the park and in each pixel. Per-pixel filters of MonitorEO: clouds and shadows (quality band of Landsat), water, snow and aerosols.",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "It is the main product of REMOTE: the Landsat trend since 1984. MonitorEO reproduces it with the p-value of each pixel and lets one change, in seconds, the period, the season or the area to check whether a trend is robust, which a precomputed map does not allow."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«Compute the trend of the NDVI of July and August with Landsat from 1985 to 2024 in the Ordesa y Monte Perdido National Park, and repeat it with Landsat 5 and 7 only.»"
   }
@@ -72,8 +68,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -303,6 +301,7 @@
     702
    ],
    "resolution": 30.0,
+   "basemap": "osm",
    "references": [
     1,
     2,
@@ -631,16 +630,10 @@
    "title": "Chart (PNG): Trend 2013-2024 (Landsat 8 and 9)",
    "type": "PNG",
    "bytes": 29106
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {

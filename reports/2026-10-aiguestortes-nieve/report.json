@@ -8,10 +8,6 @@
  "method": "Data: snow index (NDSI ×100) of MODIS Terra (MOD10A1, 500 m), 2001-2024. MCP tools: trend_table and time_series; 1.1 minutes of computation in Google Earth Engine.\n\nTrend of each month with the Mann-Kendall test (significant if p < 0.05) and Sen's slope of the mean index of the park in that month of each year. Per-pixel filters of MonitorEO: clouds and water (the snow filter is not applied to the snow index).",
  "sections": [
   {
-   "title": "Compared with REMOTE",
-   "text": "Snow is not in REMOTE. In MonitorEO, the same analysis by months works for any variable (greenness, snow, temperature, water) and any period, and for each polygon it is given: for example, each valley or each lake basin of the park."
-  },
-  {
    "title": "Request to the AI assistant",
    "text": "«In which months has snow decreased in the Aigüestortes National Park since 2001?»"
   }
@@ -58,8 +54,10 @@
  ],
  "collection": "Network of National Parks, October 2026",
  "keywords": [
-  "Network of National Parks",
-  "REMOTE"
+  "Network of National Parks"
+ ],
+ "tags": [
+  "borrador"
  ],
  "license": {
   "id": "CC-BY-4.0",
@@ -190,16 +188,10 @@
    "title": "Chart (PNG): Monthly mean snow index of the park, 2001-2024",
    "type": "PNG",
    "bytes": 153065
-  },
-  {
-   "path": "files/informe.pdf",
-   "title": "Report «MonitorEO para el seguimiento de la Red de Parques Nacionales» (PDF in Spanish, 12 pages)",
-   "type": "PDF",
-   "bytes": 1903093
   }
  ],
  "software": {
-  "monitoreo": "0.3.77"
+  "monitoreo": "0.3.88"
  },
  "references": [
   {
