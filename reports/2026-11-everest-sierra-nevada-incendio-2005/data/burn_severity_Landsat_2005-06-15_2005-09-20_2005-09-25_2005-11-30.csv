@@ -1,0 +1,15 @@
+region,class,label,dnbr_min,dnbr_max,ha,sensor,before,after,metric,scale_m
+afectada,-2,"Enhanced regrowth, high",,-0.25,7.305731459314685,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,-1,"Enhanced regrowth, low",-0.25,-0.1,16.41988481229894,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,0,Unburned,-0.1,0.1,180.62766529330364,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,1,Low severity,0.1,0.27,602.6077114687238,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,2,Moderate-low severity,0.27,0.44,1040.8977104956482,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,3,Moderate-high severity,0.44,0.66,947.1457931691896,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+afectada,4,High severity,0.66,,587.9396952407922,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,-2,"Enhanced regrowth, high",,-0.25,64.30986577852138,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,-1,"Enhanced regrowth, low",-0.25,-0.1,590.8713247172037,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,0,Unburned,-0.1,0.1,5493.235421534321,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,1,Low severity,0.1,0.27,905.9746134318523,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,2,Moderate-low severity,0.27,0.44,23.365464666939534,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,3,Moderate-high severity,0.44,0.66,2.1616237670898437,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0
+control,4,High severity,0.66,,0.0,Landsat,2005-06-15/2005-09-20,2005-09-25/2005-11-30,median,30.0

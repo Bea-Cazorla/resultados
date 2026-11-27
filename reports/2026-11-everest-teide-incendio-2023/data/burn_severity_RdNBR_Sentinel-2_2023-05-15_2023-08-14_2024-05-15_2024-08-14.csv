@@ -1,0 +1,5 @@
+region,class,label,rdnbr_min,rdnbr_max,ha,index,sensor,before,after,metric,scale_m
+incendio_2023_s2,0,Unchanged,,0.069,1.4872638758161958,RdNBR,Sentinel-2,2023-05-15/2023-08-14,2024-05-15/2024-08-14,median,20.0
+incendio_2023_s2,1,Low severity,0.069,0.316,43.552706124471015,RdNBR,Sentinel-2,2023-05-15/2023-08-14,2024-05-15/2024-08-14,median,20.0
+incendio_2023_s2,2,Moderate severity,0.316,0.641,166.4489867508473,RdNBR,Sentinel-2,2023-05-15/2023-08-14,2024-05-15/2024-08-14,median,20.0
+incendio_2023_s2,3,High severity,0.641,,572.2031950689574,RdNBR,Sentinel-2,2023-05-15/2023-08-14,2024-05-15/2024-08-14,median,20.0

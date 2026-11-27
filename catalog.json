@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-27T16:20:51",
+ "updated": "2026-11-27T16:23:39",
  "software": {
-  "monitoreo": "0.3.88"
+  "monitoreo": "0.3.89"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -39,6 +39,1085 @@
   "profile": "Seasonal profile"
  },
  "reports": [
+  {
+   "id": "2026-11-everest-ordesa-alud-1996",
+   "title": "¿Cuánto bosque destruyó el alud de La Canal del invierno 1995-96 en Ordesa y se ha recuperado desde entonces?",
+   "question": null,
+   "summary": "El alud del invierno 1995-96 (entre el 23 de noviembre de 1995 y el 27 de febrero de 1996) arrasó 6,6 ha de pinar en el trayecto de La Canal, con 240 m de anchura a 1450 m (256 m según el OAPN), y bajó el NBR de verano un 41 %. Frente a un pinar de control, el NDVI volvió en 7-8 años y el NBR en 19-20, pero el albedo no se ha recuperado (3 %) y el canal tiene hoy una fenología caducifolia: un estado nuevo, no la vuelta al pinar.",
+   "region": {
+    "name": "Ordesa y Monte Perdido",
+    "full_name": "Parque Nacional de Ordesa y Monte Perdido (Huesca, Aragón)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 893,
+    "area_km2": 156.9,
+    "bounds": [
+     -0.117641,
+     42.627999,
+     -0.04246,
+     42.681929
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Landsat",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "ALBEDO",
+     "sensor": "Landsat",
+     "name": "Albedo",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "map",
+     "name": "Map"
+    }
+   ],
+   "periods": [
+    [
+     "1984-03-16",
+     "2025-12-31"
+    ],
+    [
+     "1985-01-01",
+     "1995-12-31"
+    ],
+    [
+     "1995-07-01",
+     "1995-09-30"
+    ],
+    [
+     "1996-07-01",
+     "1996-09-30"
+    ],
+    [
+     "1997-01-01",
+     "2011-12-31"
+    ],
+    [
+     "1997-07-01",
+     "1997-09-30"
+    ],
+    [
+     "2016-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2025-07-01",
+     "2025-09-30"
+    ]
+   ],
+   "years": [
+    1984,
+    2025
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "alud",
+    "avalancha",
+    "perturbación",
+    "resiliencia",
+    "NBR",
+    "NDVI",
+    "Landsat",
+    "Ordesa",
+    "Pirineo"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-ordesa-alud-1996/report.json",
+   "thumbnail": "reports/2026-11-everest-ordesa-alud-1996/thumbnail.png",
+   "maps": 3,
+   "charts": 5
+  },
+  {
+   "id": "2026-11-everest-aiguestortes-decaimiento-2012",
+   "title": "¿Se ve desde el satélite el decaimiento del pino negro en la solana de Sant Maurici?",
+   "question": null,
+   "summary": "Sí, como una deriva lenta con dos caídas. En la solana de Sant Maurici (218 ha de pinar) el NDVI de verano de Landsat ha perdido el 39 % de su ventaja sobre el control (0,070 en 1985–2011 y 0,043 en 2013–2026; −0,0118 por década, p < 0,0001) y el LSWI el 30 %; en 2013–2026 el 12,3 % del pinar (20 ha) baja de forma significativa frente al 4,0 % del control, una mortalidad dispersa que se acelera tras 2017 y 2022 y no se recupera.",
+   "region": {
+    "name": "Parc Nacional d'Aigüestortes i Estany de Sant Maurici",
+    "designation": "Parque Nacional",
+    "wdpa_id": 196014,
+    "area_km2": 139.3,
+    "bounds": [
+     0.79102,
+     42.50767,
+     1.071233,
+     42.635236
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "areas",
+     "name": "Area by class"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2011-12-31"
+    ],
+    [
+     "2013-01-01",
+     "2026-09-30"
+    ],
+    [
+     "2013-01-01",
+     "2026-10-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "decaimiento forestal",
+    "pino negro",
+    "Pinus uncinata",
+    "escolítidos",
+    "sequía",
+    "NDVI",
+    "LSWI",
+    "Landsat",
+    "BACI",
+    "Mann-Kendall",
+    "Aigüestortes"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-aiguestortes-decaimiento-2012/report.json",
+   "thumbnail": "reports/2026-11-everest-aiguestortes-decaimiento-2012/thumbnail.png",
+   "maps": 1,
+   "charts": 6
+  },
+  {
+   "id": "2026-11-everest-guadarrama-incendio-2019",
+   "title": "¿Qué severidad tuvo el incendio de La Granja de 2019 en el Parque Nacional de la Sierra de Guadarrama y cuánto se ha recuperado la vegetación desde entonces?",
+   "question": null,
+   "summary": "El incendio de agosto de 2019 quemó 418,0 ha (Sentinel-2), 298,8 ha de ellas dentro del Parque Nacional, y el 82,4 % de esa parte tuvo severidad dNBR moderada-alta o alta. A los 7,3 años ninguna variable de carbono o agua ha vuelto a la referencia: frente al control, el NDVI ha recuperado el 30–32 % de la pérdida en el pinar y el 28–31 % en el piornal.",
+   "region": {
+    "name": "Parque Nacional de la Sierra de Guadarrama",
+    "designation": "Parque Nacional",
+    "wdpa_id": 555546231,
+    "area_km2": 339.6,
+    "bounds": [
+     -3.992143,
+     40.883158,
+     -3.939823,
+     40.906291
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "RdNBR",
+     "sensor": "Sentinel-2",
+     "name": "Relative differenced Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "ALBEDO",
+     "sensor": "Sentinel-2",
+     "name": "Albedo",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2013-04-01",
+     "2019-07-31"
+    ],
+    [
+     "2017-03-28",
+     "2026-10-31"
+    ],
+    [
+     "2019-07-01",
+     "2019-08-03"
+    ],
+    [
+     "2019-08-08",
+     "2019-09-30"
+    ],
+    [
+     "2020-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2020-07-01",
+     "2020-08-31"
+    ],
+    [
+     "2020-08-01",
+     "2026-07-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "dNBR",
+    "RdNBR",
+    "recuperación posincendio",
+    "resiliencia",
+    "Pinus sylvestris",
+    "piornal",
+    "Sierra de Guadarrama"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-guadarrama-incendio-2019/report.json",
+   "thumbnail": "reports/2026-11-everest-guadarrama-incendio-2019/thumbnail.png",
+   "maps": 2,
+   "charts": 8
+  },
+  {
+   "id": "2026-11-everest-picos-de-europa-helada-2017",
+   "title": "¿Cuánto defolió la helada tardía de abril de 2017 los hayedos y robledales de los Picos de Europa, y cuánto tardaron en recuperarse?",
+   "question": null,
+   "summary": "La helada de finales de abril de 2017 defolió 2.363 ha de hayedo y robledal entre 1.214 y 1.574 m: el NDVI de MODIS cayó 0,13 (−11 %; −3,8 MAD en la diferencia con el control). El verdor volvió a la normalidad a finales de julio de 2017 (RRT del NDVI 0,43 años), con un legado en la primavera de 2018 y normalidad en 2019, como la defoliación medida en campo por el OAPN (26,4 % → 21,6 % → 21 %).",
+   "region": {
+    "name": "Parque Nacional de los Picos de Europa",
+    "designation": "Parque Nacional",
+    "wdpa_id": 71213,
+    "area_km2": 660.3,
+    "bounds": [
+     -5.124138,
+     43.067656,
+     -4.612235,
+     43.32339
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LAI",
+     "sensor": "MODIS",
+     "name": "Leaf Area Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDWI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Water Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    }
+   ],
+   "periods": [
+    [
+     "2003-01-01",
+     "2016-12-31"
+    ],
+    [
+     "2003-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2010-01-01",
+     "2023-02-15"
+    ],
+    [
+     "2017-01-01",
+     "2017-12-31"
+    ],
+    [
+     "2017-05-09",
+     "2017-06-25"
+    ],
+    [
+     "2018-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2018-05-09",
+     "2018-06-25"
+    ]
+   ],
+   "years": [
+    2003,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "helada tardía",
+    "defoliación",
+    "hayedo",
+    "Fagus sylvatica",
+    "Quercus petraea",
+    "resiliencia",
+    "NDVI",
+    "MODIS",
+    "Picos de Europa"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-picos-de-europa-helada-2017/report.json",
+   "thumbnail": "reports/2026-11-everest-picos-de-europa-helada-2017/thumbnail.png",
+   "maps": 2,
+   "charts": 5
+  },
+  {
+   "id": "2026-11-everest-sierra-nevada-incendio-2005",
+   "title": "¿Qué severidad tuvo el incendio de Lanjarón de 2005 en Sierra Nevada y se ha recuperado la vegetación 21 años después?",
+   "question": null,
+   "summary": "El incendio de septiembre de 2005 quemó (dNBR ≥ 0,1) 3.179 de las 3.381 ha del perímetro oficial, 1.535 de ellas con severidad moderada-alta o alta, y 1.090 ha (32 %) están en el Parque Nacional. 21 años después, el carbono y el agua no han vuelto a su referencia frente al control (la diferencia del NDVI ha recuperado el 50 % de la caída), mientras que la temperatura de la superficie casi ha vuelto (92 % con MODIS): el pinar de repoblación ha dado paso a matorral.",
+   "region": {
+    "name": "Parque Nacional de Sierra Nevada",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 858.8,
+    "bounds": [
+     -3.548369,
+     36.918488,
+     -3.405409,
+     37.034801
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Landsat",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "EVI",
+     "sensor": "MODIS",
+     "name": "Enhanced Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "ET",
+     "sensor": "MODIS",
+     "name": "Evapotranspiration",
+     "unit": "kg/m²/8 days"
+    },
+    {
+     "variable": "LST",
+     "sensor": "MODIS",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    }
+   ],
+   "periods": [
+    [
+     "1984-03-16",
+     "2026-10-31"
+    ],
+    [
+     "1995-01-01",
+     "2004-12-31"
+    ],
+    [
+     "2000-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2000-02-18",
+     "2026-10-31"
+    ],
+    [
+     "2000-02-24",
+     "2026-10-31"
+    ],
+    [
+     "2005-06-15",
+     "2005-09-20"
+    ],
+    [
+     "2005-09-25",
+     "2005-11-30"
+    ],
+    [
+     "2006-01-01",
+     "2011-12-31"
+    ],
+    [
+     "2006-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2016-01-01",
+     "2025-12-31"
+    ]
+   ],
+   "years": [
+    1984,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "dNBR",
+    "RdNBR",
+    "recuperación post-incendio",
+    "resiliencia",
+    "Lanjarón",
+    "Sierra Nevada"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-sierra-nevada-incendio-2005/report.json",
+   "thumbnail": "reports/2026-11-everest-sierra-nevada-incendio-2005/thumbnail.png",
+   "maps": 1,
+   "charts": 8
+  },
+  {
+   "id": "2026-11-everest-peneda-geres-incendio-2016",
+   "title": "¿Qué severidad tuvieron los incendios de agosto de 2016 en la Peneda y cuánto se ha recuperado el ecosistema diez años después?",
+   "question": null,
+   "summary": "Los incendios de agosto de 2016 quemaron 4.332 ha del parque según el ICNF (4.175 ha con dNBR ≥ 0,1 en Landsat 8); en la zona afectada (3.471 ha) la mediana del dNBR es 0,447 y el 44 % tuvo severidad moderada-alta o alta. Diez años después el NDVI ha vuelto a su nivel previo (a los 4,8 años; 6,7 frente al control), pero el EVI y el LAI siguen al 78–81 % y el sector B, el más severo y sin fuegos desde 2009, no se ha recuperado frente al control.",
+   "region": {
+    "name": "Peneda-Gerês",
+    "full_name": "Parque Nacional da Peneda-Gerês (Portugal)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 860,
+    "area_km2": 695.9,
+    "bounds": [
+     -8.398244,
+     41.800739,
+     -8.137319,
+     42.033391
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Landsat",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "RdNBR",
+     "sensor": "Landsat",
+     "name": "Relative differenced Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "LST",
+     "sensor": "MODIS",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "areas",
+     "name": "Area by class"
+    }
+   ],
+   "periods": [
+    [
+     "2000-02-18",
+     "2026-11-26"
+    ],
+    [
+     "2000-02-24",
+     "2026-11-26"
+    ],
+    [
+     "2013-03-18",
+     "2016-07-31"
+    ],
+    [
+     "2013-03-18",
+     "2026-11-26"
+    ],
+    [
+     "2016-05-01",
+     "2016-07-31"
+    ],
+    [
+     "2016-08-15",
+     "2016-10-15"
+    ],
+    [
+     "2016-09-01",
+     "2026-11-26"
+    ],
+    [
+     "2017-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-05-01",
+     "2017-07-31"
+    ]
+   ],
+   "years": [
+    2000,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "dNBR",
+    "RdNBR",
+    "recuperación posincendio",
+    "resiliencia",
+    "brezal atlántico",
+    "Peneda-Gerês"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-peneda-geres-incendio-2016/report.json",
+   "thumbnail": "reports/2026-11-everest-peneda-geres-incendio-2016/thumbnail.png",
+   "maps": 2,
+   "charts": 8
+  },
+  {
+   "id": "2026-11-everest-sierra-de-las-nieves-incendio-1991",
+   "title": "¿Qué severidad tuvo el incendio de 1991 en la Sierra de las Nieves y cuánto se ha recuperado la vegetación en 35 años?",
+   "question": null,
+   "summary": "El incendio de agosto de 1991 quemó 7.458 ha dentro del perímetro oficial de REDIAM según el dNBR de Landsat 5, el 65,6 % con severidad moderada-alta o alta. El NDVI de la cicatriz volvió a su valor previo a los 11 años (2002), pero respecto a la zona de control solo ha recuperado el 82 % de la pérdida y desde 2004 se mantiene por debajo de la referencia.",
+   "region": {
+    "name": "Sierra de las Nieves",
+    "full_name": "Parque Nacional de la Sierra de las Nieves (Málaga, España)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 555700945,
+    "area_km2": 229.8,
+    "bounds": [
+     -5.06686,
+     36.5741,
+     -4.916133,
+     36.68685
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Landsat",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "LST",
+     "sensor": "Landsat",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "areas",
+     "name": "Area by class"
+    }
+   ],
+   "periods": [
+    [
+     "1984-03-16",
+     "2026-10-31"
+    ],
+    [
+     "1985-01-01",
+     "1991-07-31"
+    ],
+    [
+     "1991-05-07",
+     "1991-08-06"
+    ],
+    [
+     "1991-08-20",
+     "1991-10-31"
+    ],
+    [
+     "1992-01-01",
+     "1996-12-31"
+    ],
+    [
+     "1992-01-01",
+     "2026-10-31"
+    ],
+    [
+     "2013-04-01",
+     "2026-10-31"
+    ],
+    [
+     "2016-01-01",
+     "2026-10-31"
+    ]
+   ],
+   "years": [
+    1984,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "dNBR",
+    "RdNBR",
+    "recuperación tras el fuego",
+    "resiliencia",
+    "Landsat",
+    "Sierra de las Nieves",
+    "Málaga"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-sierra-de-las-nieves-incendio-1991/report.json",
+   "thumbnail": "reports/2026-11-everest-sierra-de-las-nieves-incendio-1991/thumbnail.png",
+   "maps": 1,
+   "charts": 8
+  },
+  {
+   "id": "2026-11-everest-teide-incendio-2023",
+   "title": "¿Con qué severidad quemó el incendio de agosto de 2023 el Parque Nacional del Teide y cuánto se ha recuperado la vegetación desde entonces?",
+   "question": null,
+   "summary": "Sentinel-2 da 802 ha quemadas dentro del parque (dNBR ≥ 0,1), frente a las 1.235 ha oficiales y las 906 ha de Copernicus EMS, y el RdNBR a un año clasifica como severidad alta el 62–73 % de lo quemado. A los 3,2 años el NDVI de la zona quemada solo ha recuperado el 38–46 % de la caída, el LSWI el 86–88 % y la LST el 53–56 %, mientras que el albedo volvió a la referencia en 1,3 años (métricas provisionales).",
+   "region": {
+    "name": "Teide",
+    "full_name": "Parque Nacional del Teide (Tenerife, Canarias, España)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389013,
+    "area_km2": 188.2,
+    "bounds": [
+     -16.731495,
+     28.188737,
+     -16.47951,
+     28.344167
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "RdNBR",
+     "sensor": "Sentinel-2",
+     "name": "Relative differenced Normalized Burn Ratio",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "ALBEDO",
+     "sensor": "Sentinel-2",
+     "name": "Albedo",
+     "unit": ""
+    },
+    {
+     "variable": "LST",
+     "sensor": "Landsat",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    }
+   ],
+   "periods": [
+    [
+     "2001-01-01",
+     "2022-12-31"
+    ],
+    [
+     "2013-04-01",
+     "2026-10-31"
+    ],
+    [
+     "2017-04-01",
+     "2026-10-31"
+    ],
+    [
+     "2017-09-01",
+     "2023-07-31"
+    ],
+    [
+     "2023-05-15",
+     "2023-08-14"
+    ],
+    [
+     "2023-09-01",
+     "2023-10-31"
+    ],
+    [
+     "2023-09-01",
+     "2026-08-31"
+    ],
+    [
+     "2024-05-15",
+     "2024-08-14"
+    ]
+   ],
+   "years": [
+    2001,
+    2026
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "dNBR",
+    "RdNBR",
+    "recuperación",
+    "resiliencia",
+    "retamar",
+    "Pinus canariensis",
+    "Teide",
+    "Tenerife"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-teide-incendio-2023/report.json",
+   "thumbnail": "reports/2026-11-everest-teide-incendio-2023/thumbnail.png",
+   "maps": 2,
+   "charts": 8
+  },
   {
    "id": "2026-11-sierra-bermeja-incendio",
    "title": "How severe was the Sierra Bermeja fire of 2021, and how has the vegetation recovered since?",

@@ -1,0 +1,8 @@
+region,class,label,dnbr_min,dnbr_max,ha,sensor,before,after,metric,scale_m
+afectada,-2,"Enhanced regrowth, high",,-0.25,0.0,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,-1,"Enhanced regrowth, low",-0.25,-0.1,0.014470179898131128,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,0,Unburned,-0.1,0.1,253.86261717096124,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,1,Low severity,0.1,0.27,726.4498194446519,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,2,Moderate-low severity,0.27,0.44,1837.5578575582667,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,3,Moderate-high severity,0.44,0.66,3378.5120466269627,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0
+afectada,4,High severity,0.66,,1515.9849986027239,Landsat,1991-05-07/1991-08-06,1991-08-20/1991-10-31,median,30.0

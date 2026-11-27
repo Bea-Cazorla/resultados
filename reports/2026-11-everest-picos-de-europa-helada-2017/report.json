@@ -1,0 +1,926 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-picos-de-europa-helada-2017",
+ "title": "¿Cuánto defolió la helada tardía de abril de 2017 los hayedos y robledales de los Picos de Europa, y cuánto tardaron en recuperarse?",
+ "question": null,
+ "summary": "La helada de finales de abril de 2017 defolió 2.363 ha de hayedo y robledal entre 1.214 y 1.574 m: el NDVI de MODIS cayó 0,13 (−11 %; −3,8 MAD en la diferencia con el control). El verdor volvió a la normalidad a finales de julio de 2017 (RRT del NDVI 0,43 años), con un legado en la primavera de 2018 y normalidad en 2019, como la defoliación medida en campo por el OAPN (26,4 % → 21,6 % → 21 %).",
+ "answer": "Severidad. La helada defolió 2.363 ha de hayedo y robledal: los píxeles de bosque del PN con anomalía z ≤ −2 del NDVI de MODIS de mayo–junio de 2017 (1.263–5.106 ha según el umbral de z, de −3 a −1). La anomalía es altitudinal: la z mediana del bosque es positiva por debajo de 1.200 m y negativa entre 1.200 y 1.500 m (−1,09; 29,7 % de píxeles con z ≤ −2) y entre 1.500 y 1.800 m (−1,49; 37,7 %). La zona afectada está entre 1.214 y 1.574 m (mediana 1.401 m), sobre todo en umbría (56 % N), en el sector suroccidental (Valdeón, Sajambre y vertiente leonesa) y en la cara sur de Liébana. En ella el NDVI medio cayó S95 = −0,13 (−11,2 % de la referencia; −3,24 MAD); en la serie diferencia afectada − control, S95 = −0,075 y −3,83 MAD, y la z de la diferencia llegó a −7,05 en la composición del 25 de mayo de 2017. El LAI (−7,39 MAD), el EVI (−4,44) y el albedo (−3,87) confirman la caída. Sentinel-2 (20 m) la confirma con otro sensor: mediana del ΔNDVI 2017 − 2018 de −0,060 en la zona afectada (633 ha por debajo de −0,1) frente a +0,024 en el control, una cota inferior porque la primavera de 2018 también fue anómala.\n\nDinámica de referencia y anomalías (tarea 3). La diferencia afectada − control ya es negativa en la composición del 23 de abril–8 de mayo de 2017 (z −1,84), cae a −4,26 el 9 de mayo, llega a −7,05 el 25 de mayo y vuelve a |z| < 1 el 28 de julio: unas 10–12 semanas, lo esperado de una defoliación por helada seguida de una segunda brotación. El control no se aparta (z −0,15 a 0,29). La helada se ve en primavera y solo en la zona afectada (z de la diferencia del NDVI −5,24), mientras que la sequía y el calor del verano de 2017 se ven en el NDWI de las dos zonas por igual (z −3,30 y −2,84). En 2018 la diferencia de primavera sigue baja (z −2,09 NDVI; −3,64 EVI) y en 2019 ya es normal (−0,35; −0,49). El deshielo de 2017 fue de los más tempranos (día 52 frente a 88 ± 20 en 2003–2016), compatible con una brotación adelantada que dejó el follaje expuesto. El NDVI de primavera no tuvo tendencia significativa ni antes (2003–2016; afectada τ −0,03, p 0,87) ni después del evento (2018–2026; τ 0,17, p 0,53), y la tendencia posterior de la diferencia es nula (τ 0,00, p 1,0): la zona afectada no ha divergido del control.\n\nTrayectorias y resiliencia (tarea 4.3). Con las métricas de Marcos et al. (2023) en la diferencia afectada − control, la variable más sensible es el LAI (−7,39 MAD), seguida del NDWI (−5,23), el EVI (−4,44), la ET (−4,33), la LST (+4,21: la copa dañada se calienta), el albedo (−3,87) y el NDVI (−3,83), que se satura en dosel denso. La energía y el agua vuelven antes (RRT de la LST 0,08 años y de la ET 0,26), luego el EVI (0,30), el NDVI (0,43), el albedo (0,52) y el LAI (0,61); el NDWI tarda 1,95 años por la sequía. El RET es de 1,04–1,30 años en NDVI, LST, ET, EVI y LAI y de 3,08 en el albedo; el NDWI no llega a un equilibrio estable antes de 2023. El % recuperado en el último año es de 100–135 % en todas las variables salvo el albedo (55 % en la zona afectada) y el LAI (86 %). Con 9 estaciones posteriores, las métricas no son provisionales.\n\nValidación. El caso está validado: cuatro informes oficiales del OAPN dan la helada «a finales de abril» de 2017 y la defoliación media del PN más alta de la serie 1992–2017 (26,4 %, +8,8 puntos), con 21,6 % en 2018 y ~21 % en 2019; la fecha, el lugar (hayedos de 1.200–1.600 m del sector suroccidental, donde están las parcelas del OAPN) y la recuperación medidos por satélite coinciden con ellos y con Olano et al. (2021) y Sangüesa-Barreda et al. (2021). Dos salvedades: la zona afectada se delimitó con el propio NDVI de 2017 y no hay defoliación publicada por parcela para un contraste cuantitativo con campo.",
+ "method": "Datos: MODIS de 2003 a octubre de 2026 en pasos de 16 días (NDVI y EVI MOD13Q1 v061, 250 m; LAI MCD15A3H, 500 m; ET MOD16A2GF/MOD16A2, 500 m; NDWI MOD09GA, 463 m, solo hasta febrero de 2023; LST MOD11A1, 1 km; albedo MCD43A3, 500 m; día de deshielo SMOD de MOD10A1 como covariable), Sentinel-2 SR armonizado a 20 m (de 2017-03-28 a octubre de 2026, y la comparación de mayo–junio de 2017 con 2018), Copernicus DEM GLO-30 y CORINE Land Cover 2018. Herramientas de MonitorEO: download_image, time_series, compare_series, trend_table, download_comparison y compare_map. Ninguna respuesta de MonitorEO dio avisos (warnings).\n\nZona afectada (2.363 ha): bosque del PN (CORINE 2018, árboles) con z ≤ −2 del NDVI de MODIS (mediana de las composiciones del 9 de mayo al 25 de junio de 2017 frente a 2003–2016, píxel a píxel, como Olano et al. 2021), en grupos de ≥ 2 píxeles de 250 m contiguos, sin los perímetros de EFFIS de 2000–2026 con 100 m de margen (45 ha del fuego de Valdeón de 2025). Zona de control (759 ha): elegida a mano, bosque del PN con z > −0,5 en 2017, en la misma franja de altitud (1.214–1.574 m, percentiles 5–95 de la afectada), a más de un píxel de la zona afectada y con la misma proporción de orientaciones (muestreo estratificado por cuadrante). Todas las series se calcularon en las dos zonas con la condición de altitud ELEVATION 1.214–1.574 m.\n\nPeriodos: referencia 2003–2016; evento 2017-04-25 (la fecha exacta de la helada no está en las fuentes); ventanas de primavera (9 de mayo–25 de junio) y de verano (12 de julio–29 de septiembre); posterior 2018–2026.\n\nMétricas: S95, DIT, RRT y RET de Marcos et al. (2023), con paso de 16 días, en la zona afectada y en la serie diferencia afectada − control, que quita la variabilidad climática del año; impacto en MAD de la referencia; z por ventana estacional frente a 2003–2016; tendencias de Mann-Kendall y Sen del NDVI anual por ventana. Las métricas y la anomalía z se calcularon fuera de MonitorEO con los CSV y GeoTIFF que escribió (scripts de EVEREST).",
+ "sections": [
+  {
+   "title": "Validación",
+   "text": "Fuentes verificadas: los informes del OAPN de seguimiento fitosanitario de 2017, 2018 y 2019 y de fenología 2008/2017 («a finales de abril una extensa helada tardía» en el PN de los Picos de Europa), Olano et al. (2021) y Sangüesa-Barreda et al. (2021).\n\nFecha: la diferencia afectada − control se aparta en la composición del 23 de abril–8 de mayo de 2017 (z −1,84), cae a −4,26 el 9 de mayo y a −7,05 el 25 de mayo; tINF del NDVI de la diferencia 2017-05-09 (DIT 0,04 años). El control no se aparta (z −0,15 a 0,29).\n\nLugar: hayedos y robledales de 1.200–1.600 m del sector suroccidental (Valdeón, Sajambre, vertiente leonesa), donde están las parcelas del OAPN. Las parcelas PIC 10 y 11 (haya y roble albar, 1.342 m, N) caen dentro de la zona afectada (z −2,59); PIC 08, 09, 13, 19 y 24 (1.103–1.592 m) tienen píxeles con z ≤ −2,5 a menos de 250 m; las parcelas por debajo de 1.000 m no muestran anomalía. El OAPN no publica la defoliación de cada parcela, así que no se puede correlacionar parcela a parcela.\n\nSuperficie: no hay superficie oficial. Por satélite, 2.363 ha (MODIS, z ≤ −2), entre 1.263 y 5.106 ha según el umbral; Sentinel-2 da 633 ha con ΔNDVI 2017 − 2018 < −0,1 dentro de la zona afectada (cota inferior).\n\nContraste independiente: el European Forest Disturbance Atlas (EFDA v2.1.1; Viana-Soto y Senf 2025) solo marca como perturbado en 2017 el 0,1 % de la zona afectada (2,4 ha), frente al 0,2 % del control: no ve la helada, como se esperaba, porque no mata el árbol. Con otro sensor, Sentinel-2 da una mediana del ΔNDVI de −0,060 en la zona afectada frente a +0,024 en el control."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "Olano et al. (2021), con NDVI de MODIS en 2003–2018: las defoliaciones por helada tardía de los hayedos ibéricos son raras (una cada ~15 años) y se concentran en los hayedos occidentales de mayor altitud. Coincide: la anomalía de 2017 se concentra por encima de 1.200 m (30–38 % del bosque con z ≤ −2, frente a < 1,5 % por debajo) y en el sector occidental-sur.\n\nNolè et al. (2018), con Landsat 8: la helada de 2016 en el sur de Italia dañó el hayedo sobre todo hacia 1.250–1.500 m y la copa se recuperó en unos 3 meses. Muy parecido a la franja de 1.214–1.574 m y a la vuelta del NDVI a la normalidad a finales de julio; en Picos el daño es mayor en umbría.\n\nMenzel et al. (2015): tras la helada de mayo de 2011 el haya rebrotó 19–38 días después y la copa estaba recuperada hacia el día 178. Coincide con el mínimo del NDVI a finales de mayo y la recuperación entre finales de junio y julio de 2017.\n\nZohner et al. (2018): la refoliación tarda ~48 días en haya y 43 en roble, y la segunda cohorte de hojas retrasa la senescencia. La duración de la señal (10–12 semanas) es compatible, pero en 2017 no se ve compensación otoñal (z de la diferencia en otoño 0,05), probablemente por la sequía del verano.\n\nBaumgarten et al. (2023): en brinzales, la helada tras la brotación redujo el crecimiento aéreo del año un 98 % en haya y un 62 % en roble. Explica que el verdor se recupere en semanas aunque el crecimiento (no medido aquí) quede penalizado; la anomalía de 2018 puede ser en parte ese legado.\n\nSangüesa-Barreda et al. (2021) describen la defoliación de los hayedos de mayor elevación en 2017 y una segunda brotación tras otra helada tardía en 2018, lo que coincide con la altitud de la zona afectada y con la anomalía de la primavera de 2018."
+  },
+  {
+   "title": "Limitaciones",
+   "text": "La zona afectada se delimitó con el propio NDVI de 2017, así que la anomalía de primavera de la diferencia afectada − control está en parte forzada por la selección (circularidad). Las pruebas independientes son la fecha de la señal (16 días), Sentinel-2, la altitud y el sector (que coinciden con las fuentes) y el comportamiento antes del evento: la diferencia de 2003–2016 no tiene tendencia (τ 0,30, p 0,15).\n\nLas variables de 500 m y 1 km (LAI, ET, NDWI, albedo, LST) mezclan la zona afectada con su entorno, así que sus impactos son conservadores. La fecha de la helada no está en las fuentes; se usa el 25 de abril de 2017. No hay defoliación por parcela publicada. En la primavera de 2018 hubo otra anomalía (posible helada) que se suma a la recuperación y no se puede separar sin temperaturas diarias. Con el paso de 16 días, la z del NDVI vuelve a |z| < 1 el 28 de julio de 2017 (~0,25 años), antes que el RRT de 0,43 años, porque la descomposición STL con ventana de un año suaviza una señal de pocas semanas. Recuperación es aquí verdor y función (NDVI, EVI, LAI, ET, LST, albedo), no crecimiento ni estructura del bosque."
+  },
+  {
+   "title": "Fuentes",
+   "text": "OAPN. Seguimiento del estado fitosanitario de las masas forestales en la Red de Parques Nacionales. Periodo 1986/2017. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/informe-fitosanitario-2017_tcm30-484093.pdf\n\nOAPN. Seguimiento de la fenología de especies forestales en la Red de Parques Nacionales. Periodo 2008/2017. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/fenologia-2017_tcm30-502374.pdf\n\nOAPN. Seguimiento del estado fitosanitario de las masas forestales en la Red de Parques Nacionales. Periodo 1986/2018. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/informe-fitosanitario-2018_tcm30-509180.pdf\n\nOAPN. Informe de resultados 2019. Seguimiento fitosanitario de la Red de Parques Nacionales. https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/seguimiento/0221_08informe_resultados_2019_fitosanitario_difusion-srdrjs442022_tcm30-539095.pdf\n\nOlano, J. M., García-Cervigón, A. I., Sangüesa-Barreda, G., et al. (2021). Satellite data and machine learning reveal the incidence of late frost defoliations on Iberian beech forests. Ecological Applications, 31. https://doi.org/10.1002/eap.2288\n\nSangüesa-Barreda, G., Rozas, V., García-Cervigón, A. I., García-Pedrero, Á., García-Hidalgo, M., Olano, J. M. (2021). Los daños por heladas tardías en los hayedos ibéricos: un reto emergente del cambio climático. Foresta, 81. https://www.forestales.net/revistas/articulos/550/completo/los_danos_por_heladas_tardias_en_los_hayedos_iberi.pdf\n\nNolè, A., Rita, A., Ferrara, A., et al. (2018). Effects of a large-scale late spring frost on a beech (Fagus sylvatica L.) dominated Mediterranean mountain forest derived from the spatio-temporal variations of NDVI. Annals of Forest Science, 75. https://doi.org/10.1007/s13595-018-0763-1\n\nMenzel, A., Zang, C., et al. (2015). Patterns of late spring frost leaf damage and recovery in a European beech (Fagus sylvatica L.) stand in south-eastern Germany based on repeated digital photographs. Frontiers in Plant Science, 6. https://doi.org/10.3389/fpls.2015.00110\n\nZohner, C. M., Rockinger, A., Renner, S. S., et al. (2018). Increased autumn productivity permits temperate trees to compensate for spring frost damage. New Phytologist, 221, 789–795. https://doi.org/10.1111/nph.15445\n\nBaumgarten, F., Gessler, A., Vitasse, Y. (2023). No risk—no fun: Penalty and recovery from spring frost damage in deciduous temperate trees. Functional Ecology, 37, 648–663. https://doi.org/10.1111/1365-2435.14243\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441"
+  }
+ ],
+ "region": {
+  "name": "Parque Nacional de los Picos de Europa",
+  "designation": "Parque Nacional",
+  "wdpa_id": 71213,
+  "area_km2": 660.3,
+  "bounds": [
+   -5.124138,
+   43.067656,
+   -4.612235,
+   43.32339
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NDVI",
+   "sensor": "Sentinel-2",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "MODIS",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LAI",
+   "sensor": "MODIS",
+   "name": "Leaf Area Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDWI",
+   "sensor": "MODIS",
+   "name": "Normalized Difference Water Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparison of periods"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  }
+ ],
+ "periods": [
+  [
+   "2003-01-01",
+   "2016-12-31"
+  ],
+  [
+   "2003-01-01",
+   "2026-10-31"
+  ],
+  [
+   "2010-01-01",
+   "2023-02-15"
+  ],
+  [
+   "2017-01-01",
+   "2017-12-31"
+  ],
+  [
+   "2017-05-09",
+   "2017-06-25"
+  ],
+  [
+   "2018-01-01",
+   "2026-10-31"
+  ],
+  [
+   "2018-05-09",
+   "2018-06-25"
+  ]
+ ],
+ "years": [
+  2003,
+  2026
+ ],
+ "published": "2026-11-27",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "keywords": [
+  "helada tardía",
+  "defoliación",
+  "hayedo",
+  "Fagus sylvatica",
+  "Quercus petraea",
+  "resiliencia",
+  "NDVI",
+  "MODIS",
+  "Picos de Europa"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "map",
+   "title": "Anomalía z del NDVI de la primavera de 2017 en el bosque del parque (MODIS)",
+   "caption": "z del NDVI de MODIS (MOD13Q1 v061, 250 m): mediana de las composiciones del 9 de mayo al 25 de junio de 2017 frente a la media y la desviación típica de 2003–2016, píxel a píxel, solo en el bosque del PN (CORINE 2018, árboles). En rojo, NDVI por debajo de lo normal; la zona afectada son los píxeles con z ≤ −2 (las dos clases rojas) en grupos de ≥ 2, sin los perímetros de EFFIS. Calculado fuera de MonitorEO con los 17 mapas de download_image (scripts de EVEREST): es la banda z de ndvi_modis_z_primavera_2017.tif.",
+   "tool": null,
+   "cog": "maps/anomalia_z_ndvi_modis_primavera_2017.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "Anomalía z del NDVI (2017 frente a 2003–2016)",
+     "label": "Anomalía z del NDVI (2017 frente a 2003–2016)",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       -3.0,
+       -2.0,
+       -1.0,
+       1.0
+      ],
+      "classes": [
+       {
+        "label": "z < −3",
+        "color": "#a50026"
+       },
+       {
+        "label": "−3 a −2",
+        "color": "#f46d43"
+       },
+       {
+        "label": "−2 a −1",
+        "color": "#fee08b"
+       },
+       {
+        "label": "−1 a 1",
+        "color": "#ffffbf"
+       },
+       {
+        "label": "z ≥ 1",
+        "color": "#66bd63"
+       }
+      ]
+     },
+     "stats": {
+      "min": -6.973814487457275,
+      "max": 2.957984685897827,
+      "p_low": -4.955179123878479,
+      "p_high": 1.8891226434707644,
+      "mean": -0.4217810060248626,
+      "count": 2978
+     }
+    }
+   ],
+   "band": "Anomalía z del NDVI (2017 frente a 2003–2016)",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    327750.0,
+    4770500.0,
+    368750.0,
+    4798000.0
+   ],
+   "bounds": [
+    -5.124138,
+    43.067656,
+    -4.612235,
+    43.32339
+   ],
+   "size": [
+    164,
+    110
+   ],
+   "resolution": 250.0,
+   "basemap": "pnoa",
+   "references": [
+    12
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "map",
+   "title": "NDVI de mayo–junio de 2017 frente a 2018 en el sector suroccidental (Sentinel-2)",
+   "caption": "Diferencia de la mediana del NDVI de Sentinel-2 (20 m) del 9 de mayo al 25 de junio de 2017 menos la de 2018 en el sector suroccidental del PN (Valdeón, Sajambre y vertiente leonesa). En rojo, menos verdor en 2017: mediana −0,060 en la zona afectada frente a +0,024 en el control. Es una cota inferior, porque la primavera de 2018 también fue anómala.",
+   "tool": "download_comparison",
+   "cog": "maps/comparison_NDVI_Sentinel-2_median_2018-05-09_2018-06-25_2017-05-09_2017-06-25.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "difference",
+     "label": "Difference (9 May 2017 - 25 Jun 2017 − 9 May 2018 - 25 Jun 2018)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.3512123227119446,
+      "max": 0.3512123227119446,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the difference in the file"
+     },
+     "stats": {
+      "min": -0.37686532735824585,
+      "max": 0.8251354694366455,
+      "p_low": -0.1895743441581726,
+      "p_high": 0.35121233373880395,
+      "mean": 0.04377622100694792,
+      "count": 561674
+     }
+    },
+    {
+     "name": "reference",
+     "label": "Reference period (9 May 2018 - 25 Jun 2018)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.03431310102343559,
+      "max": 0.9158032488822937,
+      "palette": [
+       "#0000ff",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.24082934856414795,
+      "max": 0.933854877948761,
+      "p_low": 0.03431310102343559,
+      "p_high": 0.9008158993721008,
+      "mean": 0.6178076980250571,
+      "count": 561678
+     }
+    },
+    {
+     "name": "other",
+     "label": "Other period (9 May 2017 - 25 Jun 2017)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.03431310102343559,
+      "max": 0.9158032488822937,
+      "palette": [
+       "#0000ff",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.2168891727924347,
+      "max": 0.9594204425811768,
+      "p_low": 0.04124061930924654,
+      "p_high": 0.9158032488822937,
+      "mean": 0.6317518406605803,
+      "count": 596710
+     }
+    }
+   ],
+   "band": "difference",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "download_comparison",
+    "args": {
+     "region": {
+      "bbox": [
+       -5.06,
+       43.08,
+       -4.84,
+       43.2
+      ]
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2018-05-09",
+     "end": "2018-06-25",
+     "other_start": "2017-05-09",
+     "other_end": "2017-06-25",
+     "resolution": 20
+    },
+    "python": "mo.download_comparison(region={\"bbox\": [-5.06, 43.08, -4.84, 43.2]}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2018-05-09\", end=\"2018-06-25\", other_start=\"2017-05-09\", other_end=\"2017-06-25\", resolution=20)"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    332300.0,
+    4771340.0,
+    350520.0,
+    4785100.0
+   ],
+   "bounds": [
+    -5.064139,
+    43.076235,
+    -4.836286,
+    43.203887
+   ],
+   "size": [
+    911,
+    688
+   ],
+   "resolution": 20.0,
+   "basemap": "pnoa",
+   "references": [
+    2,
+    5,
+    8,
+    12,
+    13,
+    16
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series",
+   "title": "NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "caption": "NDVI medio de MODIS (250 m) en cada composición de 16 días en la zona afectada (2.363 ha) y el control (759 ha), ambos entre 1.214 y 1.574 m. La caída de mayo–junio de 2017 solo aparece en la zona afectada (S95 −0,13; z de la diferencia −7,05 el 25 de mayo) y desaparece a finales de julio.",
+   "tool": "time_series",
+   "csv": "data/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
+   "png": "files/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 71213
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "start": "2003-01-01",
+     "end": "2026-10-31",
+     "step": "16-day",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1214,
+       "max": 1574
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 71213}}, variable=\"NDVI\", sensor=\"MODIS\", start=\"2003-01-01\", end=\"2026-10-31\", step=\"16-day\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1214, \"max\": 1574}])"
+   },
+   "references": [
+    1,
+    3,
+    5,
+    6,
+    12,
+    14,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "comparison",
+   "title": "Curva estacional del NDVI, 2003–2016 frente a 2017",
+   "caption": "NDVI medio de cada composición de 16 días en 2003–2016 y en 2017, y su diferencia (elige la zona). La brotación va de la composición del 23 de abril a la del 25 de mayo; en 2017 la zona afectada queda por debajo de su curva normal de mayo a julio y el control no.",
+   "tool": "compare_series",
+   "csv": "data/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.csv",
+   "png": "files/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "compare_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 71213
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "start": "2003-01-01",
+     "end": "2016-12-31",
+     "other_start": "2017-01-01",
+     "other_end": "2017-12-31",
+     "step": "16-day",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1214,
+       "max": 1574
+      }
+     ]
+    },
+    "python": "mo.compare_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 71213}}, variable=\"NDVI\", sensor=\"MODIS\", start=\"2003-01-01\", end=\"2016-12-31\", other_start=\"2017-01-01\", other_end=\"2017-12-31\", step=\"16-day\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1214, \"max\": 1574}])"
+   },
+   "names": [
+    "2003-2016",
+    "2017"
+   ],
+   "references": [
+    1,
+    3,
+    5,
+    6,
+    12,
+    14,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "caption": "LAI de MODIS (MCD15A3H, 500 m), la variable más sensible a la helada: −7,39 MAD en la diferencia afectada − control, RRT 0,61 años y RET 1,30 años. A 500 m la zona afectada se mezcla con su entorno, así que el impacto es conservador.",
+   "tool": "time_series",
+   "csv": "data/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
+   "png": "files/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 71213
+      }
+     },
+     "variable": "LAI",
+     "sensor": "MODIS",
+     "start": "2003-01-01",
+     "end": "2026-10-31",
+     "step": "16-day",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1214,
+       "max": 1574
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 71213}}, variable=\"LAI\", sensor=\"MODIS\", start=\"2003-01-01\", end=\"2026-10-31\", step=\"16-day\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1214, \"max\": 1574}])"
+   },
+   "references": [
+    3,
+    5,
+    10,
+    11,
+    12,
+    14,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "LAI",
+     "title": "LAI: Leaf Area Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lai-leaf-area-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lai-índice-de-área-foliar"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "series",
+   "title": "NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
+   "caption": "NDWI de MODIS (MOD09GA, 463 m), de abril a octubre, hasta febrero de 2023. La sequía del verano de 2017 se ve en las dos zonas por igual (z −3,30 y −2,84 del 12 de julio al 29 de septiembre), no como diferencia: la helada es de primavera y de la zona afectada; la sequía, de toda la franja.",
+   "tool": "time_series",
+   "csv": "data/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.csv",
+   "png": "files/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 71213
+      }
+     },
+     "variable": "NDWI",
+     "sensor": "MODIS",
+     "start": "2010-01-01",
+     "end": "2023-02-15",
+     "step": "16-day",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1214,
+       "max": 1574
+      }
+     ],
+     "season": [
+      "04-01",
+      "10-31"
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 71213}}, variable=\"NDWI\", sensor=\"MODIS\", start=\"2010-01-01\", end=\"2023-02-15\", step=\"16-day\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1214, \"max\": 1574}], season=[\"04-01\", \"10-31\"])"
+   },
+   "references": [
+    3,
+    4,
+    5,
+    12,
+    14,
+    17,
+    18
+   ],
+   "manual": [
+    {
+     "variable": "NDWI",
+     "title": "NDWI: Normalized Difference Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndwi-normalized-difference-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndwi-índice-de-agua-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del NDVI de primavera después de la helada, 2018–2026",
+   "caption": "Mann-Kendall y pendiente de Sen del NDVI medio del 9 de mayo al 25 de junio de cada año. Ninguna zona tiene tendencia significativa (afectada τ 0,17, p 0,53; control τ 0,28, p 0,30), como antes del evento (2003–2016): la zona afectada no ha divergido del control.",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.csv",
+   "png": "files/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 71213
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "start": "2018-01-01",
+     "end": "2026-10-31",
+     "step": "annual",
+     "season": [
+      "05-09",
+      "06-25"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1214,
+       "max": 1574
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 71213}}, variable=\"NDVI\", sensor=\"MODIS\", start=\"2018-01-01\", end=\"2026-10-31\", step=\"annual\", season=[\"05-09\", \"06-25\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1214, \"max\": 1574}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    9,
+    12,
+    14,
+    15,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "maps/anomalia_z_ndvi_modis_primavera_2017.tif",
+   "title": "Map (GeoTIFF): Anomalía z del NDVI de la primavera de 2017 en el bosque del parque (MODIS)",
+   "type": "GeoTIFF",
+   "bytes": 19759
+  },
+  {
+   "path": "maps/comparison_NDVI_Sentinel-2_median_2018-05-09_2018-06-25_2017-05-09_2017-06-25.tif",
+   "title": "Map (GeoTIFF): NDVI de mayo–junio de 2017 frente a 2018 en el sector suroccidental (Sentinel-2)",
+   "type": "GeoTIFF",
+   "bytes": 7621024
+  },
+  {
+   "path": "data/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
+   "title": "Table (CSV): NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "type": "CSV",
+   "bytes": 84944
+  },
+  {
+   "path": "files/NDVI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
+   "title": "Chart (PNG): NDVI de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "type": "PNG",
+   "bytes": 181886
+  },
+  {
+   "path": "data/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.csv",
+   "title": "Table (CSV): Curva estacional del NDVI, 2003–2016 frente a 2017",
+   "type": "CSV",
+   "bytes": 7777
+  },
+  {
+   "path": "files/comparison_NDVI_MODIS_2003-01-01_2016-12-31_2017-01-01_2017-12-31.png",
+   "title": "Chart (PNG): Curva estacional del NDVI, 2003–2016 frente a 2017",
+   "type": "PNG",
+   "bytes": 122831
+  },
+  {
+   "path": "data/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.csv",
+   "title": "Table (CSV): Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "type": "CSV",
+   "bytes": 85737
+  },
+  {
+   "path": "files/LAI_MODIS_16-day_mean_2003-01-01_2026-10-31.png",
+   "title": "Chart (PNG): Índice de área foliar de la zona afectada y del control cada 16 días, 2003–2026 (MODIS)",
+   "type": "PNG",
+   "bytes": 207660
+  },
+  {
+   "path": "data/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.csv",
+   "title": "Table (CSV): NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
+   "type": "CSV",
+   "bytes": 30819
+  },
+  {
+   "path": "files/NDWI_MODIS_16-day_mean_2010-01-01_2023-02-15.png",
+   "title": "Chart (PNG): NDWI de la zona afectada y del control de abril a octubre, 2010–2023 (MODIS)",
+   "type": "PNG",
+   "bytes": 137708
+  },
+  {
+   "path": "data/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.csv",
+   "title": "Table (CSV): Tendencia del NDVI de primavera después de la helada, 2018–2026",
+   "type": "CSV",
+   "bytes": 522
+  },
+  {
+   "path": "files/trend_NDVI_MODIS_annual_2018-01-01_2026-10-31.png",
+   "title": "Chart (PNG): Tendencia del NDVI de primavera después de la helada, 2018–2026",
+   "type": "PNG",
+   "bytes": 39454
+  },
+  {
+   "path": "files/mapa_z_ndvi_primavera_2017.png",
+   "title": "Mapa de la anomalía z del NDVI de la primavera de 2017 con la zona afectada, el control y las parcelas del OAPN (PNG)",
+   "type": "PNG",
+   "bytes": 207458
+  },
+  {
+   "path": "files/metricas_NDVI_MODIS.png",
+   "title": "Métricas de recuperación del NDVI de Marcos et al. (2023), zona afectada, control y diferencia (PNG)",
+   "type": "PNG",
+   "bytes": 309527
+  },
+  {
+   "path": "files/zonas.geojson",
+   "title": "Zonas afectada y de control del análisis (GeoJSON)",
+   "type": "GEOJSON",
+   "bytes": 40497
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.89"
+ },
+ "references": [
+  {
+   "citation": "Didan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD13Q1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD13Q1.061"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Gao, B.-C. (1996). NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space. Remote Sensing of Environment, 58(3), 257–266.",
+   "doi": "10.1016/S0034-4257(96)00067-3",
+   "url": "https://doi.org/10.1016/S0034-4257(96)00067-3"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Huete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213.",
+   "doi": "10.1016/S0034-4257(02)00096-2",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00096-2"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Myneni, R. B., Hoffman, S., Knyazikhin, Y., Privette, J. L., Glassy, J., Tian, Y., Wang, Y., Song, X., Zhang, Y., Smith, G. R., Lotsch, A., Friedl, M., Morisette, J. T., Votava, P., Nemani, R. R., & Running, S. W. (2002). Global products of vegetation leaf area and fraction absorbed PAR from year one of MODIS data. Remote Sensing of Environment, 83(1–2), 214–231.",
+   "doi": "10.1016/S0034-4257(02)00074-3",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00074-3"
+  },
+  {
+   "citation": "Myneni, R., Knyazikhin, Y., & Park, T. (2021). MODIS/Terra+Aqua Leaf Area Index/FPAR 4-Day L4 Global 500m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MCD15A3H.061",
+   "url": "https://doi.org/10.5067/MODIS/MCD15A3H.061"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Vermote, E., & Wolfe, R. (2015). MOD09GA MODIS/Terra Surface Reflectance Daily L2G Global 1km and 500m SIN Grid V006 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD09GA.006",
+   "url": "https://doi.org/10.5067/MODIS/MOD09GA.006"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2017-2018",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

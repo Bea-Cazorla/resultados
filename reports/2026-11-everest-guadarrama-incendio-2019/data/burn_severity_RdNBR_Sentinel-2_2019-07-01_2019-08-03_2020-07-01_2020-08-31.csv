@@ -1,0 +1,9 @@
+region,class,label,rdnbr_min,rdnbr_max,ha,index,sensor,before,after,metric,scale_m
+dentro_parque,0,Unchanged,,0.069,1.433073297214882,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+dentro_parque,1,Low severity,0.069,0.316,18.494662561035156,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+dentro_parque,2,Moderate severity,0.316,0.641,27.308754277906253,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+dentro_parque,3,High severity,0.641,,251.78111049607293,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+fuera_parque,0,Unchanged,,0.069,2.2889717291499116,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+fuera_parque,1,Low severity,0.069,0.316,10.1629746010096,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+fuera_parque,2,Moderate severity,0.316,0.641,22.761389975885123,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0
+fuera_parque,3,High severity,0.641,,84.0657079812322,RdNBR,Sentinel-2,2019-07-01/2019-08-03,2020-07-01/2020-08-31,median,20.0

@@ -1,0 +1,15 @@
+region,class,label,dnbr_min,dnbr_max,ha,sensor,before,after,metric,scale_m
+dentro_parque,-2,"Enhanced regrowth, high",,-0.25,0.0,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,-1,"Enhanced regrowth, low",-0.25,-0.1,0.0,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,0,Unburned,-0.1,0.1,0.5603603210449218,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,1,Low severity,0.1,0.27,26.360556861943262,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,2,Moderate-low severity,0.27,0.44,26.210175634693822,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,3,Moderate-high severity,0.44,0.66,70.95881977355953,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+dentro_parque,4,High severity,0.66,,174.92768804098674,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,-2,"Enhanced regrowth, high",,-0.25,0.0,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,-1,"Enhanced regrowth, low",-0.25,-0.1,0.0,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,0,Unburned,-0.1,0.1,2.121347171020507,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,1,Low severity,0.1,0.27,18.58683870762244,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,2,Moderate-low severity,0.27,0.44,13.813305145215791,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,3,Moderate-high severity,0.44,0.66,16.974056647494454,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0
+fuera_parque,4,High severity,0.66,,67.78349661592361,Sentinel-2,2019-07-01/2019-08-03,2019-08-08/2019-09-30,median,20.0

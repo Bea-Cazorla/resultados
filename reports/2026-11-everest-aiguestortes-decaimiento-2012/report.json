@@ -1,0 +1,1014 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-aiguestortes-decaimiento-2012",
+ "title": "¿Se ve desde el satélite el decaimiento del pino negro en la solana de Sant Maurici?",
+ "question": null,
+ "summary": "Sí, como una deriva lenta con dos caídas. En la solana de Sant Maurici (218 ha de pinar) el NDVI de verano de Landsat ha perdido el 39 % de su ventaja sobre el control (0,070 en 1985–2011 y 0,043 en 2013–2026; −0,0118 por década, p < 0,0001) y el LSWI el 30 %; en 2013–2026 el 12,3 % del pinar (20 ha) baja de forma significativa frente al 4,0 % del control, una mortalidad dispersa que se acelera tras 2017 y 2022 y no se recupera.",
+ "answer": "El decaimiento del pino negro (Pinus uncinata) del parque no tiene perímetro ni fecha de inicio: las memorias del parque (OAPN) lo describen año tras año desde 2012, con sequía y calor y con escolítidos (Ips spp., Tomicus minor), Armillaria y hongos foliares como agentes, y con un agravamiento en 2017 en las solanas de Peguera y de Sant Maurici. Como es una presión y no un pulso, se mide como la pérdida relativa respecto a un control (BACI): la diferencia solana − control de la media de verano (julio–septiembre) de cada año, que quita el efecto del clima de cada verano, su tendencia de Mann-Kendall y Sen y sus anomalías.\n\nLa deriva: la solana de Sant Maurici tiene más NDVI que el control, pero su ventaja baja de 0,0700 en 1985–2011 a 0,0426 en 2013–2026 (−39,1 %). La tendencia de la diferencia de NDVI es de −0,0079 por década en 1985–2011 (p = 0,0040), −0,0157 en 2013–2026 (p = 0,0010) y −0,0118 en 1985–2026 (p < 0,0001); la del LSWI, −0,0025 (p = 0,297), −0,0281 (p = 0,0001) y −0,0081 (p < 0,0001): el índice de agua pierde un 30,5 % de su ventaja. La pérdida ya existía antes de 2012, pero se acelera después.\n\nLas caídas de 2017 y 2022: la diferencia de NDVI tiene z < −2 (respecto a 1985–2011) en 2018, 2019, 2020 y de 2022 a 2026, y la de LSWI en 2020 y sin interrupción de 2022 a 2026 (cinco veranos seguidos, z mínimo −2,76). Con las métricas de Marcos et al. (2023) sobre la serie anual de verano de la diferencia, el pulso de 2017 da −6,4 MAD en NDVI y −5,4 MAD en LSWI respecto a 2014–2016, con inflexión (tINF) en 2019 y 2018 y sin volver a la referencia (sin RRT); tras 2022 el LSWI relativo baja otra vez (−1,3 MAD, tINF en 2024) y se estabiliza en una meseta más baja en 2025 (RET de 3 años). La caída llega uno o dos veranos después de cada pulso, lo esperable si los árboles mueren tras el ataque de escolítidos y pierden la acícula después. Las métricas son provisionales: el último pulso tiene menos de 5 años.\n\nTarea 3 (dinámica de referencia, tendencias y anomalías): antes de 2012 todo el pinar reverdece, pero la solana menos que el control: solo el 53,5 % de sus píxeles tiene aumento significativo del NDVI en 1985–2011, frente al 74,1 % del control. En 2013–2026 (Landsat 8/9, sin cambio de sensor) el 12,3 % de la solana (20,0 ha) baja de forma significativa frente al 4,0 % del control, unas 13,5 ha de «exceso» de pinar en descenso (11,0 % frente a 1,9 % con solo julio–agosto); en LSWI, el 13,0 % frente al 2,7 %. Con el control en anillo, sin emparejar la orientación, el resultado es casi el mismo (NDVI −0,0120 por década, p < 0,0001, y LSWI −0,0310, p = 0,0005, en 2013–2026).\n\nTarea 4.3 (trayectorias y resiliencia por dimensión): la más sensible es el agua (LSWI relativo), después el carbono (NDVI relativo); la energía no responde (diferencia de LST −0,0436 por década, p = 0,375, y de albedo 0,0005, p = 0,238, en 1985–2026). Ninguna dimensión se recupera: el LSWI relativo parece haber llegado a una nueva meseta más baja y el NDVI relativo sigue bajando. Sentinel-2 (julio–agosto, 2017–2026) no muestra tendencia significativa en la solana (NDVI −0,0109 por década, p = 0,371; LSWI −0,0163, p = 0,107), aunque su LSWI relativo tiene z < −2 en 2023, 2025 y 2026.\n\nValidación, con reservas: la señal más fuerte del parque está donde la sitúan las memorias de 2012 y 2017 (las solanas de Sant Maurici, con el agravamiento de los perforadores de 2017) y coincide con las «bajas acumuladas anteriores y/o recientes» en Espot de la memoria de 2024 y con los dos veranos muy secos de 2022 y 2023 de la de 2023. No hay superficie oficial del decaimiento ni un contraste independiente (los polígonos de DeBosCat y el mapa de Senf y Seidl no están en MonitorEO), y la defoliación de las parcelas fitosanitarias del parque, estable en el 21–23 %, es coherente con una afección dispersa que el NDVI medio apenas registra.",
+ "method": "Datos: Landsat 5, 7, 8 y 9 (USGS Collection 2 Level-2, Tier 1: LANDSAT/LT05/C02/T1_L2, LANDSAT/LE07/C02/T1_L2, LANDSAT/LC08/C02/T1_L2 y LANDSAT/LC09/C02/T1_L2; 30 m) de 1985 a 2026 y Sentinel-2 (COPERNICUS/S2_SR_HARMONIZED, Level-2A; 10–20 m) de 2017 a 2026; Copernicus DEM GLO-30 y ESA WorldCover 2021 para limitar las zonas. MonitorEO usa Landsat 7 solo hasta 2003-05-31, por lo que no hay datos entre 2012-05-05 y 2013-03-18. Herramientas del servidor MCP de MonitorEO: time_series, compare_series, trend_table, area_by_class con trend, download_trend, compare_map y region_stats, en Google Earth Engine; filtros de píxel por defecto (nubes, agua, nieve, aerosoles).\n\nZonas: la zona afectada es la solana de Sant Maurici (218,2 ha): el bosque de WorldCover en orientación 90–270° a menos de 500 m de Font de Pui Pla, Clot de la Garganta, Clot dels Miquelets, Bosc del Matet, Clot dels Bous, Pletiu de Sant Maurici y Sant Salvador (toponimia del ICGC), dentro del WDPA 196014, entre 1730 y 2290 m. El control (373,4 ha) es el pinar del parque a 300 m–2,5 km de los parajes de las memorias, en 1783–2248 m, sin aludes conocidos y con un 60 % en solana; como sensibilidad, un control en anillo de 880 ha sin emparejar la orientación. Las series tienen también los otros parajes (solana de Peguera, Planell Gran–Aiguadassi, Morrano) y la zona afectada de los cuatro parajes (677 ha), que quedan como análisis complementario.\n\nPeriodos y métricas: verano = julio–septiembre (julio–agosto en Sentinel-2 y como sensibilidad en Landsat), para evitar la nieve y la sombra; en las medias de verano solo entran los meses en que la zona y el control tienen al menos la mitad de sus píxeles válidos. Referencia 1985–2011 y periodo posterior 2013–2026, sin mezclar Landsat 5/7 (TM, ETM+) con Landsat 8/9 (OLI), cuyo NDVI es algo mayor (Roy et al. 2016, doi:10.1016/j.rse.2015.12.024): por eso solo se interpretan la diferencia solana − control en la serie completa y las tendencias dentro de cada periodo. Tendencias de Mann-Kendall y Sen de la diferencia y por píxel; anomalías z respecto a 1985–2011; métricas de pulso de Marcos et al. (2023, doi:10.1016/j.rse.2022.113441: S95, DIT, RRT y RET) en 2003, 2012, 2017 y 2022 sobre la serie anual de verano de la zona, del control y de su diferencia.\n\nAvisos: ninguno en las respuestas guardadas del servidor MCP. Dos llamadas de area_by_class de 1985–2026 fallaron por «User memory limit exceeded» y se sustituyeron por los periodos 1985–2011 y 2013–2026. Septiembre de 2024 tiene en Sentinel-2 un NDVI anómalo en todas las zonas (nieve temprana o sombra), por lo que Sentinel-2 se analiza con julio–agosto.",
+ "sections": [
+  {
+   "title": "Validación",
+   "text": "Validado para la solana de Sant Maurici, con reservas. Fuente: la memoria de 2017 del parque nombra las solanas de Sant Maurici y el agravamiento de los perforadores de 2017; la de 2012, los muchos pinos negros muertos del pinar del sector de Espot; la de 2024, las bajas acumuladas «anteriores y/o recientes» en Espot; y la de 2023, dos años meteorológicamente muy secos (2022 y 2023). Fecha: la caída relativa se acelera uno o dos veranos después de 2017 (NDVI relativo con z < −2 desde 2018) y vuelve tras 2022 (LSWI relativo con z < −2 de 2022 a 2026), mientras el control sigue reverdeciendo; no es un salto inmediato, sino el desfase esperable entre el ataque y la pérdida de acícula, y la deriva ya existía antes (1985–2011). Lugar: es la zona del parque con más píxeles en descenso del NDVI en 2013–2026, y el resultado no cambia con el control en anillo ni quitando septiembre.\n\nSuperficie: no hay superficie oficial (las memorias citan parajes y pies muertos); con satélite, 20,0 ha de la solana con descenso significativo del NDVI en 2013–2026 (12,3 % frente al 4,0 % del control; exceso de unas 13,5 ha). Contraste independiente: ninguno; solo el cualitativo con la revisión fitosanitaria del parque (defoliación media del 21–23 % en 2013–2019 y del 23 % en 2023).\n\nEl resto de parajes no se valida y queda como complementario: la solana de Peguera, también citada, pierde NDVI y LSWI relativos desde los años noventa (NDVI −0,0098 por década en 1985–2026, p < 0,0001); en Planell Gran–Aiguadassi y Morrano, citados en 2012 y 2024, la diferencia con el control apenas cambia con Landsat; y en la zona periférica de Cabanyeres–Campolado–Clot Gran (fuera del WDPA), el foco de 2012, el 21,5 % del pinar baja de forma significativa en 2013–2026 frente al 8,7 % de su control.\n\nFuentes: Parque Nacional de Aigüestortes i Estany de Sant Maurici / OAPN (MITECO), memorias de 2012 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/Memoria_2012ESP_tcm30-59514.pdf), 2017 (https://www.miteco.gob.es/content/dam/miteco/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/memoria-aigues-2017-cast_tcm30-503773.pdf), 2023 y 2024."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "En doce sitios de pino negro del entorno del parque, la sequía estival limita cada vez más el crecimiento (Galván et al. 2015, doi:10.1016/j.gloplacha.2014.11.011), coherente con que el decaimiento se concentre en las solanas y en verano. En el registro sedimentario del Estany de Sant Maurici la cobertura forestal llegó a su máximo a mediados de los noventa y después disminuye, en relación con el calentamiento y la sequía (Rull et al. 2024, doi:10.3390/plants13081144): la solana reverdece menos que el control ya en 1985–2011.\n\nEn un pinar mediterráneo con decaimiento, el índice de humedad (NDWI) empezó a bajar antes que el NDVI (Moreno-Fernández et al. 2022, doi:10.1007/s10021-022-00793-2), como aquí el LSWI relativo, que cae con más fuerza y persistencia tras 2022. En el pino silvestre del Pirineo navarro, en verano las zonas más dañadas pueden tener más verdor por el sotobosque (Rodes-Blanco et al. 2025, doi:10.4995/raet.2025.23097), y en 502 bosques de España los anillos son más sensibles a la sequía que el NDVI (Gazol et al. 2018, doi:10.1111/gcb.14082): el NDVI de verano infravalora una mortalidad dispersa. En abetales pirenaicos el NDVI de 1984–2023 sube tanto con decaimiento como sin él y solo los separa después de 2012 (Crespo-Antia et al. 2024, doi:10.3390/rs16234564), como aquí.\n\nEl legado de la sequía en el crecimiento dura de 3 a 4 años en 1338 bosques del mundo (Anderegg et al. 2015, doi:10.1126/science.aab1833); en la solana la pérdida relativa dura más de 4 años tras 2017 y 2022: más que un legado, una deriva sostenida por pulsos repetidos y agentes bióticos. La sequía de 2012 bajó el NDVI de dos bosques de coníferas con decaimiento del NE peninsular (Gazol et al. 2018, doi:10.3389/fpls.2018.01546), pero en el parque no se puede medir (hueco de Landsat). La sequía del verano de 2022 fue excepcional en el sur de Europa (Gharun et al. 2024, doi:10.5194/bg-21-5481-2024). En rodales de pino negro del Pirineo catalán central la defoliación va del 20 al 66 % (Díaz-de-Quijano et al. 2016, doi:10.1007/s10342-016-0964-9); la del parque (21–23 %) está en el extremo bajo."
+  },
+  {
+   "title": "Limitaciones",
+   "text": "La zona se ha situado con la toponimia del ICGC y un radio de 500 m, no con los itinerarios ni las parcelas fitosanitarias del parque, que no son públicos; incluye pinar sano y el control puede incluir pies afectados (la memoria de 2024 habla de afección en todo Sant Nicolau), lo que reduce el contraste. WorldCover no separa el pino negro del pino silvestre ni del abeto. El control no es todo solana (60 %), mientras la zona lo es por completo. La delimitación no usa la tendencia, para no caer en la circularidad: la tendencia se ha medido después, dentro de la zona, y se compara con el control.\n\nEl pulso de 2012 no es observable (sin Landsat de 2012-05-05 a 2013-03-18 y con cambio de sensor); las series completas de cada zona suben por el salto de TM/ETM+ a OLI (el 99,5 % del bosque del parque con aumento significativo en 1985–2026), por lo que solo se interpreta la diferencia con el control. Sentinel-2 no confirma la tendencia en 2017–2026 (solo cinco años de referencia y sin septiembre). Las métricas de los pulsos son provisionales, porque el de 2022 tiene menos de 5 años. No hay contraste independiente: faltan las coordenadas de las parcelas y trampas del parque, los polígonos de DeBosCat y el estudio dendroecológico del CREAF."
+  }
+ ],
+ "region": {
+  "name": "Parc Nacional d'Aigüestortes i Estany de Sant Maurici",
+  "designation": "Parque Nacional",
+  "wdpa_id": 196014,
+  "area_km2": 139.3,
+  "bounds": [
+   0.79102,
+   42.50767,
+   1.071233,
+   42.635236
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NDVI",
+   "sensor": "Landsat",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparison of periods"
+  },
+  {
+   "id": "areas",
+   "name": "Area by class"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2011-12-31"
+  ],
+  [
+   "2013-01-01",
+   "2026-09-30"
+  ],
+  [
+   "2013-01-01",
+   "2026-10-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2026
+ ],
+ "published": "2026-11-27",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "keywords": [
+  "decaimiento forestal",
+  "pino negro",
+  "Pinus uncinata",
+  "escolítidos",
+  "sequía",
+  "NDVI",
+  "LSWI",
+  "Landsat",
+  "BACI",
+  "Mann-Kendall",
+  "Aigüestortes"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "map",
+   "title": "Tendencia del NDVI de verano en el bosque del parque, 2013–2026 (Landsat 8/9)",
+   "caption": "Pendiente de Sen del NDVI medio de julio–septiembre de cada año (Landsat 8 y 9, 30 m) en el bosque de WorldCover del parque entre 1600 y 2400 m; los píxeles sin tendencia significativa (Mann-Kendall, p ≥ 0,05) se pueden ocultar. En rojo, descenso. El núcleo de descensos está en la solana de Sant Maurici, al norte del estany.",
+   "tool": "download_trend",
+   "cog": "maps/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "per year",
+     "legend": {
+      "type": "continuous",
+      "min": -0.006276523694396019,
+      "max": 0.006276523694396019,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -0.02115267515182495,
+      "max": 0.03656253591179848,
+      "p_low": -0.005874211871996522,
+      "p_high": 0.006276523894630357,
+      "mean": 0.00024412607664027345,
+      "count": 30618
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -0.8241758346557617,
+      "max": 0.9780219793319702,
+      "p_low": -0.49450549483299255,
+      "p_high": 0.692307710647583,
+      "mean": 0.04701026013947513,
+      "count": 30618
+     }
+    },
+    {
+     "name": "z",
+     "label": "Mann-Kendall Z",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -3.448928117752075,
+      "max": 3.448928117752075,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -4.1058669090271,
+      "max": 4.872295379638672,
+      "p_low": -2.463520050048828,
+      "p_high": 3.448928117752075,
+      "mean": 0.23420727529783658,
+      "count": 30618
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 1.103091676668555e-06,
+      "max": 0.9563416838645935,
+      "p_low": 0.0003730954194907099,
+      "p_high": 0.9563416838645935,
+      "mean": 0.4129008626743728,
+      "count": 30618
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.39106903672218324,
+      "max": 0.8826046174764632,
+      "palette": [
+       "#0000ff",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.10440628230571747,
+      "max": 0.9131835103034973,
+      "p_low": 0.39106903672218324,
+      "p_high": 0.8826046174764632,
+      "mean": 0.7116275429209766,
+      "count": 30618
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 10.0,
+      "max": 14.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 10.0,
+      "max": 14.0,
+      "p_low": 14.0,
+      "p_high": 14.0,
+      "mean": 13.999738715788098,
+      "count": 30618
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "wdpa_id": 196014
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2026-09-30",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "step": "annual",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1600,
+       "max": 2400
+      },
+      {
+       "landcover": "WorldCover",
+       "year": 2021,
+       "exclude": [
+        "water",
+        "grassland",
+        "wetland",
+        "cropland",
+        "shrubland",
+        "built",
+        "bare",
+        "snow"
+       ]
+      }
+     ]
+    },
+    "python": "mo.download_trend(region={\"wdpa_id\": 196014}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2026-09-30\", season=[\"07-01\", \"09-30\"], step=\"annual\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1600, \"max\": 2400}, {\"landcover\": \"WorldCover\", \"year\": 2021, \"exclude\": [\"water\", \"grassland\", \"wetland\", \"cropland\", \"shrubland\", \"built\", \"bare\", \"snow\"]}])"
+   },
+   "crs": "EPSG:32631",
+   "proj4": "+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    318870.0,
+    4708500.0,
+    341550.0,
+    4722120.0
+   ],
+   "bounds": [
+    0.79102,
+    42.50767,
+    1.071233,
+    42.635236
+   ],
+   "size": [
+    756,
+    454
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "view": [
+    0.97,
+    42.56,
+    1.07,
+    42.605
+   ],
+   "references": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "series",
+   "title": "NDVI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "caption": "Media de julio–septiembre de cada año (solo los meses en que la zona y el control tienen al menos la mitad de sus píxeles válidos), calculada con verano_anual.py a partir de la serie mensual de time_series de MonitorEO. Compara afectada_solana_sant_maurici con control: la ventaja de la solana se reduce. Sin datos en 2012; el salto de 2013 es el cambio de Landsat 5/7 a Landsat 8.",
+   "tool": null,
+   "csv": "data/NDVI_Landsat_verano_anual.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    12
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "series",
+   "title": "LSWI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "caption": "Índice de agua de la superficie (LSWI), media de julio–septiembre de cada año, como la del NDVI. En 2013–2026 el LSWI sube en el control (+0,0257 por década, p = 0,010) y no en la solana de Sant Maurici (−0,0067, p = 0,412).",
+   "tool": null,
+   "csv": "data/LSWI_Landsat_verano_anual.csv",
+   "png": null,
+   "unit": "",
+   "step": "annual",
+   "call": null,
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    16
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "comparison",
+   "title": "Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
+   "caption": "NDVI medio de cada mes de junio a octubre en cada periodo y su diferencia (elige la zona). El desplazamiento entre periodos incluye el cambio de sensor: en julio–agosto es de 0,071–0,073 en la solana de Sant Maurici y de 0,098–0,096 en el control. Fuera de junio–octubre la nieve deja muy pocos píxeles.",
+   "tool": "compare_series",
+   "csv": "data/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.csv",
+   "png": "files/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "compare_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 196014
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2011-12-31",
+     "other_start": "2013-01-01",
+     "other_end": "2026-10-31",
+     "step": "monthly",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1783,
+       "max": 2248
+      },
+      {
+       "landcover": "WorldCover",
+       "year": 2021,
+       "exclude": [
+        "water",
+        "grassland",
+        "wetland",
+        "cropland",
+        "shrubland",
+        "built",
+        "bare",
+        "snow"
+       ]
+      }
+     ]
+    },
+    "python": "mo.compare_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 196014}}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2011-12-31\", other_start=\"2013-01-01\", other_end=\"2026-10-31\", step=\"monthly\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1783, \"max\": 2248}, {\"landcover\": \"WorldCover\", \"year\": 2021, \"exclude\": [\"water\", \"grassland\", \"wetland\", \"cropland\", \"shrubland\", \"built\", \"bare\", \"snow\"]}])"
+   },
+   "names": [
+    "1985-2011",
+    "1 Jan 2013 - 31 Oct 2026"
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    12,
+    13,
+    14,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "caption": "Mann-Kendall y pendiente de Sen de la media de julio–septiembre de cada año, por zona. Las tendencias de cada zona no son significativas; la señal está en su diferencia con el control (−0,0157 por década en la solana de Sant Maurici, p = 0,0010).",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.csv",
+   "png": "files/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 196014
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2026-09-30",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "step": "annual",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1783,
+       "max": 2248
+      },
+      {
+       "landcover": "WorldCover",
+       "year": 2021,
+       "exclude": [
+        "water",
+        "grassland",
+        "wetland",
+        "cropland",
+        "shrubland",
+        "built",
+        "bare",
+        "snow"
+       ]
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 196014}}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2026-09-30\", season=[\"07-01\", \"09-30\"], step=\"annual\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1783, \"max\": 2248}, {\"landcover\": \"WorldCover\", \"year\": 2021, \"exclude\": [\"water\", \"grassland\", \"wetland\", \"cropland\", \"shrubland\", \"built\", \"bare\", \"snow\"]}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "caption": "Mann-Kendall y pendiente de Sen de la media de julio–septiembre de cada año, por zona: el LSWI sube en el control y no en la solana de Sant Maurici (diferencia −0,0281 por década, p = 0,0001).",
+   "tool": "trend_table",
+   "csv": "data/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.csv",
+   "png": "files/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 196014
+      }
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2026-09-30",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "step": "annual",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1783,
+       "max": 2248
+      },
+      {
+       "landcover": "WorldCover",
+       "year": 2021,
+       "exclude": [
+        "water",
+        "grassland",
+        "wetland",
+        "cropland",
+        "shrubland",
+        "built",
+        "bare",
+        "snow"
+       ]
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 196014}}, variable=\"LSWI\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2026-09-30\", season=[\"07-01\", \"09-30\"], step=\"annual\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1783, \"max\": 2248}, {\"landcover\": \"WorldCover\", \"year\": 2021, \"exclude\": [\"water\", \"grassland\", \"wetland\", \"cropland\", \"shrubland\", \"built\", \"bare\", \"snow\"]}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "areas",
+   "title": "Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
+   "caption": "Hectáreas de cada zona con descenso, sin tendencia o con aumento significativo (Mann-Kendall por píxel, p < 0,05) del NDVI de julio–septiembre: 12,3 % de descenso en la solana de Sant Maurici (20,0 ha) frente al 4,0 % del control.",
+   "tool": "area_by_class",
+   "csv": "data/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.csv",
+   "png": "files/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "area_by_class",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 196014
+      }
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "trend": true,
+     "start": "2013-01-01",
+     "end": "2026-09-30",
+     "season": [
+      "07-01",
+      "09-30"
+     ],
+     "step": "annual",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1783,
+       "max": 2248
+      },
+      {
+       "landcover": "WorldCover",
+       "year": 2021,
+       "exclude": [
+        "water",
+        "grassland",
+        "wetland",
+        "cropland",
+        "shrubland",
+        "built",
+        "bare",
+        "snow"
+       ]
+      }
+     ]
+    },
+    "python": "mo.area_by_class(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 196014}}, variable=\"NDVI\", sensor=\"Landsat\", trend=True, start=\"2013-01-01\", end=\"2026-09-30\", season=[\"07-01\", \"09-30\"], step=\"annual\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1783, \"max\": 2248}, {\"landcover\": \"WorldCover\", \"year\": 2021, \"exclude\": [\"water\", \"grassland\", \"wetland\", \"cropland\", \"shrubland\", \"built\", \"bare\", \"snow\"]}])"
+   },
+   "classes": [
+    {
+     "class": -1,
+     "label": "Descenso significativo",
+     "colour": "d7191c"
+    },
+    {
+     "class": 0,
+     "label": "Sin tendencia significativa",
+     "colour": "bdbdbd"
+    },
+    {
+     "class": 1,
+     "label": "Aumento significativo",
+     "colour": "1a9641"
+    }
+   ],
+   "references": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "maps/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.tif",
+   "title": "Map (GeoTIFF): Tendencia del NDVI de verano en el bosque del parque, 2013–2026 (Landsat 8/9)",
+   "type": "GeoTIFF",
+   "bytes": 888270
+  },
+  {
+   "path": "data/NDVI_Landsat_verano_anual.csv",
+   "title": "Table (CSV): NDVI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "type": "CSV",
+   "bytes": 54733
+  },
+  {
+   "path": "data/LSWI_Landsat_verano_anual.csv",
+   "title": "Table (CSV): LSWI de verano de cada año en la solana de Sant Maurici, el control y los demás parajes (Landsat, 1985–2026)",
+   "type": "CSV",
+   "bytes": 54868
+  },
+  {
+   "path": "data/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.csv",
+   "title": "Table (CSV): Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
+   "type": "CSV",
+   "bytes": 15003
+  },
+  {
+   "path": "files/comparison_NDVI_Landsat_1985-01-01_2011-12-31_2013-01-01_2026-10-31.png",
+   "title": "Chart (PNG): Curva estacional del NDVI en 1985–2011 y en 2013–2026 (Landsat)",
+   "type": "PNG",
+   "bytes": 280015
+  },
+  {
+   "path": "data/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.csv",
+   "title": "Table (CSV): Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "type": "CSV",
+   "bytes": 1548
+  },
+  {
+   "path": "files/trend_NDVI_Landsat_annual_2013-01-01_2026-09-30.png",
+   "title": "Chart (PNG): Tendencia del NDVI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 75028
+  },
+  {
+   "path": "data/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.csv",
+   "title": "Table (CSV): Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "type": "CSV",
+   "bytes": 1537
+  },
+  {
+   "path": "files/trend_LSWI_Landsat_annual_2013-01-01_2026-09-30.png",
+   "title": "Chart (PNG): Tendencia del LSWI de verano de cada zona, 2013–2026 (Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 80330
+  },
+  {
+   "path": "data/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.csv",
+   "title": "Table (CSV): Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
+   "type": "CSV",
+   "bytes": 2591
+  },
+  {
+   "path": "files/areas_NDVI_Landsat_trend_2013-01-01_2026-09-30.png",
+   "title": "Chart (PNG): Superficie de pinar con tendencia significativa del NDVI de verano, 2013–2026 (Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 94009
+  },
+  {
+   "path": "files/figura_baci_NDVI_LSWI.png",
+   "title": "Diferencia afectada − control del NDVI y del LSWI de verano (Landsat), como anomalía respecto a 1985–2011, de cada paraje (PNG)",
+   "type": "PNG",
+   "bytes": 604262
+  },
+  {
+   "path": "files/metricas_LSWI_Landsat_verano_2017_sant_maurici.png",
+   "title": "LSWI de verano de la solana de Sant Maurici y del control y su diferencia, con las métricas del pulso de 2017 (PNG)",
+   "type": "PNG",
+   "bytes": 175851
+  },
+  {
+   "path": "files/metricas_NDVI_Landsat_verano_2017_sant_maurici.png",
+   "title": "NDVI de verano de la solana de Sant Maurici y del control y su diferencia, con las métricas del pulso de 2017 (PNG)",
+   "type": "PNG",
+   "bytes": 166558
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.89"
+ },
+ "references": [
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Venter, Z. S., Barton, D. N., Chakraborty, T., Simensen, T., & Singh, G. (2022). Global 10 m land use land cover datasets: A comparison of Dynamic World, World Cover and Esri Land Cover. Remote Sensing, 14(16), 4101.",
+   "doi": "10.3390/rs14164101",
+   "url": "https://doi.org/10.3390/rs14164101"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  },
+  {
+   "citation": "Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann, C., Kirches, G., Wevers, J., Cartus, O., Santoro, M., Fritz, S., Lesiv, M., Herold, M., Tsendbazar, N.-E., Xu, P., Ramoino, F., & Arino, O. (2022). ESA WorldCover 10 m 2021 v200 [Data set]. Zenodo.",
+   "doi": "10.5281/zenodo.7254221",
+   "url": "https://doi.org/10.5281/zenodo.7254221"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

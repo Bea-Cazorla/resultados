@@ -1,0 +1,1524 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-peneda-geres-incendio-2016",
+ "title": "¿Qué severidad tuvieron los incendios de agosto de 2016 en la Peneda y cuánto se ha recuperado el ecosistema diez años después?",
+ "question": null,
+ "summary": "Los incendios de agosto de 2016 quemaron 4.332 ha del parque según el ICNF (4.175 ha con dNBR ≥ 0,1 en Landsat 8); en la zona afectada (3.471 ha) la mediana del dNBR es 0,447 y el 44 % tuvo severidad moderada-alta o alta. Diez años después el NDVI ha vuelto a su nivel previo (a los 4,8 años; 6,7 frente al control), pero el EVI y el LAI siguen al 78–81 % y el sector B, el más severo y sin fuegos desde 2009, no se ha recuperado frente al control.",
+ "answer": "Severidad. En la primera quincena de agosto de 2016 ardieron dos grandes perímetros del ICNF en la Serra da Peneda: A (Soajo–Gondoriz–Cabreiro, 2.826 ha dentro del parque) y B (Gavieira–Castro Laboreiro, 1.506 ha). El NBR de Landsat 8 cae entre las pasadas del 6 y el 15 de agosto y MCD64A1 da la mediana el 9 (A) y el 11 de agosto (B). Con el dNBR de Landsat 8, el 98,3 % de A y el 93,8 % de B tienen dNBR ≥ 0,1; dentro del parque son 4.175 ha frente a 4.332 ha oficiales (−3,6 %). En la zona afectada (3.471 ha: A sin lo quemado en 2010, más B) la mediana del dNBR es 0,447 frente a 0,041 en el control; quitando ese offset, 310 ha no quemadas, 668 de severidad baja, 954 moderada-baja, 1.081 moderada-alta y 454 alta. Con el RdNBR a un año (Miller y Thode, 2007), 1.296 ha baja, 1.504 moderada y 320 alta. El dNBR inicial es mayor en A (0,509 en A solo 2016 y 0,565 en A requemado en 2010) que en B (0,372), pero el RdNBR a un año invierte el orden (B 0,424; A solo 2016 0,326; A requemado 0,295).\n\nDinámica de referencia y tendencias (tarea 3). Antes del fuego la zona afectada (+0,0020 de NDVI por año, p = 0,012, Landsat 5 1985–2011), B y el control reverdecían, como corresponde a la matorralización por abandono del Alto Minho; antes del fuego la zona afectada y el control tenían casi la misma curva estacional (máximo en junio, 0,650 y 0,616). En el primer año tras el fuego las anomalías estandarizadas llegan a z = −4,5 (NDVI de MODIS), −6,0 (EVI), −5,1 (ET) y −9,4 (NDVI de Landsat) en la zona afectada, frente a −1,7, −1,2, −2,6 y −3,9 en el control. Después, el NDVI de Landsat de la zona afectada sube +0,022 por año en 2017–2025 (p < 0,001; control +0,004, p = 0,06), y el 80,2 % de sus píxeles (2.513 ha) tiene una tendencia positiva significativa, frente al 30,9 % del control (88,2 % en B). Aun así, su NDVI medio de 2016–2026 sigue entre 0,003 y 0,079 por debajo del previo según el mes.\n\nTrayectorias y resiliencia (tarea 4.3). Con las métricas de Marcos et al. (2023) sobre la diferencia afectada − control, las variables más sensibles son el NBR (−26,7 MAD), el EVI (−21,4), la ET (−19,9) y el NDVI de MODIS (−18,5); la energía, la que menos (LST de MODIS +10,8, albedo de MODIS −10,6). En impacto relativo, el EVI cae un 52 %, el LAI un 45 %, el NDVI un 37–41 % y la ET un 39 %, y la LST sube un 20–28 %. La LST es la primera en volver (1,1 años con Landsat, 3,0 con MODIS); luego el EVI (3,3), el LSWI (4,9), el NDVI de Landsat (5,2), el LAI (6,1), el NBR (6,5) y el NDVI de MODIS (6,7 años). El albedo de MODIS no ha alcanzado un equilibrio estable (85 % recuperado). A los 10 años, el NDVI está al 95–103 % de su nivel previo, el LSWI al 88–102 %, el LAI al 78–81 % y el EVI al 80–81 %.\n\nPor estratos, B (primer fuego en más de 10 años y la mayor severidad a un año) es el más sensible (NDVI −31 a −36 MAD frente al control) y el menos resiliente: su NDVI y su EVI no han vuelto a la referencia (89–94 % recuperado en NDVI) y su LAI tardó 8,4 años y su LSWI 8,6. A solo 2016 tarda 4,3–4,8 años en el NDVI y A requemado en 2010, solo 2,8–3,2: su referencia todavía estaba deprimida por el fuego de 2010 y el de 2016 lo dañó menos. Es un legado del régimen de fuego: el requemado a corto intervalo parece recuperarse antes porque parte de un estado ya degradado.\n\nValidación. El caso está validado: el ICNF da el lugar y el año (perímetros A y B), el despacho de catástrofe natural del 31 de agosto de 2016 los meses y las freguesias, y dos fuentes independientes confirman fecha y lugar: MCD64A1 (184 píxeles de 500 m quemados en la zona afectada entre los días 217 y 234 de 2016) y la pérdida arbórea de Hansen en 2016–2017 dentro de A y B. En todo el parque, las clases moderada-baja o más (dNBR ≥ 0,27) suman 5.043 ha frente a las 5.473 ha que el ICNF da como quemadas en 2016 (−7,9 %).",
+ "method": "Datos y sensores: Landsat 8 OLI/TIRS (Collection 2, nivel 2) para la severidad y la serie diaria de NBR de 2016; Landsat 8/9 mensual (18 de marzo de 2013 a 26 de noviembre de 2026, a 60 m) para el NDVI, el LSWI, la LST, el albedo y el NBR; Landsat 5 TM para la tendencia de 1985–2011; MODIS MOD13Q1 (NDVI y EVI, 16 días, 250 m), MOD11A1 (LST, 1 km), MCD43A3 (albedo, 500 m), MOD16A2 (ET, 500 m) y MCD15A3H (LAI, 500 m), mensuales de 2000 (LAI, de julio de 2002) a noviembre de 2026; MCD64A1 (BurnDate) para la fecha. Herramientas MCP de MonitorEO: burn_severity, time_series, compare_series, trend_table, area_by_class y region_stats, calculadas en Google Earth Engine. No hay Sentinel-2 antes del fuego (empieza en marzo de 2017).\n\nPeriodos: evento el 9 de agosto de 2016 (MCD64A1 y caída del NBR de Landsat 8); referencia de las métricas de recuperación agosto de 2013–julio de 2016 (3 años); periodo posterior hasta noviembre de 2026. Severidad: dNBR (Key y Benson, 2006) con NBR de 1 de mayo–31 de julio de 2016 frente a 15 de agosto–15 de octubre de 2016; RdNBR (Miller y Thode, 2007, con el mínimo de |NBR| de Howe et al., 2022) a un año y en la misma estación (1 de mayo–31 de julio de 2017).\n\nZonas: la zona afectada (3.471 ha) son los perímetros oficiales del ICNF de 2016 dentro del parque, A sin las 857 ha que ya ardieron en 2010, más B, sin las 18,8 ha requemadas en 2017–2025. Estratos: B (1.506 ha), A solo 2016 (1.965 ha) y A requemado 2010→2016 (843 ha). El control (4.761 ha) es un anillo de 150–3.150 m alrededor de los dos perímetros, dentro del parque y sin nada quemado según el ICNF desde 2006 hasta 2025. En todas las series se usan solo los píxeles entre 604 y 1.260 m de altitud (percentiles 5 y 95 de la zona afectada, Copernicus DEM) y sin agua, urbano ni cultivos (CORINE 2012).\n\nCorrección del dNBR con el control: burn_severity no resta el dNBR de una zona no quemada, y en estos brezales y pastos el secado estival da 853 ha de severidad «baja» en el control. Por eso las clases de la zona afectada se dan también restando la mediana del control (dNBR 0,041; RdNBR 0,037), calculada sobre los GeoTIFF de burn_severity.\n\nMétricas de recuperación de Marcos et al. (2023): descomposición STL robusta de cada serie y referencia = mediana ± 1 MAD de los 3 años previos; S95, impacto relativo y en MAD, tiempos de inflexión (DIT), de recuperación (RRT) y de equilibrio (RET), porcentaje recuperado y anomalías z, para la zona afectada, el control y su diferencia (BACI), en tres dimensiones: carbono (NDVI, EVI, LAI), agua (LSWI, ET) y energía (LST, albedo); no hay nieve relevante entre 600 y 1.260 m. Tendencias con Mann-Kendall y la pendiente de Sen (con Hamed y Rao en MODIS).\n\nAvisos: ninguna respuesta de MonitorEO tuvo avisos (warnings). La referencia de Landsat 8 es de solo 3,4 años y en A requemado en 2010 está afectada por ese fuego; la LST de MODIS es de 1 km (pocas celdas en los estratos); la ET de MODIS a 500 m da métricas ruidosas (RRT de 0,06 años en la diferencia); el impacto relativo del LSWI no tiene sentido porque su referencia ronda 0; donde RET < RRT, el equilibrio de las medianas anuales llegó antes de cruzar la banda de referencia.",
+ "sections": [
+  {
+   "title": "Los incendios",
+   "text": "Dos grandes incendios de agosto de 2016 en el sector de la Serra da Peneda y Soajo (Arcos de Valdevez y Melgaço): A, de 5.921 ha en total y 2.826 ha dentro del parque, en las freguesias de Soajo, Gondoriz y Cabreiro, con Cabana Maior y Gavieira; y B, de 1.506 ha, todas dentro del parque, en Gavieira y Castro Laboreiro e Lamas de Mouro. En 2016 ardieron en total 5.473 ha del parque (43 polígonos del ICNF), el mayor año entre 2011 y 2024. Quemaron sobre todo brezales y tojales (hábitat 4030), matorral arbolado y carballeiras jóvenes. Los dos polígonos no tienen registro SGIF, así que no constan la fecha de ignición ni la causa oficiales; el despacho del 31 de agosto de 2016 reconoce como catástrofe natural los incendios de julio y agosto de 2016 en esas freguesias."
+  },
+  {
+   "title": "Validación",
+   "text": "Fuente verificada: el ICNF (áreas ardidas de 2016, WFS BDG:ardida_2016) da los perímetros A (5.920,9 ha) y B (1.506,3 ha) y el año, y el despacho de catástrofe natural de 2016-08-31 los meses y las freguesias; la fecha exacta sale del satélite.\n\nFecha coherente: el NBR de Landsat 8 cae entre el 6 y el 15 de agosto de 2016 (A: 0,369 → −0,030; B: 0,295 → −0,069), mientras el control apenas cambia (0,347 → 0,266), y MCD64A1 da la mediana el 9 de agosto en A y el 11 en B.\n\nLugar y superficie: el 98,3 % de A y el 93,8 % de B tienen dNBR ≥ 0,1, con mediana de 0,447 en la zona afectada frente a 0,041 en el control; dentro del parque, 4.175 ha con dNBR ≥ 0,1 frente a 4.332 ha del ICNF (−3,6 %; A −2,2 %, B −6,2 %). Contraste independiente con MCD64A1 y con la pérdida de cubierta arbórea de Hansen (2016–2017). El European Forest Disturbance Atlas de Portugal queda pendiente."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "Marcos et al. (2023) estudian con MODIS (2000–2018) los incendios de 2005 del noroeste ibérico, no los de 2016: la producción primaria empezó a recuperarse en 6 meses y volvió a niveles previos estables a los 2 años; el agua de la vegetación fue más resistente pero más lenta; el albedo varió y a veces su efecto duró muchos años, y el calor sensible (LST) fue transitorio. En la Peneda el orden de las dimensiones coincide, pero el carbono se recupera más despacio (DIT de 1,1–1,3 años y RRT de 4,8–6,7 años con MODIS), quizá por la mortalidad diferida de 2017 que registra Hansen, la sequía de 2017, la mayor severidad de B y una referencia corta. Solo se ha podido leer el resumen del artículo.\n\nEn un matorral atlántico de rebrotadoras, la recuperación del carbono aéreo a 3 años no difiere entre severidad baja y alta (Fernández-Guisuraga et al., 2022), y en los incendios de 2017 del centro de Portugal el matorral se recuperó antes que el arbolado, en algunas zonas en unos 19 meses (Meneses et al., 2021). En la Peneda el NDVI tarda más y B, la zona más severa, no ha vuelto a su referencia: una parte de la zona era arbolado o carballeira (32 % en CORINE 2012) y otra roca y suelo desnudo (23 %).\n\nEl régimen de fuego del Alto Minho es frecuente, con un intervalo medio de retorno de 11 años en incendios y 13 en quemas pastorales (Oliveira y Fernandes, 2023): 2.445 de las 2.826 ha de A en el parque ardieron en 2006–2015. Marcos et al. (2021) muestran efectos del fuego en las cuatro dimensiones del funcionamiento, sobre todo en la productividad y el calor sensible, como aquí."
+  },
+  {
+   "title": "Limitaciones",
+   "text": "No hay fecha de ignición ni causa oficiales: la fecha sale de MCD64A1 y de Landsat 8. La referencia previa de Landsat 8 es corta (marzo de 2013–julio de 2016) y no hay Sentinel-2 antes del fuego. El perímetro A había ardido mucho en 2006–2015, así que no es un estrato «limpio»; B, sin fuegos desde 2009, es la referencia de un primer fuego reciente. Las clases del RdNBR de Miller y Thode (2007) se calibraron en bosques de coníferas de California y en brezales atlánticos son orientativas; el umbral de dNBR 0,1 sin corregir sobreestima el área quemada en este paisaje por el secado estival de pastos y brezales (18.005 ha en todo el parque frente a 5.473 oficiales). Hansen registra tanta pérdida arbórea en 2017 como en 2016 (mortalidad diferida), y 2017 fue un año cálido y seco que también movió el control; por eso la diferencia con el control es la medida más limpia. Queda por separar la zona afectada por cubierta (brezal, matorral arbolado, bosque) para ver si la lentitud de B se debe a la severidad o al arbolado."
+  },
+  {
+   "title": "Referencias del análisis",
+   "text": "Fernández-Guisuraga, J. M., et al. (2022). Short-Term Recovery of the Aboveground Carbon Stock in Iberian Shrublands at the Extremes of an Environmental Gradient and as a Function of Burn Severity. Forests, 13(2), 145. https://doi.org/10.3390/f13020145\n\nGiglio, L., et al. MCD64A1.061 MODIS Burned Area Monthly Global 500m [Data set]. NASA LP DAAC. https://doi.org/10.5067/MODIS/MCD64A1.061\n\nHamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nHansen, M. C., et al. (2013). High-Resolution Global Maps of 21st-Century Forest Cover Change. Science, 342, 850–853. https://doi.org/10.1126/science.1244693\n\nICNF. Áreas ardidas (desde 1975), serviço WFS do ICNF (camadas BDG:ardida_<ano>) y límite del PNPG (BDG:rnap). https://si.icnf.pt/wfs/areas_ardidas?version=2.0.0&request=GetCapabilities\n\nMarcos, B., et al. (2021). A Framework for Multi-Dimensional Assessment of Wildfire Disturbance Severity from Remotely Sensed Ecosystem Functioning Attributes. Remote Sensing, 13(4), 780. https://doi.org/10.3390/rs13040780\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nMeneses, B. M., et al. (2021). Vegetation Recovery Patterns in Burned Areas Assessed with Landsat 8 OLI Imagery and Environmental Biophysical Data. Fire, 4(4), 76. https://doi.org/10.3390/fire4040076\n\nMinistério da Agricultura, Florestas e Desenvolvimento Rural (2016). Despacho que reconoce como catástrofe natural los incendios de julio y agosto de 2016 (2016-08-31). https://www.cm-montalegre.pt/cmmontalegre/uploads/writer_file/document/1681/incndios_-_repos-160921154454.pdf\n\nOliveira, E. R. S. de, & Fernandes, P. M. (2023). Pastoral Burning and Its Contribution to the Fire Regime of Alto Minho, Portugal. Fire, 6(5), 210. https://doi.org/10.3390/fire6050210"
+  }
+ ],
+ "region": {
+  "name": "Peneda-Gerês",
+  "full_name": "Parque Nacional da Peneda-Gerês (Portugal)",
+  "designation": "Parque Nacional",
+  "wdpa_id": 860,
+  "area_km2": 695.9,
+  "bounds": [
+   -8.398244,
+   41.800739,
+   -8.137319,
+   42.033391
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NBR",
+   "sensor": "Landsat",
+   "name": "Normalized Burn Ratio",
+   "unit": ""
+  },
+  {
+   "variable": "RdNBR",
+   "sensor": "Landsat",
+   "name": "Relative differenced Normalized Burn Ratio",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "MODIS",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "LST",
+   "sensor": "MODIS",
+   "name": "Land Surface Temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Landsat",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "burn_severity",
+   "name": "Burn severity"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparison of periods"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "areas",
+   "name": "Area by class"
+  }
+ ],
+ "periods": [
+  [
+   "2000-02-18",
+   "2026-11-26"
+  ],
+  [
+   "2000-02-24",
+   "2026-11-26"
+  ],
+  [
+   "2013-03-18",
+   "2016-07-31"
+  ],
+  [
+   "2013-03-18",
+   "2026-11-26"
+  ],
+  [
+   "2016-05-01",
+   "2016-07-31"
+  ],
+  [
+   "2016-08-15",
+   "2016-10-15"
+  ],
+  [
+   "2016-09-01",
+   "2026-11-26"
+  ],
+  [
+   "2017-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-05-01",
+   "2017-07-31"
+  ]
+ ],
+ "years": [
+  2000,
+  2026
+ ],
+ "published": "2026-11-27",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "keywords": [
+  "incendio",
+  "severidad",
+  "dNBR",
+  "RdNBR",
+  "recuperación posincendio",
+  "resiliencia",
+  "brezal atlántico",
+  "Peneda-Gerês"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "map",
+   "title": "Severidad de los incendios de agosto de 2016 (dNBR y escala del USGS)",
+   "caption": "Clase de severidad de cada píxel de 30 m según el dNBR de Landsat 8 (NBR del 1 de mayo al 31 de julio de 2016 menos NBR del 15 de agosto al 15 de octubre de 2016), en la zona afectada, sus estratos y el control. Las clases no restan el offset del control (mediana del dNBR 0,041): la severidad «baja» del control es sobre todo el secado estival de pastos y brezales. El GeoTIFF tiene también el dNBR y el NBR antes y después.",
+   "tool": "burn_severity",
+   "cog": "maps/burn_severity_Landsat_2016-05-01_2016-07-31_2016-08-15_2016-10-15.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "dnbr",
+     "label": "dNBR (NBR before − NBR after)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.8892560130357733,
+      "max": 0.8892560130357733,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -0.3545190691947937,
+      "max": 1.0966181755065918,
+      "p_low": -0.0963133692741394,
+      "p_high": 0.8892560130357733,
+      "mean": 0.24046734691113122,
+      "count": 106944
+     }
+    },
+    {
+     "name": "severity",
+     "label": "Severity (USGS scale)",
+     "unit": "",
+     "legend": {
+      "type": "categories",
+      "classes": [
+       {
+        "value": -2,
+        "label": "Enhanced regrowth, high",
+        "color": "#7a8737",
+        "dnbr_min": null,
+        "dnbr_max": -0.25
+       },
+       {
+        "value": -1,
+        "label": "Enhanced regrowth, low",
+        "color": "#acbe4d",
+        "dnbr_min": -0.25,
+        "dnbr_max": -0.1
+       },
+       {
+        "value": 0,
+        "label": "Unburned",
+        "color": "#0ae042",
+        "dnbr_min": -0.1,
+        "dnbr_max": 0.1
+       },
+       {
+        "value": 1,
+        "label": "Low severity",
+        "color": "#fff70b",
+        "dnbr_min": 0.1,
+        "dnbr_max": 0.27
+       },
+       {
+        "value": 2,
+        "label": "Moderate-low severity",
+        "color": "#ffaf38",
+        "dnbr_min": 0.27,
+        "dnbr_max": 0.44
+       },
+       {
+        "value": 3,
+        "label": "Moderate-high severity",
+        "color": "#ff641b",
+        "dnbr_min": 0.44,
+        "dnbr_max": 0.66
+       },
+       {
+        "value": 4,
+        "label": "High severity",
+        "color": "#a41fd6",
+        "dnbr_min": 0.66,
+        "dnbr_max": null
+       }
+      ]
+     },
+     "stats": {
+      "min": -2.0,
+      "max": 4.0,
+      "p_low": 0.0,
+      "p_high": 4.0,
+      "mean": 1.2481111609814481,
+      "count": 106944
+     }
+    },
+    {
+     "name": "nbr_before",
+     "label": "NBR before the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.3524298417568207,
+      "max": 0.718652696609497,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.2921693027019501,
+      "max": 0.8297137022018433,
+      "p_low": -0.0994494542479515,
+      "p_high": 0.718652696609497,
+      "mean": 0.3955880788453404,
+      "count": 106993
+     }
+    },
+    {
+     "name": "nbr_after",
+     "label": "NBR after the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.3524298417568207,
+      "max": 0.718652696609497,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.49780040979385376,
+      "max": 0.8516106605529785,
+      "p_low": -0.3524298417568207,
+      "p_high": 0.7159402227401734,
+      "mean": 0.15505191190244602,
+      "count": 106977
+     }
+    }
+   ],
+   "band": "severity",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "start": "2016-05-01",
+     "end": "2016-07-31",
+     "other_start": "2016-08-15",
+     "other_end": "2016-10-15"
+    },
+    "python": "mo.burn_severity(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2016-05-01\", end=\"2016-07-31\", other_start=\"2016-08-15\", other_end=\"2016-10-15\")"
+   },
+   "crs": "EPSG:32629",
+   "proj4": "+proj=utm +zone=29 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    549990.0,
+    4628010.0,
+    571410.0,
+    4653660.0
+   ],
+   "bounds": [
+    -8.398244,
+    41.800739,
+    -8.137319,
+    42.033391
+   ],
+   "size": [
+    714,
+    855
+   ],
+   "resolution": 30.0,
+   "basemap": "osm",
+   "references": [
+    3,
+    6,
+    7,
+    8,
+    12,
+    15
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "burn_severity",
+   "title": "Hectáreas de cada clase de severidad en cada zona",
+   "caption": "Elige la zona (afectada, control o estratos A y B); el área no quemada no se dibuja.",
+   "tool": "burn_severity",
+   "csv": "data/burn_severity_Landsat_2016-05-01_2016-07-31_2016-08-15_2016-10-15.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "start": "2016-05-01",
+     "end": "2016-07-31",
+     "other_start": "2016-08-15",
+     "other_end": "2016-10-15"
+    },
+    "python": "mo.burn_severity(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2016-05-01\", end=\"2016-07-31\", other_start=\"2016-08-15\", other_end=\"2016-10-15\")"
+   },
+   "classes": [
+    {
+     "value": -2,
+     "label": "Enhanced regrowth, high",
+     "color": "#7a8737",
+     "dnbr_min": null,
+     "dnbr_max": -0.25
+    },
+    {
+     "value": -1,
+     "label": "Enhanced regrowth, low",
+     "color": "#acbe4d",
+     "dnbr_min": -0.25,
+     "dnbr_max": -0.1
+    },
+    {
+     "value": 0,
+     "label": "Unburned",
+     "color": "#0ae042",
+     "dnbr_min": -0.1,
+     "dnbr_max": 0.1
+    },
+    {
+     "value": 1,
+     "label": "Low severity",
+     "color": "#fff70b",
+     "dnbr_min": 0.1,
+     "dnbr_max": 0.27
+    },
+    {
+     "value": 2,
+     "label": "Moderate-low severity",
+     "color": "#ffaf38",
+     "dnbr_min": 0.27,
+     "dnbr_max": 0.44
+    },
+    {
+     "value": 3,
+     "label": "Moderate-high severity",
+     "color": "#ff641b",
+     "dnbr_min": 0.44,
+     "dnbr_max": 0.66
+    },
+    {
+     "value": 4,
+     "label": "High severity",
+     "color": "#a41fd6",
+     "dnbr_min": 0.66,
+     "dnbr_max": null
+    }
+   ],
+   "burned_ha": {
+    "afectada": 3262.4158658013034,
+    "control": 920.4192876360479,
+    "A_solo2016": 1884.5190666599851,
+    "A_requemado2010": 825.5486779822493,
+    "B": 1377.8967991413178,
+    "A_sin_fuego_2006_2015": 357.3206590135519
+   },
+   "index": "dNBR",
+   "burned_min": 0.1,
+   "references": [
+    3,
+    6,
+    7,
+    8,
+    12,
+    15
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "map",
+   "title": "Severidad un año después (RdNBR, Miller y Thode 2007)",
+   "caption": "Clase del RdNBR de cada píxel: el dNBR del verano de 2017 frente al de 2016 (1 de mayo–31 de julio), relativizado por el NBR previo al fuego. B, sin fuegos desde 2009, tiene el RdNBR más alto (mediana 0,424) y A requemado en 2010 el más bajo (0,295). Clases calibradas en California: orientativas en brezal atlántico.",
+   "tool": "burn_severity",
+   "cog": "maps/burn_severity_RdNBR_Landsat_2016-05-01_2016-07-31_2017-05-01_2017-07-31.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "rdnbr",
+     "label": "RdNBR (dNBR / sqrt(max(|NBR before|, 0.001)))",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.8804310691356652,
+      "max": 0.8804310691356652,
+      "palette": [
+       "#006837",
+       "#1a9850",
+       "#66bd63",
+       "#a6d96a",
+       "#d9ef8b",
+       "#ffffbf",
+       "#fee08b",
+       "#fdae61",
+       "#f46d43",
+       "#d73027",
+       "#a50026"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -14.745938301086426,
+      "max": 4.908253192901611,
+      "p_low": -0.25371483504772185,
+      "p_high": 0.8804310691356652,
+      "mean": 0.1979829313929834,
+      "count": 106950
+     }
+    },
+    {
+     "name": "severity",
+     "label": "Severity class of Miller & Thode 2007 (0 unchanged, 1 low, 2 moderate, 3 high)",
+     "unit": "",
+     "legend": {
+      "type": "categories",
+      "classes": [
+       {
+        "value": 0,
+        "label": "Unchanged",
+        "color": "#0ae042",
+        "rdnbr_min": null,
+        "rdnbr_max": 0.069
+       },
+       {
+        "value": 1,
+        "label": "Low severity",
+        "color": "#fff70b",
+        "rdnbr_min": 0.069,
+        "rdnbr_max": 0.316
+       },
+       {
+        "value": 2,
+        "label": "Moderate severity",
+        "color": "#ff641b",
+        "rdnbr_min": 0.316,
+        "rdnbr_max": 0.641
+       },
+       {
+        "value": 3,
+        "label": "High severity",
+        "color": "#a41fd6",
+        "rdnbr_min": 0.641,
+        "rdnbr_max": null
+       }
+      ]
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 3.0,
+      "p_low": 0.0,
+      "p_high": 3.0,
+      "mean": 0.9525666199158486,
+      "count": 106950
+     }
+    },
+    {
+     "name": "dnbr",
+     "label": "dNBR (NBR before − NBR after)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.5823155343532558,
+      "max": 0.5823155343532558,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -0.49971237778663635,
+      "max": 0.9437655210494995,
+      "p_low": -0.12617167770862578,
+      "p_high": 0.5823155343532558,
+      "mean": 0.11281078383004334,
+      "count": 106950
+     }
+    },
+    {
+     "name": "nbr_before",
+     "label": "NBR before the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.14583268523216247,
+      "max": 0.718652696609497,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.2921693027019501,
+      "max": 0.8297137022018433,
+      "p_low": -0.0994494542479515,
+      "p_high": 0.718652696609497,
+      "mean": 0.3955880788453404,
+      "count": 106993
+     }
+    },
+    {
+     "name": "nbr_after",
+     "label": "NBR after the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.14583268523216247,
+      "max": 0.718652696609497,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.29269835352897644,
+      "max": 0.799039900302887,
+      "p_low": -0.14583268523216247,
+      "p_high": 0.7119076061248779,
+      "mean": 0.2828178055482505,
+      "count": 106979
+     }
+    }
+   ],
+   "band": "severity",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "index": "RdNBR",
+     "start": "2016-05-01",
+     "end": "2016-07-31",
+     "other_start": "2017-05-01",
+     "other_end": "2017-07-31"
+    },
+    "python": "mo.burn_severity(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", index=\"RdNBR\", start=\"2016-05-01\", end=\"2016-07-31\", other_start=\"2017-05-01\", other_end=\"2017-07-31\")"
+   },
+   "crs": "EPSG:32629",
+   "proj4": "+proj=utm +zone=29 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    549990.0,
+    4628010.0,
+    571410.0,
+    4653660.0
+   ],
+   "bounds": [
+    -8.398244,
+    41.800739,
+    -8.137319,
+    42.033391
+   ],
+   "size": [
+    714,
+    855
+   ],
+   "resolution": 30.0,
+   "basemap": "osm",
+   "references": [
+    3,
+    6,
+    8,
+    9,
+    14,
+    15,
+    16
+   ],
+   "manual": [
+    {
+     "variable": "RdNBR",
+     "title": "RdNBR: relative dNBR (fires)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#rdnbr-relative-dnbr-fires",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#rdnbr-dnbr-relativo-incendios"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "burn_severity",
+   "title": "Hectáreas de cada clase del RdNBR en cada zona",
+   "caption": "Elige la zona; el área sin cambio no se dibuja.",
+   "tool": "burn_severity",
+   "csv": "data/burn_severity_RdNBR_Landsat_2016-05-01_2016-07-31_2017-05-01_2017-07-31.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "index": "RdNBR",
+     "start": "2016-05-01",
+     "end": "2016-07-31",
+     "other_start": "2017-05-01",
+     "other_end": "2017-07-31"
+    },
+    "python": "mo.burn_severity(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", index=\"RdNBR\", start=\"2016-05-01\", end=\"2016-07-31\", other_start=\"2017-05-01\", other_end=\"2017-07-31\")"
+   },
+   "classes": [
+    {
+     "value": 0,
+     "label": "Unchanged",
+     "color": "#0ae042",
+     "rdnbr_min": null,
+     "rdnbr_max": 0.069
+    },
+    {
+     "value": 1,
+     "label": "Low severity",
+     "color": "#fff70b",
+     "rdnbr_min": 0.069,
+     "rdnbr_max": 0.316
+    },
+    {
+     "value": 2,
+     "label": "Moderate severity",
+     "color": "#ff641b",
+     "rdnbr_min": 0.316,
+     "rdnbr_max": 0.641
+    },
+    {
+     "value": 3,
+     "label": "High severity",
+     "color": "#a41fd6",
+     "rdnbr_min": 0.641,
+     "rdnbr_max": null
+    }
+   ],
+   "burned_ha": {
+    "afectada": 3248.4777155162624,
+    "control": 1692.6440417946717,
+    "A_solo2016": 1817.243644206164,
+    "A_requemado2010": 749.2939473684271,
+    "B": 1431.2340713100984,
+    "A_sin_fuego_2006_2015": 358.2010964130713
+   },
+   "index": "RdNBR",
+   "burned_min": 0.069,
+   "references": [
+    3,
+    6,
+    8,
+    9,
+    14,
+    15,
+    16
+   ],
+   "manual": [
+    {
+     "variable": "RdNBR",
+     "title": "RdNBR: relative dNBR (fires)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#rdnbr-relative-dnbr-fires",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#rdnbr-dnbr-relativo-incendios"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "series",
+   "title": "NDVI de MODIS de la zona afectada, sus estratos y el control, 2000–2026",
+   "caption": "Media del NDVI de MOD13Q1 (250 m) de cada periodo de 16 días, con los píxeles entre 604 y 1.260 m sin agua, urbano ni cultivos. Se ven la caída de 2006 (fuegos anteriores en A) y la de agosto de 2016; el NDVI de la zona afectada volvió a su referencia a los 4,8 años (6,7 frente al control).",
+   "tool": "time_series",
+   "csv": "data/NDVI_Modis_16-day_mean_2000-02-18_2026-11-26.csv",
+   "png": "files/NDVI_Modis_16-day_mean_2000-02-18_2026-11-26.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD13Q1",
+     "start": "2000-02-18",
+     "end": "2026-11-26",
+     "step": "16-day",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Modis\", collection=\"MODIS/061/MOD13Q1\", start=\"2000-02-18\", end=\"2026-11-26\", step=\"16-day\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "references": [
+    1,
+    2,
+    4,
+    5,
+    8,
+    10,
+    15,
+    17,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Agua de la vegetación (LSWI de Landsat 8/9), 2013–2026",
+   "caption": "Media mensual del LSWI de Landsat a 60 m en cada zona. El LSWI de la zona afectada volvió a la referencia a los 4,9 años; en B tardó 8,6 años frente al control.",
+   "tool": "time_series",
+   "csv": "data/LSWI_Landsat_monthly_mean_2013-03-18_2026-11-26.csv",
+   "png": "files/LSWI_Landsat_monthly_mean_2013-03-18_2026-11-26.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "2013-03-18",
+     "end": "2026-11-26",
+     "step": "monthly",
+     "scale": 60,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"2013-03-18\", end=\"2026-11-26\", step=\"monthly\", scale=60, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "references": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    15,
+    17,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie (LST de MODIS), 2000–2026",
+   "caption": "Media mensual de la LST de MOD11A1 (1 km) en cada zona. Subió un 20 % tras el fuego y fue la primera en recuperarse (3,0 años frente al control); el control también se calentó en 2017, un año cálido y seco.",
+   "tool": "time_series",
+   "csv": "data/LST_Modis_monthly_mean_2000-02-24_2026-11-26.csv",
+   "png": "files/LST_Modis_monthly_mean_2000-02-24_2026-11-26.png",
+   "unit": "°C",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD11A1",
+     "start": "2000-02-24",
+     "end": "2026-11-26",
+     "step": "monthly",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"LST\", sensor=\"Modis\", collection=\"MODIS/061/MOD11A1\", start=\"2000-02-24\", end=\"2026-11-26\", step=\"monthly\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "references": [
+    1,
+    4,
+    5,
+    8,
+    15,
+    17,
+    20,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "comparison",
+   "title": "NDVI de cada mes antes del fuego (2013–2016) y después (septiembre de 2016–noviembre de 2026)",
+   "caption": "NDVI medio de Landsat de cada mes en marzo de 2013–julio de 2016 y en septiembre de 2016–noviembre de 2026, y su diferencia (elige la zona). En la zona afectada sigue entre 0,003 y 0,079 por debajo del previo según el mes; en el control, entre −0,051 y +0,030.",
+   "tool": "compare_series",
+   "csv": "data/comparison_NDVI_Landsat_2013-03-18_2016-07-31_2016-09-01_2026-11-26.csv",
+   "png": "files/comparison_NDVI_Landsat_2013-03-18_2016-07-31_2016-09-01_2026-11-26.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "compare_series",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2013-03-18",
+     "end": "2016-07-31",
+     "other_start": "2016-09-01",
+     "other_end": "2026-11-26",
+     "step": "monthly",
+     "scale": 60,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.compare_series(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-03-18\", end=\"2016-07-31\", other_start=\"2016-09-01\", other_end=\"2026-11-26\", step=\"monthly\", scale=60, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "names": [
+    "18 Mar 2013 - 31 Jul 2016",
+    "1 Sep 2016 - 26 Nov 2026"
+   ],
+   "references": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    15,
+    17,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del NDVI anual después del fuego, 2017–2025",
+   "caption": "Mann-Kendall y pendiente de Sen del NDVI anual de Landsat en cada zona: +0,022 por año en la zona afectada (p < 0,001), +0,019 en B, +0,023 en A y +0,004 en el control (p = 0,06).",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_Landsat_annual_2017-01-01_2025-12-31.csv",
+   "png": "files/trend_NDVI_Landsat_annual_2017-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "scale": 60,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2017-01-01\", end=\"2025-12-31\", step=\"annual\", scale=60, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "mk",
+   "references": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    13,
+    15,
+    17,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "areas",
+   "title": "Superficie con tendencia significativa del NDVI, 2017–2025",
+   "caption": "Hectáreas de cada zona según la tendencia de Mann-Kendall (p < 0,05) del NDVI anual de Landsat en cada píxel: el 80,2 % de la zona afectada (2.513 ha) aumenta de forma significativa, frente al 30,9 % del control; en B, el 88,2 %.",
+   "tool": "area_by_class",
+   "csv": "data/areas_NDVI_Landsat_trend_2017-01-01_2025-12-31.csv",
+   "png": "files/areas_NDVI_Landsat_trend_2017-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "area_by_class",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "trend": true,
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 604,
+       "max": 1260
+      },
+      {
+       "landcover": "CORINE",
+       "year": 2012,
+       "exclude": [
+        "water",
+        "built",
+        "cropland"
+       ]
+      }
+     ]
+    },
+    "python": "mo.area_by_class(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", trend=True, start=\"2017-01-01\", end=\"2025-12-31\", step=\"annual\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 604, \"max\": 1260}, {\"landcover\": \"CORINE\", \"year\": 2012, \"exclude\": [\"water\", \"built\", \"cropland\"]}])"
+   },
+   "classes": [
+    {
+     "class": -1,
+     "label": "Descenso significativo",
+     "colour": "d7191c"
+    },
+    {
+     "class": 0,
+     "label": "Sin tendencia significativa",
+     "colour": "bdbdbd"
+    },
+    {
+     "class": 1,
+     "label": "Aumento significativo",
+     "colour": "1a9641"
+    }
+   ],
+   "references": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    13,
+    15,
+    17,
+    18,
+    19,
+    23
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "maps/burn_severity_Landsat_2016-05-01_2016-07-31_2016-08-15_2016-10-15.tif",
+   "title": "Map (GeoTIFF): Severidad de los incendios de agosto de 2016 (dNBR y escala del USGS)",
+   "type": "GeoTIFF",
+   "bytes": 1928723
+  },
+  {
+   "path": "data/burn_severity_Landsat_2016-05-01_2016-07-31_2016-08-15_2016-10-15.csv",
+   "title": "Table (CSV): Severidad de los incendios de agosto de 2016 (dNBR y escala del USGS)",
+   "type": "CSV",
+   "bytes": 5236
+  },
+  {
+   "path": "maps/burn_severity_RdNBR_Landsat_2016-05-01_2016-07-31_2017-05-01_2017-07-31.tif",
+   "title": "Map (GeoTIFF): Severidad un año después (RdNBR, Miller y Thode 2007)",
+   "type": "GeoTIFF",
+   "bytes": 2477134
+  },
+  {
+   "path": "data/burn_severity_RdNBR_Landsat_2016-05-01_2016-07-31_2017-05-01_2017-07-31.csv",
+   "title": "Table (CSV): Severidad un año después (RdNBR, Miller y Thode 2007)",
+   "type": "CSV",
+   "bytes": 3112
+  },
+  {
+   "path": "data/NDVI_Modis_16-day_mean_2000-02-18_2026-11-26.csv",
+   "title": "Table (CSV): NDVI de MODIS de la zona afectada, sus estratos y el control, 2000–2026",
+   "type": "CSV",
+   "bytes": 308389
+  },
+  {
+   "path": "files/NDVI_Modis_16-day_mean_2000-02-18_2026-11-26.png",
+   "title": "Chart (PNG): NDVI de MODIS de la zona afectada, sus estratos y el control, 2000–2026",
+   "type": "PNG",
+   "bytes": 319334
+  },
+  {
+   "path": "data/LSWI_Landsat_monthly_mean_2013-03-18_2026-11-26.csv",
+   "title": "Table (CSV): Agua de la vegetación (LSWI de Landsat 8/9), 2013–2026",
+   "type": "CSV",
+   "bytes": 85105
+  },
+  {
+   "path": "files/LSWI_Landsat_monthly_mean_2013-03-18_2026-11-26.png",
+   "title": "Chart (PNG): Agua de la vegetación (LSWI de Landsat 8/9), 2013–2026",
+   "type": "PNG",
+   "bytes": 244703
+  },
+  {
+   "path": "data/LST_Modis_monthly_mean_2000-02-24_2026-11-26.csv",
+   "title": "Table (CSV): Temperatura de la superficie (LST de MODIS), 2000–2026",
+   "type": "CSV",
+   "bytes": 169533
+  },
+  {
+   "path": "files/LST_Modis_monthly_mean_2000-02-24_2026-11-26.png",
+   "title": "Chart (PNG): Temperatura de la superficie (LST de MODIS), 2000–2026",
+   "type": "PNG",
+   "bytes": 291929
+  },
+  {
+   "path": "data/comparison_NDVI_Landsat_2013-03-18_2016-07-31_2016-09-01_2026-11-26.csv",
+   "title": "Table (CSV): NDVI de cada mes antes del fuego (2013–2016) y después (septiembre de 2016–noviembre de 2026)",
+   "type": "CSV",
+   "bytes": 12335
+  },
+  {
+   "path": "files/comparison_NDVI_Landsat_2013-03-18_2016-07-31_2016-09-01_2026-11-26.png",
+   "title": "Chart (PNG): NDVI de cada mes antes del fuego (2013–2016) y después (septiembre de 2016–noviembre de 2026)",
+   "type": "PNG",
+   "bytes": 252766
+  },
+  {
+   "path": "data/trend_NDVI_Landsat_annual_2017-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Tendencia del NDVI anual después del fuego, 2017–2025",
+   "type": "CSV",
+   "bytes": 1254
+  },
+  {
+   "path": "files/trend_NDVI_Landsat_annual_2017-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Tendencia del NDVI anual después del fuego, 2017–2025",
+   "type": "PNG",
+   "bytes": 76415
+  },
+  {
+   "path": "data/areas_NDVI_Landsat_trend_2017-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Superficie con tendencia significativa del NDVI, 2017–2025",
+   "type": "CSV",
+   "bytes": 2064
+  },
+  {
+   "path": "files/areas_NDVI_Landsat_trend_2017-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Superficie con tendencia significativa del NDVI, 2017–2025",
+   "type": "PNG",
+   "bytes": 91228
+  },
+  {
+   "path": "files/metricas_NDVI_Modis.png",
+   "title": "Métricas de recuperación del NDVI de MODIS (Marcos et al. 2023), zona afectada y control (PNG)",
+   "type": "PNG",
+   "bytes": 286739
+  },
+  {
+   "path": "files/metricas_NDVI_Modis_B.png",
+   "title": "Métricas de recuperación del NDVI de MODIS del estrato B frente al control (PNG)",
+   "type": "PNG",
+   "bytes": 281421
+  },
+  {
+   "path": "files/mapa_severidad_dnbr_2016.png",
+   "title": "Mapa de severidad dNBR de 2016 con los perímetros del ICNF, la parte quemada en 2010 y el control (PNG)",
+   "type": "PNG",
+   "bytes": 664442
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.89"
+ },
+ "references": [
+  {
+   "citation": "Biodiversity Information System for Europe (2023). Correspondence between CORINE Land Cover classes and ecosystem types [Web page]. European Commission and European Environment Agency.",
+   "doi": null,
+   "url": "https://biodiversity.europa.eu/maes/correspondence-between-corine-land-cover-classes-and-ecosystem-types"
+  },
+  {
+   "citation": "Didan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD13Q1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD13Q1.061"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "European Environment Agency (2019). CORINE Land Cover 2012 (raster 100 m), Europe, 6-yearly [Data set]. Copernicus Land Monitoring Service.",
+   "doi": "10.2909/a84ae124-c5c5-4577-8e10-511bfe55cc0d",
+   "url": "https://doi.org/10.2909/a84ae124-c5c5-4577-8e10-511bfe55cc0d"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "García, M. J. L., & Caselles, V. (1991). Mapping burns and natural reforestation using Thematic Mapper data. Geocarto International, 6(1), 31–37.",
+   "doi": "10.1080/10106049109354290",
+   "url": "https://doi.org/10.1080/10106049109354290"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Howe, A. A., Parks, S. A., Harvey, B. J., Saberi, S. J., Lutz, J. A., & Yocom, L. L. (2022). Comparing Sentinel-2 and Landsat 8 for burn severity mapping in Western North America. Remote Sensing, 14(20), 5249.",
+   "doi": "10.3390/rs14205249",
+   "url": "https://doi.org/10.3390/rs14205249"
+  },
+  {
+   "citation": "Huete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213.",
+   "doi": "10.1016/S0034-4257(02)00096-2",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00096-2"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Key, C. H., & Benson, N. C. (2006). Landscape assessment (LA): Sampling and analysis methods. In D. C. Lutes, R. E. Keane, J. F. Caratti, C. H. Key, N. C. Benson, S. Sutherland, & L. J. Gangi (Eds.), FIREMON: Fire effects monitoring and inventory system (Gen. Tech. Rep. RMRS-GTR-164-CD, pp. LA-1–LA-55). USDA Forest Service, Rocky Mountain Research Station.",
+   "doi": null,
+   "url": "https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr164/rmrs_gtr164_13_land_assess.pdf"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Miller, J. D., & Thode, A. E. (2007). Quantifying burn severity in a heterogeneous landscape with a relative version of the delta Normalized Burn Ratio (dNBR). Remote Sensing of Environment, 109(1), 66–80.",
+   "doi": "10.1016/j.rse.2006.12.006",
+   "url": "https://doi.org/10.1016/j.rse.2006.12.006"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pearson, K. (1896). Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Philosophical Transactions of the Royal Society of London. Series A, 187, 253–318.",
+   "doi": "10.1098/rsta.1896.0007",
+   "url": "https://doi.org/10.1098/rsta.1896.0007"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "Wan, Z. (2014). New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product. Remote Sensing of Environment, 140, 36–45.",
+   "doi": "10.1016/j.rse.2013.08.027",
+   "url": "https://doi.org/10.1016/j.rse.2013.08.027"
+  },
+  {
+   "citation": "Wan, Z., & Dozier, J. (1996). A generalized split-window algorithm for retrieving land-surface temperature from space. IEEE Transactions on Geoscience and Remote Sensing, 34(4), 892–905.",
+   "doi": "10.1109/36.508406",
+   "url": "https://doi.org/10.1109/36.508406"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD11A1.061"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Generated using European Union's Copernicus Land Monitoring Service information; https://doi.org/10.2909/a84ae124-c5c5-4577-8e10-511bfe55cc0d"
+ ]
+}

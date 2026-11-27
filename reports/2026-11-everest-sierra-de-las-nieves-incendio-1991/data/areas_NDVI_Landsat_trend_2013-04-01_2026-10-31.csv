@@ -1,0 +1,7 @@
+region,class,label,ha,percent,variable,sensor,scale_m,period
+afectada,-1,significant decrease,229.97961243831818,3.3578935372384033,NDVI,Landsat,30.0,2013-04-01/2026-10-31
+afectada,0,no significant trend,5441.751000298234,79.45408865345807,NDVI,Landsat,30.0,2013-04-01/2026-10-31
+afectada,1,significant increase,1177.194461506803,17.18801780930353,NDVI,Landsat,30.0,2013-04-01/2026-10-31
+control,-1,significant decrease,2.024834041029986,0.23600460969526446,NDVI,Landsat,30.0,2013-04-01/2026-10-31
+control,0,no significant trend,666.4483563628307,77.67791386273475,NDVI,Landsat,30.0,2013-04-01/2026-10-31
+control,1,significant increase,189.49057718716486,22.08608152756997,NDVI,Landsat,30.0,2013-04-01/2026-10-31

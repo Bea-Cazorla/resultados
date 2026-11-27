@@ -1,0 +1,22 @@
+region,class,label,ha,percent,variable,sensor,scale_m,period
+afectada,-1,significant decrease,27.48370223139745,4.647288463622686,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada,0,no significant trend,528.8515024482983,89.42483314674358,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada,1,significant increase,35.05701137338676,5.92787838963374,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control,-1,significant decrease,13.768319626081874,3.9884495788037686,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control,0,no significant trend,277.76065913425816,80.46257016242377,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control,1,significant increase,53.675827118422575,15.548980258772456,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control_anillo,-1,significant decrease,30.61820375292011,3.7565556839629317,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control_anillo,0,no significant trend,675.0604079800007,82.82334369055711,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+control_anillo,1,significant increase,109.38194716234393,13.420100625479966,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_sant_maurici,-1,significant decrease,20.00029297691196,12.293052465834574,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_sant_maurici,0,no significant trend,134.6177250945689,82.74192579724607,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_sant_maurici,1,significant increase,8.077887054586972,4.965021736919363,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_peguera,-1,significant decrease,0.6456398962641697,2.518556407456115,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_peguera,0,no significant trend,24.50253487070122,95.58116924712441,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_solana_peguera,1,significant increase,0.48714133525773595,1.9002743454194837,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_planell_gran_aiguadassi,-1,significant decrease,4.393097208323758,1.5898323030159314,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_planell_gran_aiguadassi,0,no significant trend,251.15056032633518,90.88969690240754,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_planell_gran_aiguadassi,1,significant increase,20.780908269545616,7.520470794576533,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_morrano,-1,significant decrease,2.578804599705117,1.9418535449918535,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_morrano,0,no significant trend,124.46083467794928,93.71966881851272,NDVI,Landsat,30.0,2013-01-01/2026-09-30
+afectada_morrano,1,significant increase,5.761549893176507,4.338477636495443,NDVI,Landsat,30.0,2013-01-01/2026-09-30

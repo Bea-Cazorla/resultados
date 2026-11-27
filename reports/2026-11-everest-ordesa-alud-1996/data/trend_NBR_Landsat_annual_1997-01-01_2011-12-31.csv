@@ -1,0 +1,3 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+afectada,all,year,15,0.8095238095238095,4.206409104095845,2.594603691748425e-05,True,0.014602521653929945,0.4305503064835513,1997,2011,,,NBR,Landsat,annual,mean,mean,mk,1,year-1,30.0
+control,all,year,15,0.580952380952381,3.0187171217629007,0.0025384743238245594,True,0.00244316485890209,0.6430138998263762,1997,2011,,,NBR,Landsat,annual,mean,mean,mk,1,year-1,30.0
