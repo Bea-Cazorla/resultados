@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-27T21:04:44",
+ "updated": "2026-11-28T00:08:49",
  "software": {
-  "monitoreo": "0.3.90"
+  "monitoreo": "0.3.92"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -679,6 +679,88 @@
    "thumbnail": "reports/2026-11-everest-sierra-nevada-incendio-2005/thumbnail.png",
    "maps": 1,
    "charts": 8
+  },
+  {
+   "id": "2026-11-everest-sierra-nevada-incendio-2005-hft",
+   "title": "¿Qué tipos de monte se han recuperado del incendio de Lanjarón de 2005 y cuáles no, según cómo de fuerte les quemó el fuego?",
+   "question": null,
+   "summary": "Resultados principales. Veintiún años después del incendio de Lanjarón (22-24 de septiembre de 2005, 3.381 ha), lo quemado con poca severidad ya se parece mucho a como era: el verdor de verano, comparado con el mismo tipo de monte sin quemar, ha vuelto al 93 % de su valor de antes del fuego en la severidad baja (602 ha) y al 87 % en la moderada-baja (1.042 ha). Donde el fuego fue fuerte no se ha recuperado: 82 % en la moderada-alta (947 ha) y 64 % en la alta (588 ha). Casi toda la recuperación ocurrió en los seis primeros años; desde 2013 avanza muy despacio y en unas 765 ha está parada: la severidad alta y moderada-alta del pinar con matorral de 1.800 m (HFT 4, 54 y 76 %) y de los pinares de media ladera y de baja altitud (HFT 6 y 9, 66-84 %) y la severidad alta del pinar denso de fondo de ladera (HFT 3, 75 %). El peor tipo de monte es el pinar de repoblación cerrado (426 ha, el 69 % quemado con severidad alta): 64 % de su verdor anterior, aunque sigue mejorando despacio, y en verano su superficie está unos 4 °C más caliente que antes respecto al monte vecino. Los pinares de altura y el pinar abierto con herbazal se recuperan mejor (90-94 %). Lo que ardió con fuerza era lo más denso: hoy está tan verde como el monte vecino sin quemar, pero no como era; según la literatura y los estudios del propio incendio, el pinar cerrado ha dado paso a matorral, pasto y rebrote de frondosas (no lo mide este análisis). Medidas propuestas para gestores y responsables políticos (deducidas de estos resultados y de la literatura, sin evaluar su coste ni su viabilidad): (1) concentrar la restauración activa en las unas 765 ha de severidad alta y moderada-alta que llevan más de diez años sin avanzar y en las 295 ha de severidad alta del pinar de repoblación cerrado, decidiendo antes qué monte se quiere allí (un pinar como el de antes o un monte mixto con frondosas y matorral, más diverso y, según la literatura, menos expuesto a fuegos de copas); (2) dejar que las 1.640 ha de severidad baja y moderada-baja sigan recuperándose solas, con seguimiento, salvo donde se compruebe que la saca de madera o los tratamientos posteriores lo impiden; (3) en los pinares densos y homogéneos de repoblación que siguen en pie, reducir densidad y diversificar especies: aquí ardieron con más severidad los rodales más densos; (4) usar el cociente Q por tipo de ecosistema y severidad como indicador de seguimiento anual del parque, con un umbral de intervención que fijen los gestores (por ejemplo, no haber vuelto al 80 % a los 10 años); y (5) considerar estas zonas que no se recuperan entre las prioridades de restauración del Reglamento europeo de Restauración de la Naturaleza y de los fondos de restauración tras incendios.",
+   "region": {
+    "name": "Parque Nacional de Sierra Nevada",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 858.8,
+    "bounds": [
+     -3.529035,
+     36.933719,
+     -3.424691,
+     37.019319
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NBR",
+     "sensor": "Landsat",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    }
+   ],
+   "periods": [
+    [
+     "2005-06-15",
+     "2005-09-20"
+    ],
+    [
+     "2005-09-25",
+     "2005-11-30"
+    ]
+   ],
+   "years": [
+    2005,
+    2005
+   ],
+   "published": "2026-11-27",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+   "keywords": [
+    "incendio",
+    "severidad",
+    "recuperación post-incendio",
+    "resiliencia",
+    "QNDVI",
+    "HFT",
+    "eHabitat+",
+    "Lanjarón",
+    "Sierra Nevada",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-sierra-nevada-incendio-2005-hft/report.json",
+   "thumbnail": "reports/2026-11-everest-sierra-nevada-incendio-2005-hft/thumbnail.png",
+   "maps": 1,
+   "charts": 5
   },
   {
    "id": "2026-11-everest-peneda-geres-incendio-2016",

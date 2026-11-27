@@ -1,0 +1,201 @@
+region,date,value
+severidad alta,1985-08-01,2.3773
+severidad alta,1986-08-01,3.7353
+severidad alta,1987-08-01,3.8661
+severidad alta,1988-08-01,2.8593
+severidad alta,1989-08-01,0.4356
+severidad alta,1990-08-01,2.0715
+severidad alta,1991-08-01,1.5517
+severidad alta,1992-08-01,-0.2307
+severidad alta,1993-08-01,0.4536
+severidad alta,1994-08-01,0.4731
+severidad alta,1995-08-01,0.2275
+severidad alta,1996-08-01,0.803
+severidad alta,1997-08-01,3.0142
+severidad alta,1998-08-01,0.6108
+severidad alta,1999-08-01,0.9897
+severidad alta,2000-08-01,1.7628
+severidad alta,2001-08-01,0.0656
+severidad alta,2002-08-01,-0.1283
+severidad alta,2003-08-01,-1.5104
+severidad alta,2004-08-01,-0.3031
+severidad alta,2005-08-01,1.8134
+severidad alta,2006-08-01,9.8746
+severidad alta,2007-08-01,7.4208
+severidad alta,2009-08-01,7.6865
+severidad alta,2010-08-01,8.0759
+severidad alta,2011-08-01,6.9546
+severidad alta,2013-08-01,6.4295
+severidad alta,2014-08-01,5.7976
+severidad alta,2015-08-01,4.4254
+severidad alta,2016-08-01,5.6772
+severidad alta,2017-08-01,5.7737
+severidad alta,2018-08-01,4.146
+severidad alta,2019-08-01,4.5416
+severidad alta,2020-08-01,2.9659
+severidad alta,2021-08-01,3.7112
+severidad alta,2022-08-01,3.8806
+severidad alta,2023-08-01,3.2696
+severidad alta,2024-08-01,3.6103
+severidad alta,2025-08-01,4.0983
+severidad alta,2026-08-01,4.1085
+severidad baja,1985-08-01,0.1429
+severidad baja,1986-08-01,0.0407
+severidad baja,1987-08-01,0.0764
+severidad baja,1988-08-01,0.172
+severidad baja,1989-08-01,-0.359
+severidad baja,1990-08-01,-0.2405
+severidad baja,1991-08-01,0.2156
+severidad baja,1992-08-01,-0.3333
+severidad baja,1993-08-01,-0.0788
+severidad baja,1994-08-01,0.2351
+severidad baja,1995-08-01,0.0906
+severidad baja,1996-08-01,-0.4207
+severidad baja,1997-08-01,0.7817
+severidad baja,1998-08-01,-0.061
+severidad baja,1999-08-01,0.3917
+severidad baja,2000-08-01,0.3372
+severidad baja,2001-08-01,0.0879
+severidad baja,2002-08-01,0.0789
+severidad baja,2003-08-01,-0.269
+severidad baja,2004-08-01,-0.394
+severidad baja,2005-08-01,0.663
+severidad baja,2006-08-01,3.1397
+severidad baja,2007-08-01,1.7928
+severidad baja,2009-08-01,2.2659
+severidad baja,2010-08-01,1.5007
+severidad baja,2011-08-01,0.9623
+severidad baja,2013-08-01,1.425
+severidad baja,2014-08-01,0.8814
+severidad baja,2015-08-01,0.6968
+severidad baja,2016-08-01,1.0741
+severidad baja,2017-08-01,1.2715
+severidad baja,2018-08-01,0.6672
+severidad baja,2019-08-01,0.8813
+severidad baja,2020-08-01,0.0017
+severidad baja,2021-08-01,0.1456
+severidad baja,2022-08-01,0.6272
+severidad baja,2023-08-01,0.5147
+severidad baja,2024-08-01,0.4913
+severidad baja,2025-08-01,1.0044
+severidad baja,2026-08-01,0.7792
+severidad moderada-alta,1985-08-01,0.9682
+severidad moderada-alta,1986-08-01,1.5106
+severidad moderada-alta,1987-08-01,1.4235
+severidad moderada-alta,1988-08-01,1.0743
+severidad moderada-alta,1989-08-01,-0.2704
+severidad moderada-alta,1990-08-01,0.556
+severidad moderada-alta,1991-08-01,0.4129
+severidad moderada-alta,1992-08-01,-0.4196
+severidad moderada-alta,1993-08-01,-0.0387
+severidad moderada-alta,1994-08-01,0.1737
+severidad moderada-alta,1995-08-01,0.3628
+severidad moderada-alta,1996-08-01,0.3544
+severidad moderada-alta,1997-08-01,1.6335
+severidad moderada-alta,1998-08-01,0.0391
+severidad moderada-alta,1999-08-01,0.6387
+severidad moderada-alta,2000-08-01,0.7093
+severidad moderada-alta,2001-08-01,-0.0738
+severidad moderada-alta,2002-08-01,-0.22
+severidad moderada-alta,2003-08-01,-0.7691
+severidad moderada-alta,2004-08-01,-0.2893
+severidad moderada-alta,2005-08-01,1.0584
+severidad moderada-alta,2006-08-01,6.1941
+severidad moderada-alta,2007-08-01,4.0996
+severidad moderada-alta,2009-08-01,4.4335
+severidad moderada-alta,2010-08-01,4.2432
+severidad moderada-alta,2011-08-01,3.0634
+severidad moderada-alta,2013-08-01,2.8875
+severidad moderada-alta,2014-08-01,2.2768
+severidad moderada-alta,2015-08-01,1.7872
+severidad moderada-alta,2016-08-01,2.4561
+severidad moderada-alta,2017-08-01,2.5502
+severidad moderada-alta,2018-08-01,1.3131
+severidad moderada-alta,2019-08-01,1.629
+severidad moderada-alta,2020-08-01,0.5733
+severidad moderada-alta,2021-08-01,0.9423
+severidad moderada-alta,2022-08-01,1.8211
+severidad moderada-alta,2023-08-01,1.0886
+severidad moderada-alta,2024-08-01,1.2942
+severidad moderada-alta,2025-08-01,1.6096
+severidad moderada-alta,2026-08-01,1.3968
+severidad moderada-baja,1985-08-01,0.3802
+severidad moderada-baja,1986-08-01,0.4438
+severidad moderada-baja,1987-08-01,0.415
+severidad moderada-baja,1988-08-01,0.4522
+severidad moderada-baja,1989-08-01,-0.4618
+severidad moderada-baja,1990-08-01,-0.125
+severidad moderada-baja,1991-08-01,0.0235
+severidad moderada-baja,1992-08-01,-0.3429
+severidad moderada-baja,1993-08-01,-0.2852
+severidad moderada-baja,1994-08-01,0.0618
+severidad moderada-baja,1995-08-01,0.2543
+severidad moderada-baja,1996-08-01,-0.1376
+severidad moderada-baja,1997-08-01,1.0301
+severidad moderada-baja,1998-08-01,-0.0743
+severidad moderada-baja,1999-08-01,0.463
+severidad moderada-baja,2000-08-01,0.3352
+severidad moderada-baja,2001-08-01,-0.1371
+severidad moderada-baja,2002-08-01,-0.0924
+severidad moderada-baja,2003-08-01,-0.51
+severidad moderada-baja,2004-08-01,-0.3465
+severidad moderada-baja,2005-08-01,0.8565
+severidad moderada-baja,2006-08-01,4.4117
+severidad moderada-baja,2007-08-01,2.6072
+severidad moderada-baja,2009-08-01,3.2254
+severidad moderada-baja,2010-08-01,2.5778
+severidad moderada-baja,2011-08-01,1.7851
+severidad moderada-baja,2013-08-01,1.8439
+severidad moderada-baja,2014-08-01,1.3576
+severidad moderada-baja,2015-08-01,0.9993
+severidad moderada-baja,2016-08-01,1.5667
+severidad moderada-baja,2017-08-01,1.7011
+severidad moderada-baja,2018-08-01,0.8606
+severidad moderada-baja,2019-08-01,0.9911
+severidad moderada-baja,2020-08-01,0.2544
+severidad moderada-baja,2021-08-01,0.3811
+severidad moderada-baja,2022-08-01,0.857
+severidad moderada-baja,2023-08-01,0.6977
+severidad moderada-baja,2024-08-01,0.7568
+severidad moderada-baja,2025-08-01,1.1486
+severidad moderada-baja,2026-08-01,0.982
+severidad no quemado,1985-08-01,-0.7658
+severidad no quemado,1986-08-01,-0.2358
+severidad no quemado,1987-08-01,-0.1054
+severidad no quemado,1988-08-01,-0.2781
+severidad no quemado,1989-08-01,-0.3787
+severidad no quemado,1990-08-01,-0.3724
+severidad no quemado,1991-08-01,0.3677
+severidad no quemado,1992-08-01,-0.8396
+severidad no quemado,1993-08-01,-0.1122
+severidad no quemado,1994-08-01,0.0528
+severidad no quemado,1995-08-01,-0.6904
+severidad no quemado,1996-08-01,-0.7001
+severidad no quemado,1997-08-01,0.0335
+severidad no quemado,1998-08-01,-0.3344
+severidad no quemado,1999-08-01,-0.3865
+severidad no quemado,2000-08-01,0.2177
+severidad no quemado,2001-08-01,-0.0102
+severidad no quemado,2002-08-01,-0.0355
+severidad no quemado,2003-08-01,-0.2494
+severidad no quemado,2004-08-01,-0.2737
+severidad no quemado,2005-08-01,0.5231
+severidad no quemado,2006-08-01,1.2373
+severidad no quemado,2007-08-01,0.8928
+severidad no quemado,2009-08-01,0.8814
+severidad no quemado,2010-08-01,0.6583
+severidad no quemado,2011-08-01,0.3271
+severidad no quemado,2013-08-01,0.9354
+severidad no quemado,2014-08-01,0.2623
+severidad no quemado,2015-08-01,0.2741
+severidad no quemado,2016-08-01,0.4237
+severidad no quemado,2017-08-01,0.7737
+severidad no quemado,2018-08-01,0.4048
+severidad no quemado,2019-08-01,0.5819
+severidad no quemado,2020-08-01,-0.0363
+severidad no quemado,2021-08-01,0.0252
+severidad no quemado,2022-08-01,0.3183
+severidad no quemado,2023-08-01,0.0622
+severidad no quemado,2024-08-01,0.1482
+severidad no quemado,2025-08-01,0.6446
+severidad no quemado,2026-08-01,0.3551

@@ -1,0 +1,756 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-sierra-nevada-incendio-2005-hft",
+ "title": "¿Qué tipos de monte se han recuperado del incendio de Lanjarón de 2005 y cuáles no, según cómo de fuerte les quemó el fuego?",
+ "question": null,
+ "summary": "Resultados principales. Veintiún años después del incendio de Lanjarón (22-24 de septiembre de 2005, 3.381 ha), lo quemado con poca severidad ya se parece mucho a como era: el verdor de verano, comparado con el mismo tipo de monte sin quemar, ha vuelto al 93 % de su valor de antes del fuego en la severidad baja (602 ha) y al 87 % en la moderada-baja (1.042 ha). Donde el fuego fue fuerte no se ha recuperado: 82 % en la moderada-alta (947 ha) y 64 % en la alta (588 ha). Casi toda la recuperación ocurrió en los seis primeros años; desde 2013 avanza muy despacio y en unas 765 ha está parada: la severidad alta y moderada-alta del pinar con matorral de 1.800 m (HFT 4, 54 y 76 %) y de los pinares de media ladera y de baja altitud (HFT 6 y 9, 66-84 %) y la severidad alta del pinar denso de fondo de ladera (HFT 3, 75 %). El peor tipo de monte es el pinar de repoblación cerrado (426 ha, el 69 % quemado con severidad alta): 64 % de su verdor anterior, aunque sigue mejorando despacio, y en verano su superficie está unos 4 °C más caliente que antes respecto al monte vecino. Los pinares de altura y el pinar abierto con herbazal se recuperan mejor (90-94 %). Lo que ardió con fuerza era lo más denso: hoy está tan verde como el monte vecino sin quemar, pero no como era; según la literatura y los estudios del propio incendio, el pinar cerrado ha dado paso a matorral, pasto y rebrote de frondosas (no lo mide este análisis). Medidas propuestas para gestores y responsables políticos (deducidas de estos resultados y de la literatura, sin evaluar su coste ni su viabilidad): (1) concentrar la restauración activa en las unas 765 ha de severidad alta y moderada-alta que llevan más de diez años sin avanzar y en las 295 ha de severidad alta del pinar de repoblación cerrado, decidiendo antes qué monte se quiere allí (un pinar como el de antes o un monte mixto con frondosas y matorral, más diverso y, según la literatura, menos expuesto a fuegos de copas); (2) dejar que las 1.640 ha de severidad baja y moderada-baja sigan recuperándose solas, con seguimiento, salvo donde se compruebe que la saca de madera o los tratamientos posteriores lo impiden; (3) en los pinares densos y homogéneos de repoblación que siguen en pie, reducir densidad y diversificar especies: aquí ardieron con más severidad los rodales más densos; (4) usar el cociente Q por tipo de ecosistema y severidad como indicador de seguimiento anual del parque, con un umbral de intervención que fijen los gestores (por ejemplo, no haber vuelto al 80 % a los 10 años); y (5) considerar estas zonas que no se recuperan entre las prioridades de restauración del Reglamento europeo de Restauración de la Naturaleza y de los fondos de restauración tras incendios.",
+ "answer": "1. Qué se ha medido. Para cada tipo de ecosistema que había antes del fuego (HFT, tipos funcionales de hábitat de eHabitat+, hechos con Landsat de 2001-2004 y la humedad del terreno) y para cada clase de severidad del fuego (dNBR de Landsat 5, clases del USGS), se compara cada verano el índice de la parte quemada con el del mismo tipo de ecosistema sin quemar en un anillo de 500 m alrededor del incendio: Q = índice quemado ÷ índice del control (Díaz-Delgado y Pons 2001; Díaz-Delgado et al. 2003). Así se quitan la sequía de cada año, el ciclo de las estaciones y el cambio de satélite, y se mide solo el efecto del fuego. La recuperación se da como resiliencia: Q de hoy (veranos de 2024-2026) dividido por Q de antes (2003-2005), en %; 100 % es volver a la situación de antes respecto al monte vecino.\n\n2. Diez tipos de ecosistema. eHabitat+ distinguió 11 HFTs en el rectángulo de trabajo (corte sugerido por el modelo; explican el 80 % de lo que explican los 129 segmentos); diez están en el perímetro o su anillo de 500 m, y los diez ardieron (el undécimo es el pastizal de cumbres, fuera de la zona). Casi todo es pinar (en CORINE 2000, el 59-100 % de cada uno de los diez son coníferas), que se diferencia por la densidad, la altitud y la estacionalidad: desde pinares densos de 1.400-1.550 m en terreno húmedo (HFT 3 y 9) hasta pinares de alta montaña a 2.290 m (HFT 10), un pinar abierto con claros de herbazal muy estacional (HFT 7) y el pinar de repoblación cerrado de unos 1.980 m (HFT 11), el más verde, oscuro y constante del año. Este último solo existe dentro del perímetro, así que su control es el del HFT más parecido con control (HFT 9, pinar denso de baja altitud; distancia de 1,9 desviaciones típicas): sus cifras son aproximadas.\n\n3. Cuanto más severo el fuego, menos recuperación. Con todos los tipos juntos, el daño del primer verano (Q de antes menos Q de 2006, en el NDVI) fue de 0,09 donde el perímetro no llegó a quemar, 0,22 en la severidad baja, 0,38 en la moderada-baja, 0,60 en la moderada-alta y 1,04 en la alta. La resiliencia del NDVI a los 4-6 años era del 96, 88, 80, 72 y 54 %, y a los 19-21 años es del 100, 93, 87, 82 y 64 %. El EVI (100, 94, 90, 85 y 71 %) y el NBR (100, 94, 88, 80 y 57 %) dan el mismo orden. La mayor parte de la recuperación fue en los primeros 5-6 años. Con todos los tipos juntos, desde 2013 el Q del NDVI solo sube de forma significativa (Mann-Kendall, p < 0,05) donde no quemó o quemó poco, y muy despacio (+0,002 por año). Por cruces es distinto: con severidad alta o moderada-alta siguen subiendo, despacio, el pinar de repoblación cerrado (HFT 11, +0,010 por año), los pinares de altura (HFT 2 y 10) y el pinar con nieve ocasional (HFT 8), mientras que no avanzan los HFT 4, 6 y 9 y la severidad alta del HFT 3 (unas 765 ha).\n\n4. Lo que ardió fuerte era el monte más denso. Antes del fuego, dentro de un mismo HFT, los píxeles que después ardieron con severidad alta tenían en verano un NDVI un 60 % mayor que su control (Q de 1,61) y una superficie 6,4 °C más fresca; los de severidad baja, casi igual que el control (Q de 0,93). El fuego fue más severo donde había más combustible. Por eso hoy las zonas de severidad moderada-alta y alta tienen un NDVI igual que su control (Q de 1,03), pero solo el 64-82 % de lo que tenían respecto a él. El satélite no dice qué plantas hay; los estudios del incendio y la literatura apuntan a que el pinar cerrado ha dado paso a matorral, pasto y rebrote de frondosas.\n\n5. Diferencias entre tipos de ecosistema. Con todas sus severidades, la resiliencia del NDVI va del 94 % del pinar poco denso de altura (HFT 2) y el 92 % del pinar de alta montaña (HFT 10) al 77 % del pinar con matorral de 1.800 m (HFT 4) y el 64 % del pinar de repoblación cerrado (HFT 11). El pinar abierto con herbazal (HFT 7) se recupera casi igual con cualquier severidad (89-94 %), aunque su parte de severidad moderada-alta baja desde 2013 (−0,008 por año, p = 0,02). En los pinares la severidad pesa mucho: en el pinar denso de fondo de ladera (HFT 3) se pasa del 101 % con severidad baja al 75 % con alta; en el pinar con matorral (HFT 4), del 88 % al 54 %, sin mejora desde 2012; y en el pinar de repoblación cerrado, del 90 % al 60 % en sus 295 ha de severidad alta. Con severidad alta se quedan en el 65-69 % el pinar abierto de media ladera, el pinar con nieve ocasional y el pinar denso de baja altitud (HFT 6, 8 y 9).\n\n6. Agua, calor y brillo. Donde el fuego fue alto, la superficie en verano era 6,4 °C más fresca que el control antes del incendio y estuvo 3,5 °C más caliente en 2006; hoy es 2,5 °C más fresca: ha recuperado el 60 % de su sombra, y todavía está unos 4 °C más caliente que antes respecto al monte vecino (unos 3,9 °C en el pinar de repoblación cerrado). El agua de la vegetación (LSWI) solo ha recuperado el 44 % de su caída con severidad alta y el 66 % con moderada. El albedo de verano de lo quemado con severidad alta sigue un 20 % mayor que antes respecto al control (el monte es más claro), aunque desde 2013 baja poco a poco (p < 0,01), igual que en la severidad moderada.\n\n7. ¿Cuándo volvería a ser como antes? Una curva logarítmica de Q frente al tiempo (Díaz-Delgado y Pons 2001) ajusta bien (R² de 0,84 a 0,92 en el NDVI), pero su extrapolación da unos 60 años para la severidad baja y moderada-baja, unos 75 para la moderada-alta y varios siglos para la alta: en la práctica, sin intervención, lo que ardió con severidad alta no volverá a ser el pinar de antes. Estas cifras son una extrapolación, no una predicción.",
+ "method": "Zona de estudio: perímetro oficial del incendio (3.381,3 ha; ../resultados/lanjaron_fire_perimeter, sin modificar) y un anillo de 500 m a su alrededor (1.861,7 ha), en una malla de 30 m (EPSG:32630).\n\nTipos de ecosistema (HFTs): eHabitat+ 1.6.16 (Martínez-López et al. 2023) con 10 variables previas al incendio a 30 m: el índice topográfico de humedad (TWI = ln(a / tan β), Beven y Kirkby 1979, calculado con r.topidx de GRASS GIS sobre el DEM de Copernicus GLO-30 con 5 km de margen para que las cuencas vertientes queden completas) y el máximo, la media y la desviación típica de 2001 a 2004 del albedo, el EVI y el NDWI de Landsat 5 y 7, descargados con MonitorEO con los filtros de nubes, nieve (también por NDSI ≥ 0,4) y aerosoles. Sin el filtro de nieve por NDSI, el EVI máximo llegaba a 3,1 y el albedo máximo a 1,4 en el 1-6 % de los píxeles. Segmentación de los ejes de una PCA que suman el 90 % de la varianza (6 ejes, 94,6 %; con los 3 de siempre el TWI casi no entraba), tamaño mínimo de segmento de 50 píxeles (4,5 ha), recorte de las variables a los percentiles 1 y 99, umbral elegido por la función F (0,5; 129 segmentos) y clasificación de Ward ponderada por superficie, con el corte sugerido por el modelo (p25: 11 HFTs, R² 0,33, silueta media 0,17). Los nombres de los HFTs son una interpretación de su perfil, su altitud y CORINE Land Cover 2000.\n\nSeveridad: dNBR de Landsat 5 (Key y Benson 2006, clases del USGS) con la mediana del 15 de junio al 20 de septiembre de 2005 frente al 25 de septiembre al 30 de noviembre de 2005, sin el filtro de agua de Landsat (el suelo carbonizado se confundía con agua), sobre el perímetro y el anillo de 500 m. Dentro del perímetro: no quemado (dNBR < 0,1), baja, moderada-baja, moderada-alta y alta. Control: el mismo HFT en el anillo con dNBR < 0,27 (entre 0,1 y 0,27 el anillo sube por el cambio estacional del verano seco al otoño, sin fuego; MCD64A1 no detecta quemas allí entre 2000 y 2026); se dejan fuera las 16,6 ha del anillo con dNBR ≥ 0,27. Cruces de menos de 1 ha no se usan.\n\nSeries y Q: mediana de verano (15 de junio a 15 de septiembre) de cada año de 1985 a 2026 de Landsat 5, 7, 8 y 9 a 30 m (NDVI, EVI, NBR, LSWI, albedo y temperatura de la superficie), con los filtros de nubes, nieve y aerosoles y sin el de agua. No hay imágenes de verano en 2008, y 2012 queda fuera por el hueco de Landsat. Un verano en el que una zona tiene datos en menos de la mitad de sus píxeles no se usa. Q = media en lo quemado ÷ media en el control del mismo HFT y año (para la temperatura y el LSWI, que pueden valer 0 o menos, la diferencia). Por clase de severidad, el control se pondera con la superficie de cada HFT en esa clase, para que quemado y control tengan la misma mezcla de tipos de ecosistema.\n\nMedidas (Díaz-Delgado y Pons 2001; Díaz-Delgado 2003; Díaz-Delgado et al. 2003): Q antes = media de 2003, 2004 y 2005 (el verano de 2005 acaba antes del fuego); daño = Q antes − Q de 2006; resiliencia = Q medio de tres veranos seguidos ÷ Q antes, a los 1-3, 4-6, 8-10, 13-15 y 19-21 años; % de la caída recuperado = (Q − Q de 2006) ÷ (Q antes − Q de 2006); sin recuperar = suma de (Q antes − Q) después del fuego; curva Q = a + b·ln(t) y su tiempo de vuelta a Q antes; tendencia de Q en 2013-2026 (Mann-Kendall y pendiente de Sen).",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Los HFTs se hicieron con datos de 2001-2004 a 30 m y no con Sentinel-2 de 2018-2021, que sería posterior al incendio: describen el monte que se quemó. Sus nombres son una interpretación de las variables, la altitud y CORINE 2000 (que aquí solo distingue coníferas y matorral esclerófilo), no una cartografía de vegetación de campo. La separación entre HFTs es moderada (silueta media 0,17), y dentro de un mismo HFT lo que ardió con severidad alta era bastante más denso que su control (Q antes de 1,6 en el NDVI). Por eso la recuperación se mide siempre respecto al Q de antes.\n\nEl pinar de repoblación cerrado (HFT 11) no tiene control propio: se usa el del pinar denso de baja altitud (HFT 9), y sus cifras son aproximadas. El HFT 1 (18 ha quemadas) y el 10 (24 ha) tienen pocas hectáreas por severidad. Con 30 m, los bordes entre severidades mezclan píxeles.\n\nLandsat 8 y 9 dan valores más altos que Landsat 5 y 7, pero el cociente con un control del mismo año y sensor quita casi todo ese salto. Faltan los veranos de 2008 y 2012. Los tiempos de recuperación de la curva logarítmica son extrapolaciones muy por encima de los 21 años de datos.\n\nLa saca de madera y las parcelas experimentales de manejo de la madera quemada (desde 2006) cambiaron la vegetación en parte del área y no se han separado: sin sus polígonos no se puede. Las medidas de gestión propuestas se deducen de estos resultados y de la literatura citada; no se han evaluado sus costes ni su viabilidad en el terreno, y el umbral del 80 % a los 10 años es solo un ejemplo.\n\nLa severidad y el Q de antes no son independientes: el NBR de antes del dNBR es el del verano de 2005, el mismo que entra en el Q de antes, y dentro de cada HFT el NDVI previo se correlaciona con el dNBR (r de 0,62 a 0,75). Con el Q de antes de 2003-2004 en vez de 2003-2005, la resiliencia del NDVI con severidad alta pasa del 64 al 66 %; sin el pinar de repoblación cerrado (control aproximado), al 68 %. Entre dNBR 0,1 y 0,27 está el 15 % del anillo sin fuego, así que parte de la severidad baja puede ser cambio estacional y no fuego.\n\nNo hay intervalos de confianza de Q ni de la resiliencia, y se han hecho unas 50 pruebas de Mann-Kendall sin corregir por comparaciones múltiples ni por la autocorrelación: alguna tendencia «significativa» puede serlo por azar. La temperatura de la superficie de Landsat se mide a 100-120 m y se remuestrea a 30 m, así que en los cruces pequeños o de borde está suavizada."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "El método sigue a Díaz-Delgado y Pons (2001), que propusieron el cociente QNDVI entre lo quemado y un control sin quemar con la misma vegetación previa para quitar la fenología, y a Díaz-Delgado et al. (2003), que lo calcularon por severidad, por tipo de vegetación y por su cruce en un incendio de Cataluña. Allí, la severidad sola explicaba poco y pesaban más las especies dominantes (rebrotadoras o germinadoras); aquí, en pinares, la severidad sí ordena la recuperación en casi todos los tipos de ecosistema, salvo en el pinar abierto con herbazal. Díaz-Delgado et al. (2002) vieron con el NDVI de Landsat que los incendios repetidos reducen la resiliencia de las comunidades mediterráneas: otro motivo para no dejar que estas zonas vuelvan a arder antes de recuperarse.\n\nFernández-Manso et al. (2016) estimaron unos 20 años de recuperación de la cubierta con severidad alta en pinares de Pinus pinaster, que son serótinos (guardan semillas en piñas cerradas que el fuego abre); los pinos de las repoblaciones de Lanjarón (P. sylvestris, P. nigra) no lo son y casi no se regeneran tras fuegos de copas, de modo que tienden a ser sustituidos por robledal o matorral (Vilà-Cabrera et al. 2011; Karavani et al. 2018). Pausas et al. (2008) destacan la mayor sensibilidad al fuego de las repoblaciones de pino. Viana-Soto et al. (2020) encontraron pinares mediterráneos sin recuperar la humedad 24 años después, como el LSWI de aquí. En el propio incendio, la madera quemada y su manejo cambiaron la regeneración (Leverkus et al. 2016; Leverkus y Castro 2017; Castro y Leverkus 2019)."
+  },
+  {
+   "title": "Fuentes y referencias del texto",
+   "text": "Beven, K. J. y Kirkby, M. J. (1979). A physically based, variable contributing area model of basin hydrology. Hydrological Sciences Bulletin, 24(1), 43–69. https://doi.org/10.1080/02626667909491834\n\nCastro, J. y Leverkus, A. B. (2019). Effect of herbaceous layer interference on the post-fire regeneration of a serotinous pine (Pinus pinaster Aiton) across two seedling ages. Forests, 10(1), 74. https://doi.org/10.3390/f10010074\n\nDíaz-Delgado, R. (2003). Efecto de la recurrencia de los incendios sobre la resiliencia post-incendio de las comunidades vegetales de Cataluña a partir de imágenes de satélite. Ecosistemas, 12(3). http://www.aeet.org/ecosistemas/033/investigacion2.htm\n\nDíaz-Delgado, R., Lloret, F. y Pons, X. (2003). Influence of fire severity on plant regeneration by means of remote sensing imagery. International Journal of Remote Sensing, 24(8), 1751–1763. https://doi.org/10.1080/01431160210144732\n\nDíaz-Delgado, R., Lloret, F., Pons, X. y Terradas, J. (2002). Satellite evidence of decreasing resilience in Mediterranean plant communities after recurrent wildfires. Ecology, 83(8), 2293–2303. https://doi.org/10.1890/0012-9658(2002)083[2293:SEODRI]2.0.CO;2\n\nDíaz-Delgado, R. y Pons, X. (2001). Spatial patterns of forest fires in Catalonia (NE of Spain) along the period 1975–1995. Analysis of vegetation recovery after fire. Forest Ecology and Management, 147, 67–74. https://doi.org/10.1016/S0378-1127(00)00434-5\n\nFernández-Manso, A., Quintano, C. y Roberts, D. A. (2016). Burn severity influence on post-fire vegetation cover resilience from Landsat MESMA fraction images time series in Mediterranean forest ecosystems. Remote Sensing of Environment, 184, 112–123. https://doi.org/10.1016/j.rse.2016.06.015\n\nKaravani, A., Boer, M. M., Baudena, M. et al. (2018). Fire-induced deforestation in drought-prone Mediterranean forests: drivers and unknowns from leaves to communities. Ecological Monographs, 88(2), 141–169. https://doi.org/10.1002/ecm.1285\n\nKey, C. H. y Benson, N. C. (2006). Landscape Assessment (LA): sampling and analysis methods. En FIREMON: Fire Effects Monitoring and Inventory System. USDA Forest Service, RMRS-GTR-164-CD.\n\nLeverkus, A. B. y Castro, J. (2017). An ecosystem services approach to the ecological effects of salvage logging: valuation of seed dispersal. Ecological Applications, 27(4), 1057–1063. https://doi.org/10.1002/eap.1539\n\nLeverkus, A. B., Rey Benayas, J. M. y Castro, J. (2016). Shifting demographic conflicts across recruitment cohorts in a dynamic post-disturbance landscape. Ecology, 97(10), 2628–2639. https://doi.org/10.1002/ecy.1527\n\nMartínez-López, J., Bertzky, B., Robuchon, M. et al. (2023). Assessing habitat diversity and potential areas of similarity across protected areas globally. Ecological Informatics, 102090. https://doi.org/10.1016/j.ecoinf.2023.102090\n\nMartínez-López, J. eHabitat+ model: mapping habitat functional types and similar areas (versión 1.6.16) [Software]. Zenodo. https://doi.org/10.5281/zenodo.595844\n\nPausas, J. G., Llovet, J., Rodrigo, A. et al. (2008). Are wildfires a disaster in the Mediterranean basin? – A review. International Journal of Wildland Fire, 17, 713–723. https://doi.org/10.1071/wf07151\n\nViana-Soto, A., Aguado, I., Salas, J. et al. (2020). Identifying post-fire recovery trajectories and driving factors using Landsat time series in fire-prone Mediterranean pine forests. Remote Sensing, 12(9), 1499. https://doi.org/10.3390/rs12091499\n\nVilà-Cabrera, A., Rodrigo, A., Martínez-Vilalta, J. et al. (2011). Lack of regeneration and climatic vulnerability to fire of Scots pine may induce vegetation shifts at the southern edge of its distribution. Journal of Biogeography, 39, 488–496. https://doi.org/10.1111/j.1365-2699.2011.02615.x\n\nDatos: Copernicus DEM GLO-30 (© DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado por COPERNICUS bajo licencia de la Comisión Europea), CORINE Land Cover 2000 (Copernicus Land Monitoring Service, Agencia Europea de Medio Ambiente) y Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey). Cálculos con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894), Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031), eHabitat+ y GRASS GIS."
+  }
+ ],
+ "region": {
+  "name": "Parque Nacional de Sierra Nevada",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389011,
+  "area_km2": 858.8,
+  "bounds": [
+   -3.529035,
+   36.933719,
+   -3.424691,
+   37.019319
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NBR",
+   "sensor": "Landsat",
+   "name": "Normalized Burn Ratio",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "burn_severity",
+   "name": "Burn severity"
+  }
+ ],
+ "periods": [
+  [
+   "2005-06-15",
+   "2005-09-20"
+  ],
+  [
+   "2005-09-25",
+   "2005-11-30"
+  ]
+ ],
+ "years": [
+  2005,
+  2005
+ ],
+ "published": "2026-11-27",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · perturbaciones en los parques nacionales de montaña (noviembre de 2026)",
+ "keywords": [
+  "incendio",
+  "severidad",
+  "recuperación post-incendio",
+  "resiliencia",
+  "QNDVI",
+  "HFT",
+  "eHabitat+",
+  "Lanjarón",
+  "Sierra Nevada",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "Cómo se ha hecho, paso a paso",
+   "caption": "Del satélite a la recuperación de cada tipo de ecosistema: la zona de estudio, cómo era el monte antes del fuego, la severidad, los tipos de ecosistema de eHabitat+, su cruce con la severidad, las series de cada verano, el cociente Q y las medidas de recuperación.",
+   "tool": null,
+   "image": "files/flujo_trabajo.png",
+   "file": "files/flujo_trabajo.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "figure",
+   "title": "Cómo se mide la recuperación de un tipo de ecosistema con una severidad (ejemplo)",
+   "caption": "Q compara cada verano lo quemado con el mismo tipo de ecosistema sin quemar. Los números de la figura son un ejemplo para explicar el cálculo.",
+   "tool": null,
+   "image": "files/flujo_q.png",
+   "file": "files/flujo_q.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "figure",
+   "title": "Los 11 tipos de ecosistema antes del incendio (HFTs de eHabitat+)",
+   "caption": "HFTs del corte sugerido por eHabitat+ con Landsat de 2001-2004 y el TWI a 30 m, en el perímetro oficial del incendio (línea continua) y su anillo de 500 m (discontinua). El pinar de repoblación cerrado (HFT 11) solo existe dentro del perímetro; el pastizal de cumbres (HFT 5) queda fuera de la zona de comparación.",
+   "tool": null,
+   "image": "files/mapa_hfts.png",
+   "file": "files/mapa_hfts.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "map",
+   "title": "Severidad del incendio en el perímetro y en el anillo de 500 m (dNBR de Landsat 5, clases del USGS)",
+   "caption": "Clase de severidad de cada píxel de 30 m. Dentro del perímetro, 3.179 ha con dNBR ≥ 0,1: 602 de severidad baja, 1.042 moderada-baja, 947 moderada-alta y 588 alta. En el anillo, el control, solo 16,6 ha superan 0,27; lo que está entre 0,1 y 0,27 es sobre todo el cambio del verano seco al otoño.",
+   "tool": "burn_severity",
+   "cog": "maps/burn_severity_Landsat_2005-06-15_2005-09-20_2005-09-25_2005-11-30.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "dnbr",
+     "label": "dNBR (NBR before − NBR after)",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.9912834012508402,
+      "max": 0.9912834012508402,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -0.5648163557052612,
+      "max": 1.2332110404968262,
+      "p_low": -0.18530245900154113,
+      "p_high": 0.9912834012508402,
+      "mean": 0.28850364064327944,
+      "count": 58875
+     }
+    },
+    {
+     "name": "severity",
+     "label": "Severity (USGS scale)",
+     "unit": "",
+     "legend": {
+      "type": "categories",
+      "classes": [
+       {
+        "value": -2,
+        "label": "Enhanced regrowth, high",
+        "color": "#7a8737",
+        "dnbr_min": null,
+        "dnbr_max": -0.25
+       },
+       {
+        "value": -1,
+        "label": "Enhanced regrowth, low",
+        "color": "#acbe4d",
+        "dnbr_min": -0.25,
+        "dnbr_max": -0.1
+       },
+       {
+        "value": 0,
+        "label": "Unburned",
+        "color": "#0ae042",
+        "dnbr_min": -0.1,
+        "dnbr_max": 0.1
+       },
+       {
+        "value": 1,
+        "label": "Low severity",
+        "color": "#fff70b",
+        "dnbr_min": 0.1,
+        "dnbr_max": 0.27
+       },
+       {
+        "value": 2,
+        "label": "Moderate-low severity",
+        "color": "#ffaf38",
+        "dnbr_min": 0.27,
+        "dnbr_max": 0.44
+       },
+       {
+        "value": 3,
+        "label": "Moderate-high severity",
+        "color": "#ff641b",
+        "dnbr_min": 0.44,
+        "dnbr_max": 0.66
+       },
+       {
+        "value": 4,
+        "label": "High severity",
+        "color": "#a41fd6",
+        "dnbr_min": 0.66,
+        "dnbr_max": null
+       }
+      ]
+     },
+     "stats": {
+      "min": -2.0,
+      "max": 4.0,
+      "p_low": -1.0,
+      "p_high": 4.0,
+      "mean": 1.5091125265392782,
+      "count": 58875
+     }
+    },
+    {
+     "name": "nbr_before",
+     "label": "NBR before the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.4002880471944809,
+      "max": 0.6451557874679565,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.09872793406248093,
+      "max": 0.7315037846565247,
+      "p_low": 0.06245439253747463,
+      "p_high": 0.6451557874679565,
+      "mean": 0.27399450519244767,
+      "count": 58887
+     }
+    },
+    {
+     "name": "nbr_after",
+     "label": "NBR after the fire",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.4002880471944809,
+      "max": 0.6451557874679565,
+      "palette": [
+       "#7a0403",
+       "#c0392b",
+       "#e67e22",
+       "#f5cba7",
+       "#f2efe6",
+       "#b8e186",
+       "#7fbc41",
+       "#4d9221",
+       "#276419"
+      ],
+      "how": "stretched between the lowest percentile 1 and the highest percentile 99 of the two periods"
+     },
+     "stats": {
+      "min": -0.5489911437034607,
+      "max": 0.8395313620567322,
+      "p_low": -0.4002880471944809,
+      "p_high": 0.5530159378051762,
+      "mean": -0.01450220351695081,
+      "count": 58875
+     }
+    }
+   ],
+   "band": "severity",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "start": "2005-06-15",
+     "end": "2005-09-20",
+     "other_start": "2005-09-25",
+     "other_end": "2005-11-30",
+     "quality": {
+      "water": false
+     }
+    },
+    "python": "mo.burn_severity(region={\"file\": \"/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    452940.0,
+    4087650.0,
+    462180.0,
+    4097100.0
+   ],
+   "bounds": [
+    -3.529035,
+    36.933719,
+    -3.424691,
+    37.019319
+   ],
+   "size": [
+    308,
+    315
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "view": [
+    -3.52,
+    36.93,
+    -3.42,
+    37.01
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "burn_severity",
+   "title": "Hectáreas de cada clase de severidad en el perímetro y en el anillo",
+   "caption": null,
+   "tool": "burn_severity",
+   "csv": "data/burn_severity_Landsat_2005-06-15_2005-09-20_2005-09-25_2005-11-30.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": {
+    "tool": "burn_severity",
+    "args": {
+     "region": {
+      "file": "/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg",
+      "name_field": "region"
+     },
+     "sensor": "Landsat",
+     "start": "2005-06-15",
+     "end": "2005-09-20",
+     "other_start": "2005-09-25",
+     "other_end": "2005-11-30",
+     "quality": {
+      "water": false
+     }
+    },
+    "python": "mo.burn_severity(region={\"file\": \"/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
+   },
+   "classes": [
+    {
+     "value": -2,
+     "label": "Enhanced regrowth, high",
+     "color": "#7a8737",
+     "dnbr_min": null,
+     "dnbr_max": -0.25
+    },
+    {
+     "value": -1,
+     "label": "Enhanced regrowth, low",
+     "color": "#acbe4d",
+     "dnbr_min": -0.25,
+     "dnbr_max": -0.1
+    },
+    {
+     "value": 0,
+     "label": "Unburned",
+     "color": "#0ae042",
+     "dnbr_min": -0.1,
+     "dnbr_max": 0.1
+    },
+    {
+     "value": 1,
+     "label": "Low severity",
+     "color": "#fff70b",
+     "dnbr_min": 0.1,
+     "dnbr_max": 0.27
+    },
+    {
+     "value": 2,
+     "label": "Moderate-low severity",
+     "color": "#ffaf38",
+     "dnbr_min": 0.27,
+     "dnbr_max": 0.44
+    },
+    {
+     "value": 3,
+     "label": "Moderate-high severity",
+     "color": "#ff641b",
+     "dnbr_min": 0.44,
+     "dnbr_max": 0.66
+    },
+    {
+     "value": 4,
+     "label": "High severity",
+     "color": "#a41fd6",
+     "dnbr_min": 0.66,
+     "dnbr_max": null
+    }
+   ],
+   "burned_ha": {
+    "perimetro": 3178.5909103682507,
+    "anillo_500m": 299.47687709946587
+   },
+   "index": "dNBR",
+   "burned_min": 0.1,
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "manual": [
+    {
+     "variable": "dNBR",
+     "title": "Burn severity (dNBR)",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#burn-severity-dnbr",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#severidad-de-incendios-dnbr"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "figure",
+   "title": "Cuánto ardió de cada tipo de ecosistema y con qué severidad",
+   "caption": "Hectáreas de cada HFT dentro del perímetro por clase de severidad, y las de su control en el anillo de 500 m. El pinar de repoblación cerrado (HFT 11) ardió casi entero con severidad alta (295 de 426 ha).",
+   "tool": null,
+   "image": "files/superficie_hft_severidad.png",
+   "file": "files/superficie_hft_severidad.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor (NDVI) de lo quemado frente a su control, por severidad, cada verano de 1985 a 2026",
+   "caption": "Q del NDVI dividido por su valor de antes del fuego (2003-2005): 1 es igual que antes respecto al mismo tipo de ecosistema sin quemar. Tras caer en 2006 a entre 0,90 (no quemado dentro del perímetro) y 0,35 (severidad alta), hoy está en 1,00, 0,93, 0,87, 0,82 y 0,64. Antes de 1999 la severidad alta sube porque las repoblaciones aún crecían. No hay datos de 2008 ni de 2012.",
+   "tool": null,
+   "csv": "data/q_ndvi_por_severidad.csv",
+   "png": null,
+   "unit": "",
+   "step": "monthly",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "figure",
+   "title": "¿Cuánto se parece hoy a como era antes cada tipo de ecosistema con cada severidad?",
+   "caption": "Resiliencia del NDVI en 2024-2026 (Q de hoy / Q de 2003-2005 × 100) de cada cruce de HFT y severidad, con sus hectáreas. En rojo, lo que no se ha recuperado: la severidad alta del pinar con matorral (HFT 4, 54 %), del pinar de repoblación cerrado (HFT 11, 60 %) y de los pinares de media ladera, con nieve ocasional y de baja altitud (HFT 6, 8 y 9: 65-69 %).",
+   "tool": null,
+   "image": "files/resiliencia_ndvi_hft_severidad.png",
+   "file": "files/resiliencia_ndvi_hft_severidad.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Resumen para gestores de cada tipo de ecosistema",
+   "caption": "Hectáreas quemadas (dNBR ≥ 0,1), parte de ellas con severidad moderada-alta o alta, verdor de hoy frente a antes (resiliencia del NDVI), parte de la caída ya recuperada, calor de más en la superficie en verano respecto a antes (diferencia con el control de hoy menos la de 2003-2005) y si el verdor sigue mejorando desde 2013 (Mann-Kendall, p < 0,05).",
+   "tool": null,
+   "csv": "data/resumen_hft.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "figure",
+   "title": "Recuperación del verdor de cada tipo de ecosistema según la severidad",
+   "caption": "Q del NDVI / Q de antes del fuego de cada HFT y severidad, 1995-2026. En el pinar abierto con herbazal (HFT 7) todas las severidades se recuperan casi igual; en los pinares, cuanto más severo, menos, y la severidad alta del pinar con matorral (HFT 4) no avanza desde 2012.",
+   "tool": null,
+   "image": "files/q_ndvi_hft.png",
+   "file": "files/q_ndvi_hft.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor (NDVI) de cada tipo de ecosistema frente a su control, cada verano de 1985 a 2026",
+   "caption": "Q del NDVI de cada HFT (todas sus severidades) dividido por su valor de 2003-2005. El pinar de repoblación cerrado (HFT 11) es el que menos se ha recuperado (0,64) y el pinar poco denso de altura (HFT 2) el que más (0,94).",
+   "tool": null,
+   "csv": "data/q_ndvi_por_hft.csv",
+   "png": null,
+   "unit": "",
+   "step": "monthly",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "figure",
+   "title": "Seis formas de ver la recuperación, por severidad",
+   "caption": "Verdor (NDVI, EVI), vegetación y ceniza (NBR) y brillo (albedo) como Q / Q de antes; agua de la vegetación (LSWI) y temperatura de la superficie como cambio de su diferencia con el control respecto a 2003-2005. Con severidad alta, la superficie sigue unos 4 °C más caliente que antes respecto al control y el albedo un 20 % mayor.",
+   "tool": null,
+   "image": "files/indices_severidad.png",
+   "file": "files/indices_severidad.png",
+   "call": null,
+   "references": [
+    6
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie de lo quemado menos la del control, respecto a antes del fuego (°C)",
+   "caption": "Diferencia de la temperatura de la superficie en verano (quemado − control) menos la de 2003-2005. En la severidad alta saltó +9,9 °C en 2006 y hoy sigue +4 °C: el monte ha perdido sombra.",
+   "tool": null,
+   "csv": "data/q_lst_por_severidad.csv",
+   "png": null,
+   "unit": "",
+   "step": "monthly",
+   "call": null,
+   "references": [
+    6
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/flujo_trabajo.png",
+   "title": "Figure (PNG): Cómo se ha hecho, paso a paso",
+   "type": "PNG",
+   "bytes": 242958
+  },
+  {
+   "path": "files/flujo_q.png",
+   "title": "Figure (PNG): Cómo se mide la recuperación de un tipo de ecosistema con una severidad (ejemplo)",
+   "type": "PNG",
+   "bytes": 112523
+  },
+  {
+   "path": "files/mapa_hfts.png",
+   "title": "Figure (PNG): Los 11 tipos de ecosistema antes del incendio (HFTs de eHabitat+)",
+   "type": "PNG",
+   "bytes": 209530
+  },
+  {
+   "path": "maps/burn_severity_Landsat_2005-06-15_2005-09-20_2005-09-25_2005-11-30.tif",
+   "title": "Map (GeoTIFF): Severidad del incendio en el perímetro y en el anillo de 500 m (dNBR de Landsat 5, clases del USGS)",
+   "type": "GeoTIFF",
+   "bytes": 897833
+  },
+  {
+   "path": "data/burn_severity_Landsat_2005-06-15_2005-09-20_2005-09-25_2005-11-30.csv",
+   "title": "Table (CSV): Severidad del incendio en el perímetro y en el anillo de 500 m (dNBR de Landsat 5, clases del USGS)",
+   "type": "CSV",
+   "bytes": 1818
+  },
+  {
+   "path": "files/superficie_hft_severidad.png",
+   "title": "Figure (PNG): Cuánto ardió de cada tipo de ecosistema y con qué severidad",
+   "type": "PNG",
+   "bytes": 90722
+  },
+  {
+   "path": "data/q_ndvi_por_severidad.csv",
+   "title": "Table (CSV): Verdor (NDVI) de lo quemado frente a su control, por severidad, cada verano de 1985 a 2026",
+   "type": "CSV",
+   "bytes": 7563
+  },
+  {
+   "path": "files/resiliencia_ndvi_hft_severidad.png",
+   "title": "Figure (PNG): ¿Cuánto se parece hoy a como era antes cada tipo de ecosistema con cada severidad?",
+   "type": "PNG",
+   "bytes": 222865
+  },
+  {
+   "path": "data/resumen_hft.csv",
+   "title": "Table (CSV): Resumen para gestores de cada tipo de ecosistema",
+   "type": "CSV",
+   "bytes": 1075
+  },
+  {
+   "path": "files/q_ndvi_hft.png",
+   "title": "Figure (PNG): Recuperación del verdor de cada tipo de ecosistema según la severidad",
+   "type": "PNG",
+   "bytes": 376088
+  },
+  {
+   "path": "data/q_ndvi_por_hft.csv",
+   "title": "Table (CSV): Verdor (NDVI) de cada tipo de ecosistema frente a su control, cada verano de 1985 a 2026",
+   "type": "CSV",
+   "bytes": 26650
+  },
+  {
+   "path": "files/indices_severidad.png",
+   "title": "Figure (PNG): Seis formas de ver la recuperación, por severidad",
+   "type": "PNG",
+   "bytes": 410952
+  },
+  {
+   "path": "data/q_lst_por_severidad.csv",
+   "title": "Table (CSV): Temperatura de la superficie de lo quemado menos la del control, respecto a antes del fuego (°C)",
+   "type": "CSV",
+   "bytes": 7604
+  },
+  {
+   "path": "files/hfts_p25.tif",
+   "title": "Mapa de los 11 HFTs (GeoTIFF, 30 m, EPSG:32630)",
+   "type": "TIF",
+   "bytes": 12894
+  },
+  {
+   "path": "files/zonas_hft_severidad.tif",
+   "title": "Zonas del análisis (GeoTIFF; código = HFT × 10 + severidad, 0 no quemado a 4 alta, 9 control)",
+   "type": "TIF",
+   "bytes": 25898
+  },
+  {
+   "path": "files/q_metricas.csv",
+   "title": "Medidas de recuperación de cada índice por HFT, severidad y su cruce (CSV)",
+   "type": "CSV",
+   "bytes": 225020
+  },
+  {
+   "path": "files/q_series.csv",
+   "title": "Q de cada índice, cada verano, por HFT, severidad y su cruce (CSV)",
+   "type": "CSV",
+   "bytes": 1777981
+  },
+  {
+   "path": "files/hft_descripcion.csv",
+   "title": "Descripción de cada HFT, con sus variables, altitud, CORINE 2000 y severidad (CSV)",
+   "type": "CSV",
+   "bytes": 3235
+  },
+  {
+   "path": "files/resiliencia_evi_hft_severidad.png",
+   "title": "Resiliencia del EVI por HFT y severidad (PNG)",
+   "type": "PNG",
+   "bytes": 221873
+  },
+  {
+   "path": "files/resiliencia_nbr_hft_severidad.png",
+   "title": "Resiliencia del NBR por HFT y severidad (PNG)",
+   "type": "PNG",
+   "bytes": 222401
+  },
+  {
+   "path": "files/mapa_severidad_control.png",
+   "title": "Mapa de la severidad y del control (PNG)",
+   "type": "PNG",
+   "bytes": 184960
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.92"
+ },
+ "references": [
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "García, M. J. L., & Caselles, V. (1991). Mapping burns and natural reforestation using Thematic Mapper data. Geocarto International, 6(1), 31–37.",
+   "doi": "10.1080/10106049109354290",
+   "url": "https://doi.org/10.1080/10106049109354290"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Key, C. H., & Benson, N. C. (2006). Landscape assessment (LA): Sampling and analysis methods. In D. C. Lutes, R. E. Keane, J. F. Caratti, C. H. Key, N. C. Benson, S. Sutherland, & L. J. Gangi (Eds.), FIREMON: Fire effects monitoring and inventory system (Gen. Tech. Rep. RMRS-GTR-164-CD, pp. LA-1–LA-55). USDA Forest Service, Rocky Mountain Research Station.",
+   "doi": null,
+   "url": "https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr164/rmrs_gtr164_13_land_assess.pdf"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}
