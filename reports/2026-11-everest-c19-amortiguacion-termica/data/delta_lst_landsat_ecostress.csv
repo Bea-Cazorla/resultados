@@ -1,0 +1,21 @@
+datos,cubierta,delta_lst_media_C,delta_lst_banda_min_C,delta_lst_banda_max_C,estratos,bandas_m
+"ECOSTRESS, noche, invierno (dic-feb 2018/19-2024/25)",Encinar,0.22,-0.6,1.3,11,1000-2200
+"ECOSTRESS, noche, invierno (dic-feb 2018/19-2024/25)",Matorral,0.28,-1.0,1.6,36,1000-2800
+"ECOSTRESS, noche, invierno (dic-feb 2018/19-2024/25)",Pinar claro,0.83,0.2,1.5,15,1000-2600
+"ECOSTRESS, noche, invierno (dic-feb 2018/19-2024/25)",Pinar denso,1.25,0.1,2.0,15,1000-2600
+"ECOSTRESS, noche, invierno (dic-feb 2018/19-2024/25)",Robledal,-0.25,-1.2,0.5,10,1000-2200
+"ECOSTRESS, noche, verano (jul-ago 2018-2025)",Encinar,0.19,-0.5,1.0,11,1000-2200
+"ECOSTRESS, noche, verano (jul-ago 2018-2025)",Matorral,0.24,-0.8,1.7,36,1000-2800
+"ECOSTRESS, noche, verano (jul-ago 2018-2025)",Pinar claro,0.61,-0.1,1.2,15,1000-2600
+"ECOSTRESS, noche, verano (jul-ago 2018-2025)",Pinar denso,0.91,-0.3,1.4,15,1000-2600
+"ECOSTRESS, noche, verano (jul-ago 2018-2025)",Robledal,-0.43,-1.7,0.0,10,1000-2200
+"Landsat 8/9, día, invierno sin nieve (dic-feb 2013/14-2024/25)",Encinar,-1.18,-2.1,1.3,11,1000-2200
+"Landsat 8/9, día, invierno sin nieve (dic-feb 2013/14-2024/25)",Matorral,-0.28,-3.4,1.1,34,1000-2800
+"Landsat 8/9, día, invierno sin nieve (dic-feb 2013/14-2024/25)",Pinar claro,-2.44,-3.9,-0.7,15,1000-2600
+"Landsat 8/9, día, invierno sin nieve (dic-feb 2013/14-2024/25)",Pinar denso,-3.29,-6.0,1.2,15,1000-2600
+"Landsat 8/9, día, invierno sin nieve (dic-feb 2013/14-2024/25)",Robledal,-0.5,-1.9,0.2,10,1000-2200
+"Landsat 8/9, día, verano (jul-ago 2013-2025)",Encinar,-1.71,-3.5,0.3,11,1000-2200
+"Landsat 8/9, día, verano (jul-ago 2013-2025)",Matorral,-1.72,-4.6,0.4,36,1000-2800
+"Landsat 8/9, día, verano (jul-ago 2013-2025)",Pinar claro,-3.77,-5.8,-2.7,15,1000-2600
+"Landsat 8/9, día, verano (jul-ago 2013-2025)",Pinar denso,-6.24,-8.0,-3.9,15,1000-2600
+"Landsat 8/9, día, verano (jul-ago 2013-2025)",Robledal,-5.15,-10.6,-2.7,10,1000-2200

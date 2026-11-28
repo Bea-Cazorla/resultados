@@ -1,0 +1,1320 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c20-vegetacion-clima-local",
+ "title": "¿Cuánto enfría o calienta cada tipo de vegetación de Sierra Nevada la superficie, por qué mecanismo (evapotranspiración o albedo) y cuánta agua mantiene, también en los años secos y tras un incendio?",
+ "question": null,
+ "summary": "Resumen para gestores. El pinar denso enfría la superficie de día y la templa de noche: frente al pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación, su superficie está una mediana de 2,8 °C más fresca en las tardes de verano (14 de sus 15 estratos), 3,3 °C en primavera y 1,4 °C en los días de invierno sin nieve, y 1,2 °C más templada de noche en verano (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100). Es temperatura de la superficie (LST), no del aire. El mecanismo no es el albedo: el pinar es más oscuro (albedo unos 0,02 menor), lo que lo calentaría, y aun así está más fresco porque evapotranspira más (unos 2 kg m⁻² más cada 8 días en verano) y su dosel rugoso pierde calor. El incendio de Lanjarón de 2005 lo confirma: al perder el pinar, la superficie quemada se aclaró y aun así se calentó (+2,0 °C de día el primer año; aún +0,8 °C en 2024 respecto a su control) y perdió agua en la vegetación. El pinar denso mantiene más agua en sus hojas (LSWI de Sentinel-2 0,19 mayor en verano). El enfriamiento no cae en los años secos, aunque la ventaja de evapotranspiración se reduce. El robledal enfría en verano (−2,6 °C) pero en invierno, sin hojas, está más caliente; el pinar claro enfría la mitad que el denso; para el encinar el dato fiable es el de Landsat (1,3 °C más fresco), no el de MODIS. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) contar el frescor de la superficie como servicio del pinar denso y del robledal al planificar claras y naturalización, porque aclarar lo reduce en proporción a la pérdida de dosel; (2) priorizar la prevención de incendios en los pinares densos, porque un incendio elimina ese servicio durante décadas; y (3) vigilar cada año la ventaja de verdor (LAI) del pinar, que tiende a bajar. No se estudió la precipitación, y la humedad solo se midió con Sentinel-2 y Landsat, por decisión del responsable del caso.",
+ "answer": "1. Qué se ha medido. Las cubiertas son las del caso C19 (Mapa Forestal de España 1:50.000, MITECO, en el espacio natural de Sierra Nevada): 105 estratos cubierta|banda de 200 m|orientación hechos de celdas MODIS de 1 km con 75 % o más de una cubierta, de los que 69 tienen pastizal-matorral de referencia en su misma banda y orientación, y un par de 1.600-2.000 m (pinar denso, 67 celdas y 5.751 ha; pastizal-matorral, 50 celdas y 4.291 ha). Se compararon la temperatura de la superficie (LST de MODIS Aqua, 13:30 y 01:30, con cielo despejado), la evapotranspiración (ET y calor latente LE de MOD16), el albedo (MCD43A3), el índice de área foliar (LAI) y el agua en la vegetación (LSWI y MSI de Sentinel-2, LSWI de Landsat). Por decisión del responsable del caso no se estudió la precipitación y la humedad se midió solo con Sentinel-2 y Landsat (no con reanálisis ni modelos). Las cifras de MODIS son las del recálculo con MonitorEO 0.3.100 (MODIS reducido en su propia rejilla, un valor por píxel; la LST con el filtro de nieve del mismo día y el albedo con valores sobre nieve) en las 15 llamadas que se repitieron; el resto sigue con 0.3.98.\n\n2. La temperatura de la superficie por cubierta (mediana de los estratos, diferencia con el pastizal-matorral). Pinar denso (15 estratos): −2,79 °C de día en verano, −3,29 en primavera, −1,45 en invierno (días sin nieve) y +1,24 °C de noche en verano. Pinar claro (10): −1,58, −0,99, −0,52 y +1,55. Robledal (5): −2,58 en verano pero +1,80 °C en invierno, sin hojas, y −1,27 de noche. Matorral y herbazal apenas difieren en verano (+0,13 y 0,00). El suelo desnudo «más fresco» y el herbazal están sobre todo en las bandas altas (2.000-2.600 m), con pocos estratos emparejados: no se interpretan como efecto de la cubierta. El encinar sale +0,56 °C con MODIS (+1,20 con 0.3.98), pero ese dato no es fiable: con Landsat, en las mismas celdas, está 1,30 °C más fresco (caso C19); la discrepancia se reduce con la rejilla nativa, pero no se resuelve. En el par de 1.600-2.000 m el pinar denso está de 1,4 °C (diciembre) a 3,8 °C (marzo) más fresco de día y de 1,1 a 1,7 °C más templado de noche todo el año.\n\n3. El mecanismo: calor latente y rugosidad, no albedo. El pinar denso tiene un albedo 0,022 menor en verano (más oscuro, lo que por sí solo lo calentaría) y aun así está más fresco: evapotranspira 2,11 kg m⁻² más cada 8 días en verano (robledal +7,43) y, en el par, su calor latente es de 4,5 a 12,3 W m⁻² mayor de marzo a octubre. Entre los 69 estratos, en verano ΔLST = −0,52 − 0,22·ΔET + 47,8·Δalbedo (R² 0,25; p de la ET 0,003 y del albedo 0,001); con las covariables del modelo WRF (HighResClimNevada), R² 0,34. El signo del albedo es el contrario al radiativo: aquí indica dosel denso, no es la causa. El resto del enfriamiento encaja con la mayor rugosidad del dosel, que pierde calor sensible (no hay producto que lo mida en este caso), como describen Bright et al. (2017) y Li et al. (2015). Con el albedo sobre nieve (0.3.100), en enero y febrero el pinar es 0,041 y 0,048 más oscuro que el pastizal-matorral nevado (antes, sin nieve, 0,025): la parte radiativa que calienta al pinar frente a un claro nevado ya se ve, pero su efecto en la temperatura sigue sin medirse.\n\n4. Más agua en la vegetación. El LSWI de Sentinel-2 en verano es 0,188 mayor en el pinar denso que en el pastizal-matorral (0,214 frente a 0,044 de media), 0,150 en el robledal, 0,088 en el encinar y 0,081 en el pinar claro, y el MSI, 0,296 menor; Landsat 8/9 da casi lo mismo (+0,195 en el pinar denso; r = 0,999 entre estratos). En el par la ventaja es mínima en mayo-junio (0,17), cuando el pasto verdea, y máxima en diciembre-enero (0,32-0,36). Donde hay más agua en la vegetación hay más ET (r = 0,71) y menos LST (r = −0,46). El LSWI y el MSI usan las mismas bandas: no son dos pruebas independientes.\n\n5. Años secos y tendencias. En los 8 años de mayor déficit hídrico (CWD de TerraClimate, 2003-2024) el pinar denso del par está 3,34 °C más fresco que el pastizal-matorral en verano, frente a 3,18 °C en los 8 más húmedos: el enfriamiento no cae, aunque su ventaja de ET se reduce (+2,46 frente a +2,83) y es menor en los veranos más calurosos y ventosos según WRF (r = −0,44, p = 0,054, y −0,48, p = 0,034). Tendencias de la diferencia pinar − pastizal en 2003-2025: la ventaja de LAI baja 0,0045 por año (p = 0,057; en verano, −0,0051, p = 0,034) y el enfriamiento de verano se debilita 0,028 °C por año (p = 0,057): una señal a vigilar, en el límite de la significación.\n\n6. El incendio de Lanjarón (22-24 de septiembre de 2005; 3.382,6 ha afectadas frente a un anillo de control de 7.089,8 ha a la misma altitud; métricas de Marcos et al. 2023, recálculo 0.3.100). La diferencia afectada − control de la LST de día pasó de +0,16 °C antes del incendio a +2,04 °C en 2006 y +0,80 °C en 2024 (84,6 % recuperado; baja 0,053 °C por año, p < 0,0001); la ET, de +0,88 a −0,73 (2006) y −0,64 kg m⁻² cada 8 días en 2024 (65,9 % recuperado); la LST de noche, de +0,57 a +0,13 °C (2006). El albedo de la zona quemada cayó primero (carbón) y después quedó por encima del control (+0,018 en enero de 2008, +0,011 en 2024): la superficie se aclaró y aun así se calentó de día y se templó menos de noche, el mismo patrón que entre cubiertas y el contraste más causal del caso. Con la nieve dentro, la serie del albedo es más ruidosa (impacto de 5,2 MAD, antes 16,4). El agua en la vegetación (LSWI de Landsat, 1995-2025) pasó de +0,050 a −0,069 en 2006 (−18,3 MAD) y −0,015 en 2024, sin volver a la referencia; con Sentinel-2 (2017-2025), la zona quemada sigue algo más seca en verano (LSWI −0,013) y otoño (−0,028).",
+ "method": "Zonas: las del caso C19 (copiadas sin modificar): cubiertas del Mapa Forestal de España 1:50.000 de Granada y Almería (MITECO) en la ZEC/ZEPA Sierra Nevada (WDPA 555588878), 105 estratos de celdas MODIS homogéneas y el par de pinar denso y pastizal-matorral de 1.600-2.000 m. Perímetro oficial del incendio de Lanjarón de 2005, sin modificar.\n\nHerramientas de MonitorEO (0.3.98 y, para 15 llamadas de MODIS, 0.3.100): image_count (ET y LAI de MODIS, 34-50 observaciones válidas por píxel y año; albedo MCD43A3, 91 en verano y 37 en invierno de mediana; LSWI de Sentinel-2, 17-21 por verano y 9-13 por primavera; LSWI de Landsat 8/9, 3-5 por verano); region_stats por estrato (media, mediana y desviación) de verano (junio-agosto), invierno (diciembre-febrero) y primavera (marzo-mayo) de 2003-2025 de la ET (MOD16A2GF), el albedo (MCD43A3), la LST de día y de noche (MYD11A1, Aqua) y el LAI (MCD15A3H), y del LSWI y el MSI de Sentinel-2 (2017-2025, 20 m) y el LSWI de Landsat 8/9 (2013-2025, 30 m); time_series mensuales del par (las mismas variables y el calor latente LE de MOD16A2, 2003-2025); trend_table (Hamed y Rao) de la ET, el albedo y la LST de cada zona del par; time_series anual del déficit hídrico (CWD), la AET y la PET de TerraClimate en el Parque Nacional (2003-2024); recovery_metrics del incendio con un anillo de control (200 m de separación y 2.000 m de ancho), emparejado por altitud y sin agua, zonas urbanas, cultivos ni suelo desnudo de CORINE 2000, para la ET, el albedo, la LST y la LST nocturna de MODIS Terra (referencia de 5 años) y el LSWI de Landsat armonizado (referencia de 10 años); time_series del LSWI y el MSI de Sentinel-2 en la zona quemada y su control (2017-2025). Recalculadas con 0.3.100: los region_stats de LST de día (las tres estaciones), LST de noche en verano, ET en verano y albedo en verano e invierno; las series del par de ET, LST de día, albedo y LAI; y los cuatro recovery_metrics de MODIS. Lo demás sigue con 0.3.98, así que las regresiones de primavera e invierno mezclan versiones. Ninguna llamada devolvió avisos (warnings).\n\nCálculos fuera de MonitorEO (Python): diferencia cubierta − pastizal-matorral de la misma banda y orientación y su mediana por cubierta; regresión entre estratos ΔLST ~ ΔET + Δalbedo (y + Δtemperatura máxima y Δradiación neta de WRF), como aproximación a Li et al. (2015) y Duveiller et al. (2018); en el par, diferencia mensual, media de verano por año, relación con el CWD (terciles de años secos y húmedos) y tendencias de Mann-Kendall y Sen. Covariables de HighResClimNevada (WRF a 1 km, 2003-2022): radiación neta, viento a 10 m y temperaturas máxima y mínima del aire de la celda más cercana a cada celda MODIS, solo como covariables (su modelo de suelo simula su propia vegetación: usarlas como efecto sería circular). No se usaron su humedad relativa ni su precipitación.",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Comprobado: cada cifra sale de las respuestas de MonitorEO guardadas o de las tablas del caso (recalculadas desde los CSV de MonitorEO); ningún resultado tuvo avisos; el LSWI de Sentinel-2 y el de Landsat coinciden entre estratos (r = 0,999); el patrón entre cubiertas coincide en signo con el del incendio (un contraste independiente); los DOI de la literatura (scite). No comprobado: el valor absoluto de la ET y el LE (sin torres de flujo); la temperatura del aire; el efecto de la nieve en la temperatura; la representatividad de los estratos de herbazal, matorral y suelo desnudo (pocos y en cotas sin pastizal-matorral de referencia).\n\nLa LST no es la temperatura del aire: los efectos son de la superficie a las 13:30 y 01:30 con cielo despejado. El clima local del aire necesita estaciones (no se usaron). MOD16 es un modelo (Penman-Monteith con LAI, albedo y meteorología de reanálisis, 500 m, versión rellenada MOD16A2GF): sirve para comparar cubiertas, no como valor absoluto.\n\nHora de paso de MODIS. La de Terra se adelanta desde 2022 y la de Aqua se retrasa desde 2023 (comprobado con la banda Day_view_time en el caso C14 de EVEREST). Afecta a la LST de 2022-2025 de las métricas del incendio (Terra) y a la de 2023-2025 de las series y estratos de este caso (Aqua), y por tanto a la tendencia del enfriamiento del pinar; las diferencias entre cubiertas del mismo día son menos sensibles, pero no se ha cuantificado.\n\nMezcla de píxeles. Las llamadas de 0.3.98 muestreaban MODIS a 1.000 m (y a 500 m la ET, el albedo y el LAI) y mezclaban píxeles vecinos: por eso el encinar salía más cálido con MODIS. Seis region_stats (ET de invierno y primavera, albedo de primavera, LST de noche en invierno, LAI), la serie del LE, la de la LST de noche y los trend_table no se recalcularon (cuota) y siguen con el muestreo antiguo.\n\nAlbedo y nieve. Con 0.3.100 MCD43A3 tiene valores sobre nieve y la diferencia de albedo de invierno se duplica, pero la LST de MODIS lleva ahora filtro de nieve (solo días sin nieve) y no hay radiación incidente en el caso para pasar el albedo a W m⁻²: el efecto de la nieve en la temperatura sigue sin medirse. Con la nieve dentro, el contraste del albedo del incendio es más ruidoso que sin ella.\n\nLa comparación es emparejada, no causal: aunque se compara la misma banda y orientación, las cubiertas difieren en suelo, pendiente y posición (el encinar está en las laderas bajas y más soleadas); el incendio es el único contraste antes-después. La regresión del mecanismo explica poco (R² 0,25-0,34) y el albedo está confundido con la densidad del dosel; no se pudo separar el calor sensible. Las tendencias anuales de trend_table de la LST (media anual de las imágenes de cielo despejado, sesgada hacia el verano) no coinciden con las de las medias mensuales y no se interpretan. HighResClimNevada es una simulación sin asimilación ni corrección de sesgo, a 1 km y hasta 2022; TerraClimate (4,6 km) llega a 2024; Sentinel-2 da 8-9 años, pocos para separar años secos.\n\nLo que no se estudió: la precipitación y la humedad de reanálisis o modelos (decisión del responsable del caso), el albedo de Sentinel-2 a 20 m (cuota) y ECOSTRESS de noche (lo usa C19). Haría falta: torres de flujo o estaciones bajo dosel y en abierto para validar la ET y pasar de la superficie al aire, y el albedo con nieve junto a la radiación incidente para medir el efecto de la nieve."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "De día la mayoría de los bosques enfrían la superficie frente al terreno abierto y de noche la mayoría están más templados (Li et al. 2015; comprobado con scite), como aquí. El enfriamiento por la pérdida de calor latente y sensible (procesos no radiativos) suele dominar sobre el calentamiento por el menor albedo en latitudes medias (Bright et al. 2017; Alkama y Cescatti 2016), y pasar de bosque a pasto sube el albedo y baja la ET, con un signo que depende de cuál domine (Duveiller et al. 2018). Los bosques y los árboles regulan el agua y la temperatura local (Ellison et al. 2017). La ET es la de MOD16 (Mu et al. 2011); el MSI y el LSWI, los de Hunt y Rock (1989) y Xiao et al. (2004); las métricas del incendio, las de Marcos et al. (2023).\n\nAlkama, R., & Cescatti, A. (2016). Biophysical climate impacts of recent changes in global forest cover. Science. https://doi.org/10.1126/science.aac8083\n\nBright, R. M., et al. (2017). Local temperature response to land cover and management change driven by non-radiative processes. Nature Climate Change. https://doi.org/10.1038/nclimate3250\n\nDuveiller, G., Hooker, J., & Cescatti, A. (2018). The mark of vegetation change on Earth's surface energy balance. Nature Communications. https://doi.org/10.1038/s41467-017-02810-8\n\nEllison, D., et al. (2017). Trees, forests and water: cool insights for a hot world. Global Environmental Change. https://doi.org/10.1016/j.gloenvcha.2017.01.002\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025\n\nHunt, E. R., Jr., & Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43-54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441. https://doi.org/10.1016/j.rse.2022.113441\n\nMu, Q., Zhao, M., & Running, S. W. (2011). Improvements to a MODIS global terrestrial evapotranspiration algorithm. Remote Sensing of Environment, 115, 1781-1800. https://doi.org/10.1016/j.rse.2011.02.019\n\nXiao, X., et al. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91, 256-270. https://doi.org/10.1016/j.rse.2004.03.010"
+  },
+  {
+   "title": "Fuentes y referencias del texto",
+   "text": "Mapa Forestal de España 1:50.000 (MFE50), provincias de Granada y Almería, MITECO (descargado por el caso C19). Perímetro oficial del incendio de Lanjarón de 2005. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); datos en Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (radiación neta, viento a 10 m, tasmax y tasmin diarias y DTR anual, 1991-2022). Polígonos de la WDPA (UNEP-WCMC e IUCN, Protected Planet).\n\nDatos y cálculo: MODIS MOD16A2GF, MOD16A2, MCD43A3, MYD11A1, MOD11A1 y MCD15A3H V061 (NASA LP DAAC), Copernicus Sentinel-2 (2017-2025), Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), TerraClimate, CORINE Land Cover 2000 (Copernicus Land Monitoring Service) y Copernicus DEM, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Los DOI de la literatura se verificaron con scite el 2026-11-28 (sin retractaciones). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
+  "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+  "wdpa_id": 555588878,
+  "area_km2": 1722.4
+ },
+ "variables": [
+  {
+   "variable": "LST",
+   "sensor": "MODIS",
+   "name": "Land Surface Temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "ET",
+   "sensor": "MODIS",
+   "name": "Evapotranspiration",
+   "unit": "kg/m²/8 days"
+  },
+  {
+   "variable": "ALBEDO",
+   "sensor": "MODIS",
+   "name": "Albedo",
+   "unit": ""
+  },
+  {
+   "variable": "LAI",
+   "sensor": "MODIS",
+   "name": "Leaf Area Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Sentinel-2",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "CWD",
+   "sensor": "TerraClimate",
+   "name": "Climatic water deficit",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "LST_NIGHT",
+   "sensor": "MODIS",
+   "name": "Night land surface temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  }
+ ],
+ "periods": [
+  [
+   "1995-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2000-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2000-02-24",
+   "2025-12-31"
+  ],
+  [
+   "2003-01-01",
+   "2024-12-31"
+  ],
+  [
+   "2003-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2003-12-01",
+   "2025-02-28"
+  ],
+  [
+   "2017-04-01",
+   "2025-12-31"
+  ]
+ ],
+ "years": [
+  1995,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "regulación climática",
+  "clima local",
+  "evapotranspiración",
+  "calor latente",
+  "albedo",
+  "temperatura de la superficie",
+  "LST",
+  "LAI",
+  "LSWI",
+  "MSI",
+  "pinar",
+  "robledal",
+  "encinar",
+  "pastizal",
+  "incendio de Lanjarón",
+  "años secos",
+  "HighResClimNevada",
+  "Sierra Nevada",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "El pinar denso frente al pastizal-matorral mes a mes, a 1.600-2.000 m (MODIS, Sentinel-2 y Landsat, 2003-2025)",
+   "caption": "Diferencia pinar denso − pastizal-matorral de cada mes (medias de 2003-2025; LSWI de Landsat desde 2013 y de Sentinel-2 desde 2017), con MODIS recalculado con MonitorEO 0.3.100. La superficie del pinar está de 1,4 a 3,8 °C más fresca de día y de 1,1 a 1,7 °C más templada de noche todo el año; evapotranspira más de marzo a octubre (calor latente de 4,5 a 12,3 W m⁻² mayor); es más oscura todo el año (más en invierno, con la nieve del pasto); y tiene más agua en la vegetación, sobre todo en invierno. El LE no se recalculó (0.3.98).",
+   "tool": null,
+   "image": "files/fig_par_delta_mensual_0_3_100.png",
+   "file": "files/fig_par_delta_mensual_0_3_100.png",
+   "call": null,
+   "references": [
+    21
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Diferencia de cada cubierta con el pastizal-matorral en temperatura de la superficie, evapotranspiración, albedo, LAI y agua en la vegetación",
+   "caption": "Mediana de las diferencias de los estratos de cada cubierta con el pastizal-matorral de su misma banda de 200 m y su misma orientación (69 estratos; MODIS recalculado con 0.3.100 donde se repitió). Pinar denso: −2,79 °C de día en verano, +1,24 °C de noche, +2,11 kg m⁻² de ET cada 8 días, albedo −0,022 y LSWI de Sentinel-2 +0,188. La LST del encinar con MODIS (+0,56 °C) no es fiable: con Landsat está 1,30 °C más fresco.",
+   "tool": null,
+   "csv": "data/delta_por_cubierta_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    21
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "figure",
+   "title": "Más evapotranspiración, superficie más fresca; más oscuro, también más fresco (69 estratos, verano)",
+   "caption": "Cada punto es un estrato cubierta|banda|orientación frente al pastizal-matorral de su banda y orientación (MonitorEO 0.3.100). La LST de verano baja cuanto más evapotranspira la cubierta (r = −0,34), y también cuanto más oscura es: el albedo no es la causa (lo oscuro se calentaría), sino un indicador de dosel denso. Regresión: R² 0,25 (p de la ET 0,003).",
+   "tool": null,
+   "image": "files/fig_estratos_mecanismo_0_3_100.png",
+   "file": "files/fig_estratos_mecanismo_0_3_100.png",
+   "call": null,
+   "references": [
+    21
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
+   "caption": "LST media mensual de MODIS Aqua (13:30, cielo despejado, sin nieve) de las dos zonas del par (recálculo con MonitorEO 0.3.100). El pinar está más fresco todos los meses; en los 8 veranos más secos, 3,34 °C, y en los 8 más húmedos, 3,18 °C. Aqua pasa cada vez más tarde desde 2023: la LST absoluta de 2023-2025 no es comparable con la de antes.",
+   "tool": "time_series",
+   "csv": "data/LST_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/LST_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "unit": "°C",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "monthly",
+     "collection": "MODIS/061/MYD11A1"
+    },
+    "python": "mo.time_series(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST\", sensor=\"Modis\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"monthly\", collection=\"MODIS/061/MYD11A1\")"
+   },
+   "references": [
+    11,
+    12,
+    21,
+    30,
+    31,
+    32
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
+   "caption": "ET media mensual (kg m⁻² cada 8 días) de las dos zonas del par (recálculo 0.3.100). En verano el pinar evapotranspira de media 2,45 kg m⁻² más cada 8 días; de noviembre a febrero, algo menos. MOD16 es un modelo: sirve para comparar, no como valor absoluto.",
+   "tool": "time_series",
+   "csv": "data/ET_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/ET_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "unit": "kg/m²/8 days",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "ET",
+     "sensor": "Modis",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"ET\", sensor=\"Modis\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    11,
+    18,
+    21,
+    25
+   ],
+   "manual": [
+    {
+     "variable": "ET",
+     "title": "ET and LE: evapotranspiration and latent heat",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#et-and-le-evapotranspiration-and-latent-heat",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#et-y-le-evapotranspiración-y-calor-latente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
+   "caption": "Albedo medio mensual, ya con valores sobre nieve (recálculo 0.3.100). El pinar es más oscuro todo el año; en enero y febrero, 0,041 y 0,048 menos que el pastizal-matorral nevado (sin la nieve, 0,025). Lo oscuro calentaría al pinar; aun así está más fresco.",
+   "tool": "time_series",
+   "csv": "data/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "ALBEDO",
+     "sensor": "Modis",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"ALBEDO\", sensor=\"Modis\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    11,
+    21,
+    26,
+    27
+   ],
+   "manual": [
+    {
+     "variable": "ALBEDO",
+     "title": "ALBEDO",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#albedo",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#albedo"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
+   "caption": "LAI medio mensual de las dos zonas (recálculo 0.3.100). La ventaja del pinar (+0,84 de media en el par) baja 0,0045 por año (p = 0,057; en verano 0,0051, p = 0,034): una señal a vigilar.",
+   "tool": "time_series",
+   "csv": "data/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LAI",
+     "sensor": "Modis",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LAI\", sensor=\"Modis\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    11,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "LAI",
+     "title": "LAI: Leaf Area Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lai-leaf-area-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lai-índice-de-área-foliar"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
+   "caption": "LSWI medio mensual de Sentinel-2 de las dos zonas. El pinar tiene más agua en la vegetación todo el año: la diferencia va de 0,17 en mayo-junio, cuando verdea el pasto, a 0,32-0,36 en diciembre-enero. Landsat da lo mismo.",
+   "tool": "time_series",
+   "csv": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.csv",
+   "png": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-04-01",
+     "end": "2025-12-31",
+     "step": "monthly",
+     "scale": 20
+    },
+    "python": "mo.time_series(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-04-01\", end=\"2025-12-31\", step=\"monthly\", scale=20)"
+   },
+   "references": [
+    8,
+    11,
+    15,
+    21,
+    22,
+    34
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Cada verano, el pinar denso frente al pastizal-matorral y el déficit hídrico (2003-2025)",
+   "caption": "Diferencia pinar − pastizal-matorral de la media de verano de cada año (LST de día, ET, LAI y albedo; MODIS recalculado con 0.3.100) y déficit hídrico climático anual (CWD) de TerraClimate en el Parque Nacional (hasta 2024). Los años secos (CWD de 603 mm o más) no reducen el enfriamiento del pinar; sí su ventaja de ET. La tendencia del enfriamiento (+0,028 °C por año, p = 0,057) incluye los años de la deriva de la hora de paso de Aqua.",
+   "tool": null,
+   "csv": "data/par_verano_anual_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    21
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
+   "caption": "CWD anual (mm). Años secos (603 mm o más): 2003, 2005, 2016, 2017, 2019, 2021, 2022 y 2024; húmedos (532 mm o menos): 2004, 2006-2008, 2010, 2013, 2014 y 2018. Es el único indicador de sequía del caso: no se estudió la precipitación.",
+   "tool": "time_series",
+   "csv": "data/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.csv",
+   "png": "files/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "start": "2003-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": 389011}, variable=\"CWD\", sensor=\"TerraClimate\", start=\"2003-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\")"
+   },
+   "references": [
+    1,
+    11,
+    21,
+    29
+   ],
+   "manual": [
+    {
+     "variable": "CWD",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
+   "caption": "LST mensual de día de MODIS de la zona quemada (3.382,6 ha), de un anillo de control a la misma altitud y de su diferencia, con las métricas de Marcos et al. (2023) (recálculo 0.3.100). La diferencia pasó de +0,16 °C antes a +2,04 °C en 2006 y +0,80 °C en 2024 (84,6 % recuperado). La hora de paso de Terra se adelanta desde 2022.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "png": "files/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "unit": "°C",
+   "step": "monthly",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "start": "2000-02-24",
+     "end": "2025-12-31",
+     "event": "2005-09-22",
+     "step": "monthly",
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ],
+     "reference_years": 5
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"LST\", sensor=\"Modis\", start=\"2000-02-24\", end=\"2025-12-31\", event=\"2005-09-22\", step=\"monthly\", where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}], reference_years=5)"
+   },
+   "references": [
+    2,
+    3,
+    7,
+    9,
+    11,
+    13,
+    14,
+    16,
+    17,
+    21,
+    23,
+    28,
+    30,
+    31,
+    33
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
+   "caption": "La diferencia afectada − control de la ET pasó de +0,88 antes a −0,73 kg m⁻² cada 8 días en 2006 y −0,64 en 2024 (65,9 % recuperado; sube 0,013 por año, p = 0,025): 19 años después la zona quemada evapotranspira menos.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.csv",
+   "png": "files/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.png",
+   "unit": "kg/m²/8 days",
+   "step": "monthly",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "ET",
+     "sensor": "Modis",
+     "start": "2000-01-01",
+     "end": "2025-12-31",
+     "event": "2005-09-22",
+     "step": "monthly",
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ],
+     "reference_years": 5
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"ET\", sensor=\"Modis\", start=\"2000-01-01\", end=\"2025-12-31\", event=\"2005-09-22\", step=\"monthly\", where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}], reference_years=5)"
+   },
+   "references": [
+    2,
+    3,
+    7,
+    9,
+    11,
+    14,
+    16,
+    17,
+    18,
+    21,
+    23,
+    25,
+    28
+   ],
+   "manual": [
+    {
+     "variable": "ET",
+     "title": "ET and LE: evapotranspiration and latent heat",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#et-and-le-evapotranspiration-and-latent-heat",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#et-y-le-evapotranspiración-y-calor-latente"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
+   "caption": "El albedo quemado cayó primero (carbón) y después quedó por encima del control (+0,018 en enero de 2008, +0,011 en 2024): la superficie se aclaró y aun así se calentó. Con la nieve dentro (0.3.100) la serie es más ruidosa (impacto de 5,2 MAD, antes 16,4) y sin tendencia.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "png": "files/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "ALBEDO",
+     "sensor": "Modis",
+     "start": "2000-02-24",
+     "end": "2025-12-31",
+     "event": "2005-09-22",
+     "step": "monthly",
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ],
+     "reference_years": 5
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"ALBEDO\", sensor=\"Modis\", start=\"2000-02-24\", end=\"2025-12-31\", event=\"2005-09-22\", step=\"monthly\", where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}], reference_years=5)"
+   },
+   "references": [
+    2,
+    3,
+    7,
+    9,
+    11,
+    14,
+    16,
+    17,
+    21,
+    23,
+    26,
+    27,
+    28
+   ],
+   "manual": [
+    {
+     "variable": "ALBEDO",
+     "title": "ALBEDO",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#albedo",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#albedo"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
+   "caption": "La diferencia afectada − control de noche pasó de +0,57 °C antes a +0,13 °C en 2006 y +0,27 °C en 2024: al perder el pinar, la superficie se templa menos de noche.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "png": "files/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "unit": "°C",
+   "step": "monthly",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "LST_NIGHT",
+     "sensor": "Modis",
+     "start": "2000-02-24",
+     "end": "2025-12-31",
+     "event": "2005-09-22",
+     "step": "monthly",
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ],
+     "reference_years": 5
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"LST_NIGHT\", sensor=\"Modis\", start=\"2000-02-24\", end=\"2025-12-31\", event=\"2005-09-22\", step=\"monthly\", where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}], reference_years=5)"
+   },
+   "references": [
+    2,
+    3,
+    7,
+    9,
+    11,
+    13,
+    14,
+    16,
+    17,
+    21,
+    23,
+    28,
+    30,
+    31,
+    33
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
+   "caption": "LSWI de Landsat armonizado, referencia de 10 años (MonitorEO 0.3.98). La diferencia afectada − control pasó de +0,050 a −0,069 en 2006 (−18,3 MAD) y −0,015 en 2024 (63,0 % recuperado; nuevo equilibrio a los 10,5 años, sin vuelta a la referencia): la zona quemada, que tenía más agua que su control, tiene ahora algo menos.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.csv",
+   "png": "files/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1995-01-01",
+     "end": "2025-12-31",
+     "event": "2005-09-22",
+     "step": "monthly",
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ],
+     "reference_years": 10,
+     "scale": 60,
+     "quality": {
+      "water": false,
+      "harmonize": true
+     }
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1995-01-01\", end=\"2025-12-31\", event=\"2005-09-22\", step=\"monthly\", where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}], reference_years=10, scale=60, quality={\"water\": False, \"harmonize\": True})"
+   },
+   "references": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    14,
+    16,
+    17,
+    21,
+    23,
+    24,
+    28,
+    34
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
+   "caption": "LSWI mensual de Sentinel-2 de la zona quemada y del anillo de control. 12-20 años después del incendio la zona quemada sigue algo más seca en verano (−0,013) y otoño (−0,028), y no en primavera (+0,008).",
+   "tool": "time_series",
+   "csv": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.csv",
+   "png": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "lanjaron_fire_perimeter.shp"
+     },
+     "ring": {
+      "gap": 200,
+      "width": 2000
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-04-01",
+     "end": "2025-12-31",
+     "step": "monthly",
+     "scale": 20,
+     "quality": {
+      "water": false
+     },
+     "where": [
+      {
+       "landcover": "CORINE",
+       "year": 2000,
+       "exclude": [
+        "water",
+        "built",
+        "cropland",
+        "bare"
+       ]
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"lanjaron_fire_perimeter.shp\"}, ring={\"gap\": 200, \"width\": 2000}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-04-01\", end=\"2025-12-31\", step=\"monthly\", scale=20, quality={\"water\": False}, where=[{\"landcover\": \"CORINE\", \"year\": 2000, \"exclude\": [\"water\", \"built\", \"cropland\", \"bare\"]}])"
+   },
+   "references": [
+    2,
+    7,
+    8,
+    9,
+    11,
+    15,
+    21,
+    22,
+    23,
+    34
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
+   "caption": "Imágenes y observaciones válidas por píxel del albedo en diciembre-febrero (MonitorEO 0.3.98, con el filtro de nieve de entonces): mediana de 37 por invierno, con años en que solo el 21 % del pastizal-matorral tiene dato.",
+   "tool": "image_count",
+   "csv": "data/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.csv",
+   "png": "files/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "image_count",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "ALBEDO",
+     "sensor": "Modis",
+     "start": "2003-12-01",
+     "end": "2025-02-28",
+     "step": "annual",
+     "season": [
+      "12-01",
+      "02-28"
+     ]
+    },
+    "python": "mo.image_count(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"ALBEDO\", sensor=\"Modis\", start=\"2003-12-01\", end=\"2025-02-28\", step=\"annual\", season=[\"12-01\", \"02-28\"])"
+   },
+   "references": [
+    11,
+    21,
+    26,
+    27
+   ],
+   "manual": [
+    {
+     "variable": "ALBEDO",
+     "title": "ALBEDO",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#albedo",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#albedo"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/fig_par_delta_mensual_0_3_100.png",
+   "title": "Figure (PNG): El pinar denso frente al pastizal-matorral mes a mes, a 1.600-2.000 m (MODIS, Sentinel-2 y Landsat, 2003-2025)",
+   "type": "PNG",
+   "bytes": 85528
+  },
+  {
+   "path": "data/delta_por_cubierta_0_3_100.csv",
+   "title": "Table (CSV): Diferencia de cada cubierta con el pastizal-matorral en temperatura de la superficie, evapotranspiración, albedo, LAI y agua en la vegetación",
+   "type": "CSV",
+   "bytes": 824
+  },
+  {
+   "path": "files/fig_estratos_mecanismo_0_3_100.png",
+   "title": "Figure (PNG): Más evapotranspiración, superficie más fresca; más oscuro, también más fresco (69 estratos, verano)",
+   "type": "PNG",
+   "bytes": 59577
+  },
+  {
+   "path": "data/LST_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
+   "type": "CSV",
+   "bytes": 50565
+  },
+  {
+   "path": "files/LST_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie de día del pinar denso y del pastizal-matorral de 1.600-2.000 m (MODIS Aqua, mensual, 2003-2025)",
+   "type": "PNG",
+   "bytes": 222017
+  },
+  {
+   "path": "data/ET_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
+   "type": "CSV",
+   "bytes": 55922
+  },
+  {
+   "path": "files/ET_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Evapotranspiración del pinar denso y del pastizal-matorral de 1.600-2.000 m (MOD16A2GF, mensual, 2003-2025)",
+   "type": "PNG",
+   "bytes": 227445
+  },
+  {
+   "path": "data/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
+   "type": "CSV",
+   "bytes": 51302
+  },
+  {
+   "path": "files/ALBEDO_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Albedo del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD43A3, mensual, 2003-2025)",
+   "type": "PNG",
+   "bytes": 120242
+  },
+  {
+   "path": "data/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
+   "type": "CSV",
+   "bytes": 48591
+  },
+  {
+   "path": "files/LAI_Modis_monthly_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Índice de área foliar del pinar denso y del pastizal-matorral de 1.600-2.000 m (MCD15A3H, mensual, 2003-2025)",
+   "type": "PNG",
+   "bytes": 158175
+  },
+  {
+   "path": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.csv",
+   "title": "Table (CSV): Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
+   "type": "CSV",
+   "bytes": 20633
+  },
+  {
+   "path": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31.png",
+   "title": "Chart (PNG): Agua en la vegetación del pinar denso y del pastizal-matorral de 1.600-2.000 m (LSWI de Sentinel-2, mensual, 2017-2025)",
+   "type": "PNG",
+   "bytes": 113027
+  },
+  {
+   "path": "data/par_verano_anual_0_3_100.csv",
+   "title": "Table (CSV): Cada verano, el pinar denso frente al pastizal-matorral y el déficit hídrico (2003-2025)",
+   "type": "CSV",
+   "bytes": 877
+  },
+  {
+   "path": "data/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
+   "type": "CSV",
+   "bytes": 2128
+  },
+  {
+   "path": "files/CWD_TerraClimate_annual_sum_2003-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Déficit hídrico climático anual del Parque Nacional (TerraClimate, 2003-2024)",
+   "type": "PNG",
+   "bytes": 75462
+  },
+  {
+   "path": "data/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
+   "type": "CSV",
+   "bytes": 1301
+  },
+  {
+   "path": "files/recovery_LST_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie de día tras el incendio de Lanjarón de 2005 frente a su control (MODIS, 2000-2025)",
+   "type": "PNG",
+   "bytes": 317960
+  },
+  {
+   "path": "data/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
+   "type": "CSV",
+   "bytes": 1328
+  },
+  {
+   "path": "files/recovery_ET_Modis_2005-09-22_monthly_2000-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Evapotranspiración tras el incendio de Lanjarón frente a su control (MOD16, 2000-2025)",
+   "type": "PNG",
+   "bytes": 328629
+  },
+  {
+   "path": "data/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "title": "Table (CSV): Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
+   "type": "CSV",
+   "bytes": 1342
+  },
+  {
+   "path": "files/recovery_ALBEDO_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "title": "Chart (PNG): Albedo tras el incendio de Lanjarón frente a su control (MCD43A3, 2000-2025)",
+   "type": "PNG",
+   "bytes": 253837
+  },
+  {
+   "path": "data/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
+   "type": "CSV",
+   "bytes": 1340
+  },
+  {
+   "path": "files/recovery_LST_NIGHT_Modis_2005-09-22_monthly_2000-02-24_2025-12-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie de noche tras el incendio de Lanjarón frente a su control (MODIS, 2000-2025)",
+   "type": "PNG",
+   "bytes": 319046
+  },
+  {
+   "path": "data/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
+   "type": "CSV",
+   "bytes": 1323
+  },
+  {
+   "path": "files/recovery_LSWI_Landsat_2005-09-22_monthly_1995-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Agua en la vegetación tras el incendio de Lanjarón frente a su control (LSWI de Landsat, 1995-2025)",
+   "type": "PNG",
+   "bytes": 241231
+  },
+  {
+   "path": "data/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.csv",
+   "title": "Table (CSV): Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
+   "type": "CSV",
+   "bytes": 29306
+  },
+  {
+   "path": "files/LSWI_Sentinel-2_monthly_mean_2017-04-01_2025-12-31-2.png",
+   "title": "Chart (PNG): Agua en la vegetación de la zona quemada y de su control (LSWI de Sentinel-2, 2017-2025)",
+   "type": "PNG",
+   "bytes": 168052
+  },
+  {
+   "path": "data/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.csv",
+   "title": "Table (CSV): Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
+   "type": "CSV",
+   "bytes": 4163
+  },
+  {
+   "path": "files/image_count_ALBEDO_Modis_annual_2003-12-01_2025-02-28.png",
+   "title": "Chart (PNG): Observaciones válidas del albedo de MODIS cada invierno (MCD43A3, 2003/04-2024/25)",
+   "type": "PNG",
+   "bytes": 60225
+  },
+  {
+   "path": "files/estratos_delta_vs_pastizal_matorral.csv",
+   "title": "Diferencias de cada estrato con el pastizal-matorral, todas las variables (recálculo 0.3.100; CSV)",
+   "type": "CSV",
+   "bytes": 43791
+  },
+  {
+   "path": "files/par_climatologia_mensual.csv",
+   "title": "Ciclo mensual del par de 1.600-2.000 m, todas las variables (recálculo 0.3.100; CSV)",
+   "type": "CSV",
+   "bytes": 6540
+  },
+  {
+   "path": "files/comparacion_0_3_98_vs_0_3_100.csv",
+   "title": "Cifras antes y después del recálculo con MonitorEO 0.3.100 (CSV)",
+   "type": "CSV",
+   "bytes": 12485
+  },
+  {
+   "path": "files/wrf_estratos.csv",
+   "title": "Covariables de HighResClimNevada por estrato (CSV; García-Valdecasas Ojeda et al. 2025, CC BY 4.0)",
+   "type": "CSV",
+   "bytes": 38048
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., & Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958–2015. Scientific Data, 5, 170191.",
+   "doi": "10.1038/sdata.2017.191",
+   "url": "https://doi.org/10.1038/sdata.2017.191"
+  },
+  {
+   "citation": "Biodiversity Information System for Europe (2023). Correspondence between CORINE Land Cover classes and ecosystem types [Web page]. European Commission and European Environment Agency.",
+   "doi": null,
+   "url": "https://biodiversity.europa.eu/maes/correspondence-between-corine-land-cover-classes-and-ecosystem-types"
+  },
+  {
+   "citation": "Cleveland, R. B., Cleveland, W. S., McRae, J. E., & Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. Journal of Official Statistics, 6(1), 3–73. Fortran code of the authors:",
+   "doi": null,
+   "url": "https://netlib.org/a/stl"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Environment Agency (2019). CORINE Land Cover 2000 (raster 100 m), Europe, 6-yearly [Data set]. Copernicus Land Monitoring Service.",
+   "doi": "10.2909/ddacbd5e-068f-4e52-a596-d606e8de7f40",
+   "url": "https://doi.org/10.2909/ddacbd5e-068f-4e52-a596-d606e8de7f40"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Aqua Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Marcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441.",
+   "doi": "10.1016/j.rse.2022.113441",
+   "url": "https://doi.org/10.1016/j.rse.2022.113441"
+  },
+  {
+   "citation": "Mu, Q., Zhao, M., & Running, S. W. (2011). Improvements to a MODIS global terrestrial evapotranspiration algorithm. Remote Sensing of Environment, 115(8), 1781–1800.",
+   "doi": "10.1016/j.rse.2011.02.019",
+   "url": "https://doi.org/10.1016/j.rse.2011.02.019"
+  },
+  {
+   "citation": "Myneni, R. B., Hoffman, S., Knyazikhin, Y., Privette, J. L., Glassy, J., Tian, Y., Wang, Y., Song, X., Zhang, Y., Smith, G. R., Lotsch, A., Friedl, M., Morisette, J. T., Votava, P., Nemani, R. R., & Running, S. W. (2002). Global products of vegetation leaf area and fraction absorbed PAR from year one of MODIS data. Remote Sensing of Environment, 83(1–2), 214–231.",
+   "doi": "10.1016/S0034-4257(02)00074-3",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00074-3"
+  },
+  {
+   "citation": "Myneni, R., Knyazikhin, Y., & Park, T. (2021). MODIS/Terra+Aqua Leaf Area Index/FPAR 4-Day L4 Global 500m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MCD15A3H.061",
+   "url": "https://doi.org/10.5067/MODIS/MCD15A3H.061"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Roy, D. P., Kovalskyy, V., Zhang, H. K., Vermote, E. F., Yan, L., Kumar, S. S., & Egorov, A. (2016). Characterization of Landsat-7 to Landsat-8 reflective wavelength and normalized difference vegetation index continuity. Remote Sensing of Environment, 185, 57–70.",
+   "doi": "10.1016/j.rse.2015.12.024",
+   "url": "https://doi.org/10.1016/j.rse.2015.12.024"
+  },
+  {
+   "citation": "Running, S., Mu, Q., Zhao, M., & Moreno, A. (2021). MODIS/Terra Net Evapotranspiration Gap-Filled 8-Day L4 Global 500m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD16A2GF.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD16A2GF.061"
+  },
+  {
+   "citation": "Schaaf, C. B., Gao, F., Strahler, A. H., Lucht, W., Li, X., Tsang, T., Strugnell, N. C., Zhang, X., Jin, Y., Muller, J.-P., Lewis, P., Barnsley, M., Hobson, P., Disney, M., Roberts, G., Dunderdale, M., Doll, C., d'Entremont, R. P., Hu, B., et al. (2002). First operational BRDF, albedo nadir reflectance products from MODIS. Remote Sensing of Environment, 83(1–2), 135–148.",
+   "doi": "10.1016/S0034-4257(02)00091-3",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00091-3"
+  },
+  {
+   "citation": "Schaaf, C., & Wang, Z. (2021). MODIS/Terra+Aqua BRDF/Albedo Daily L3 Global - 500m V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MCD43A3.061",
+   "url": "https://doi.org/10.5067/MODIS/MCD43A3.061"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Wan, Z. (2014). New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product. Remote Sensing of Environment, 140, 36–45.",
+   "doi": "10.1016/j.rse.2013.08.027",
+   "url": "https://doi.org/10.1016/j.rse.2013.08.027"
+  },
+  {
+   "citation": "Wan, Z., & Dozier, J. (1996). A generalized split-window algorithm for retrieving land-surface temperature from space. IEEE Transactions on Geoscience and Remote Sensing, 34(4), 892–905.",
+   "doi": "10.1109/36.508406",
+   "url": "https://doi.org/10.1109/36.508406"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Aqua Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD11A1.061"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD11A1.061"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "Generated using European Union's Copernicus Land Monitoring Service information; https://doi.org/10.2909/ddacbd5e-068f-4e52-a596-d606e8de7f40",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey"
+ ]
+}

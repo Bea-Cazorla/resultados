@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-28T20:14:56",
+ "updated": "2026-11-28T20:39:41",
  "software": {
   "monitoreo": "0.3.101"
  },
@@ -602,6 +602,269 @@
    "thumbnail": "reports/2026-11-everest-c03-pinsapar/thumbnail.png",
    "maps": 5,
    "charts": 8
+  },
+  {
+   "id": "2026-11-everest-c20-vegetacion-clima-local",
+   "title": "¿Cuánto enfría o calienta cada tipo de vegetación de Sierra Nevada la superficie, por qué mecanismo (evapotranspiración o albedo) y cuánta agua mantiene, también en los años secos y tras un incendio?",
+   "question": null,
+   "summary": "Resumen para gestores. El pinar denso enfría la superficie de día y la templa de noche: frente al pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación, su superficie está una mediana de 2,8 °C más fresca en las tardes de verano (14 de sus 15 estratos), 3,3 °C en primavera y 1,4 °C en los días de invierno sin nieve, y 1,2 °C más templada de noche en verano (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100). Es temperatura de la superficie (LST), no del aire. El mecanismo no es el albedo: el pinar es más oscuro (albedo unos 0,02 menor), lo que lo calentaría, y aun así está más fresco porque evapotranspira más (unos 2 kg m⁻² más cada 8 días en verano) y su dosel rugoso pierde calor. El incendio de Lanjarón de 2005 lo confirma: al perder el pinar, la superficie quemada se aclaró y aun así se calentó (+2,0 °C de día el primer año; aún +0,8 °C en 2024 respecto a su control) y perdió agua en la vegetación. El pinar denso mantiene más agua en sus hojas (LSWI de Sentinel-2 0,19 mayor en verano). El enfriamiento no cae en los años secos, aunque la ventaja de evapotranspiración se reduce. El robledal enfría en verano (−2,6 °C) pero en invierno, sin hojas, está más caliente; el pinar claro enfría la mitad que el denso; para el encinar el dato fiable es el de Landsat (1,3 °C más fresco), no el de MODIS. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) contar el frescor de la superficie como servicio del pinar denso y del robledal al planificar claras y naturalización, porque aclarar lo reduce en proporción a la pérdida de dosel; (2) priorizar la prevención de incendios en los pinares densos, porque un incendio elimina ese servicio durante décadas; y (3) vigilar cada año la ventaja de verdor (LAI) del pinar, que tiende a bajar. No se estudió la precipitación, y la humedad solo se midió con Sentinel-2 y Landsat, por decisión del responsable del caso.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
+    "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+    "wdpa_id": 555588878,
+    "area_km2": 1722.4
+   },
+   "variables": [
+    {
+     "variable": "LST",
+     "sensor": "MODIS",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "ET",
+     "sensor": "MODIS",
+     "name": "Evapotranspiration",
+     "unit": "kg/m²/8 days"
+    },
+    {
+     "variable": "ALBEDO",
+     "sensor": "MODIS",
+     "name": "Albedo",
+     "unit": ""
+    },
+    {
+     "variable": "LAI",
+     "sensor": "MODIS",
+     "name": "Leaf Area Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "LST_NIGHT",
+     "sensor": "MODIS",
+     "name": "Night land surface temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    }
+   ],
+   "periods": [
+    [
+     "1995-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2000-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2000-02-24",
+     "2025-12-31"
+    ],
+    [
+     "2003-01-01",
+     "2024-12-31"
+    ],
+    [
+     "2003-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2003-12-01",
+     "2025-02-28"
+    ],
+    [
+     "2017-04-01",
+     "2025-12-31"
+    ]
+   ],
+   "years": [
+    1995,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "regulación climática",
+    "clima local",
+    "evapotranspiración",
+    "calor latente",
+    "albedo",
+    "temperatura de la superficie",
+    "LST",
+    "LAI",
+    "LSWI",
+    "MSI",
+    "pinar",
+    "robledal",
+    "encinar",
+    "pastizal",
+    "incendio de Lanjarón",
+    "años secos",
+    "HighResClimNevada",
+    "Sierra Nevada",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c20-vegetacion-clima-local/report.json",
+   "thumbnail": "reports/2026-11-everest-c20-vegetacion-clima-local/thumbnail.png",
+   "maps": 0,
+   "charts": 15
+  },
+  {
+   "id": "2026-11-everest-c19-amortiguacion-termica",
+   "title": "¿Cuánto enfrían de día y templan de noche los bosques y matorrales de Sierra Nevada su superficie frente al pasto y el suelo desnudo, y cuánto amortiguan los días más calurosos y las noches más frías?",
+   "question": null,
+   "summary": "Resumen para gestores. Todo lo que sigue es temperatura de la superficie (LST: copas, suelo y piedra vistos desde el satélite), no la temperatura del aire bajo el dosel. De día, el pinar denso es el refugio térmico más claro: en verano, a media mañana (Landsat, 30 m), su superficie está de media 6,2 °C más fresca que el pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación (de 3,9 a 8,0 °C según la banda); el robledal, 5,2 °C; el pinar claro, 3,8 °C (pierde casi la mitad del efecto); el encinar y el matorral, 1,7 °C. A las 13:30 (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100) el pinar denso está 2,5 °C más fresco en un día medio de julio-agosto y 4,0 °C en los días más calurosos. De noche el pinar denso templa: +0,9 a +1,4 °C por encima del abierto, y +1,6 a +2,2 °C en las noches más frías de invierno sin nieve, tanto más cuanto más alto; el robledal, en cambio, está más frío de noche (−0,5 a −1,1 °C con MODIS). Para el encinar vale el dato de Landsat (1,3-1,7 °C más fresco): MODIS, a 1 km, no lo ve más fresco. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) en las claras y la naturalización de los pinares de las solanas de 1.600-2.400 m, mantener la cabida cubierta alta o aclarar de forma gradual y por bosquetes; (2) el robledal da frescor de día casi como el pinar denso, pero no sirve de refugio frente al frío de noche; y (3) medir el aire con sensores emparejados bajo dosel y en abierto (pinar denso, pinar claro y pastizal de 1.800-2.200 m en solana) para saber qué significa esto para las plantas y los animales.",
+   "region": {
+    "name": "Sierra Nevada",
+    "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
+    "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+    "wdpa_id": 555588878,
+    "area_km2": 1722.4
+   },
+   "variables": [
+    {
+     "variable": "LST",
+     "sensor": "Landsat",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "name": "Night land surface temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "LST",
+     "sensor": "MODIS",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "LST_NIGHT",
+     "sensor": "MODIS",
+     "name": "Night land surface temperature",
+     "unit": "°C"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "gradients",
+     "name": "Gradients"
+    }
+   ],
+   "periods": [
+    [
+     "2003-07-01",
+     "2025-08-31"
+    ],
+    [
+     "2013-07-01",
+     "2025-08-31"
+    ],
+    [
+     "2018-07-01",
+     "2025-08-31"
+    ],
+    [
+     "2018-07-09",
+     "2025-08-31"
+    ],
+    [
+     "2018-12-01",
+     "2025-02-28"
+    ]
+   ],
+   "years": [
+    2003,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "amortiguación térmica",
+    "refugio térmico",
+    "temperatura de la superficie",
+    "LST",
+    "pinar de repoblación",
+    "robledal",
+    "encinar",
+    "matorral",
+    "pastizal",
+    "Landsat",
+    "ECOSTRESS",
+    "MODIS",
+    "olas de calor",
+    "HighResClimNevada",
+    "naturalización",
+    "claras",
+    "Sierra Nevada",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c19-amortiguacion-termica/report.json",
+   "thumbnail": "reports/2026-11-everest-c19-amortiguacion-termica/thumbnail.png",
+   "maps": 0,
+   "charts": 16
   },
   {
    "id": "2026-11-everest-c14-ungulados",

@@ -1,0 +1,1267 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c19-amortiguacion-termica",
+ "title": "¿Cuánto enfrían de día y templan de noche los bosques y matorrales de Sierra Nevada su superficie frente al pasto y el suelo desnudo, y cuánto amortiguan los días más calurosos y las noches más frías?",
+ "question": null,
+ "summary": "Resumen para gestores. Todo lo que sigue es temperatura de la superficie (LST: copas, suelo y piedra vistos desde el satélite), no la temperatura del aire bajo el dosel. De día, el pinar denso es el refugio térmico más claro: en verano, a media mañana (Landsat, 30 m), su superficie está de media 6,2 °C más fresca que el pastizal-matorral de su misma banda de 200 m de altitud y su misma orientación (de 3,9 a 8,0 °C según la banda); el robledal, 5,2 °C; el pinar claro, 3,8 °C (pierde casi la mitad del efecto); el encinar y el matorral, 1,7 °C. A las 13:30 (MODIS, 2003-2025, recálculo con MonitorEO 0.3.100) el pinar denso está 2,5 °C más fresco en un día medio de julio-agosto y 4,0 °C en los días más calurosos. De noche el pinar denso templa: +0,9 a +1,4 °C por encima del abierto, y +1,6 a +2,2 °C en las noches más frías de invierno sin nieve, tanto más cuanto más alto; el robledal, en cambio, está más frío de noche (−0,5 a −1,1 °C con MODIS). Para el encinar vale el dato de Landsat (1,3-1,7 °C más fresco): MODIS, a 1 km, no lo ve más fresco. Medidas propuestas (deducidas de estos resultados, sin evaluar su coste): (1) en las claras y la naturalización de los pinares de las solanas de 1.600-2.400 m, mantener la cabida cubierta alta o aclarar de forma gradual y por bosquetes; (2) el robledal da frescor de día casi como el pinar denso, pero no sirve de refugio frente al frío de noche; y (3) medir el aire con sensores emparejados bajo dosel y en abierto (pinar denso, pinar claro y pastizal de 1.800-2.200 m en solana) para saber qué significa esto para las plantas y los animales.",
+ "answer": "1. Qué se ha medido. Se compararon las temperaturas de la superficie (LST) de ocho cubiertas del Mapa Forestal de España 1:50.000 (MFE50, MITECO) en el espacio natural de Sierra Nevada (Parque Nacional y Parque Natural): pinar denso (pinares de repoblación con fracción de cabida cubierta del arbolado de 60 % o más; 29.382 ha), pinar claro (menos de 60 %; 15.093 ha), robledal (melojar; 2.679 ha), encinar (17.298 ha), matorral (6.683 ha), pastizal-matorral (56.855 ha), herbazal (11.147 ha) y suelo desnudo (5.817 ha). Cada cubierta se compara con el abierto (sobre todo el pastizal-matorral) de su misma banda de 200 m de altitud y su misma orientación (ΔLST = cubierta − abierto). Importante: es la temperatura de la superficie (copas, suelo, piedra) vista desde el satélite, no la del aire bajo el dosel que viven las plantas del sotobosque y los animales; el satélite mide cuánto amortigua la cubierta su propia superficie, no el microclima. La temperatura del aire usada como referencia (HighResClimNevada) es un modelo, no una medida.\n\n2. De día, en verano (Landsat 8/9, ~10:50 h, 30 m, julio-agosto de 2013-2025). Frente al pastizal-matorral: pinar denso −6,24 °C (de −8,0 a −3,9 según la banda; 15 estratos de 1.000 a 2.600 m), robledal −5,15 °C, pinar claro −3,77 °C, matorral −1,72 °C y encinar −1,71 °C. Frente al herbazal: pinar denso −7,36 °C, robledal −6,99, pinar claro −4,83, encinar −3,63. En invierno sin nieve (Landsat filtra la nieve píxel a píxel), el pinar denso está 3,29 °C más fresco, sobre todo en las solanas (−3,3 a −6,0 °C por banda), y casi nada en las umbrías.\n\n3. A las 13:30 y en los días más calurosos (MODIS Aqua, 1 km, julio-agosto de 2003-2025, celdas MODIS con 75 % o más de una sola cubierta; recálculo con MonitorEO 0.3.100, que reduce MODIS en su propia rejilla, un valor por píxel). El pinar denso está 2,54 °C más fresco que el pastizal-matorral en un día medio y 3,98 °C en los días más calurosos (los del 5 % más cálido del pastizal-matorral de cada estrato), y su LST varía menos que la del abierto (pendiente 0,70; menos de 1 es amortiguación); el robledal, −1,73 y −3,53 °C; el pinar claro, −1,41 y −2,49 °C, el 56 % del enfriamiento del denso (con Landsat, el 60 %). En los días de las olas de calor de AEMET que afectaron a Granada (2003-2024), el pinar denso está 2,35 °C más fresco, frente a 2,56 °C el resto de días: la ola calienta a todas las cubiertas y el pinar sigue más fresco, sin una ventaja añadida a las 13:30. A 1 km la diferencia es menor que con Landsat: la celda mezcla claros, caminos y bordes. Con la versión anterior (0.3.98, que muestreaba MODIS a 1.000 m y mezclaba píxeles vecinos) eran −2,18 y −3,50 °C, con pendiente 0,73: las conclusiones no cambian y se refuerzan.\n\n4. De noche, el pinar templa y el robledal no. Con ECOSTRESS (70 m, de 22 a 04 h, 2018-2025), el pinar denso está 0,91 °C más templado que el pastizal-matorral en verano y 1,25 °C en invierno (pinar claro +0,61 y +0,83; encinar +0,19 y +0,22; robledal −0,43 y −0,25). Con MODIS (recálculo 0.3.100), el pinar denso está +1,16 °C (Terra, 22:30) y +1,43 °C (Aqua, 01:30) en verano, +1,30 y +1,40 °C en las noches de invierno sin nieve y +1,61 y +2,24 °C en las noches de invierno más frías (el 5 % más frío del abierto). El efecto crece con la cota: casi nulo a 1.000-1.200 m y de +1 a +2 °C a 1.600-2.200 m. El robledal está más frío de noche que el abierto (verano −0,46 °C con Terra y −0,74 °C con Aqua; invierno −0,65 y −1,05 °C): ocupa fondos y laderas donde se acumula el aire frío y en invierno está sin hoja.\n\n5. Menos oscilación diaria bajo los pinares. La diferencia entre la superficie a las 13:30 y a las 01:30 del mismo día de verano (MODIS Aqua, 1.400-2.200 m, recálculo 0.3.100) es de 19,7 °C en el pinar claro y 20,0 °C en el pinar denso, frente a 21,4 °C en el robledal, 22,7 °C en el encinar, 23,7 °C en el pastizal-matorral y 25,1 °C en el herbazal.\n\n6. Frente al aire (HighResClimNevada, modelo WRF a 1 km, 2003-2022, bandas de 1.600-2.200 m; recálculo 0.3.100). En los días de aire más caluroso (temperatura máxima diaria tasmax en el 5 % más alto de julio-agosto), la superficie del pinar denso queda 7,0 °C por encima del aire de su celda, frente a 9,6 °C la del pastizal-matorral y 11,6 °C la del herbazal; en las noches de invierno más frías (tasmin en el 5 % más bajo, Terra), +3,6 °C frente a +1,4 °C. La pendiente de la LST frente al aire es parecida en todas las cubiertas (0,62 en el pinar denso y 0,49 en el pastizal-matorral): con este modelo de aire el pinar amortigua el nivel (está más fresco), no tanto la respuesta al calor del aire de un día a otro.\n\n7. El encinar, corregido. Con MODIS el encinar salía más cálido que el pastizal-matorral (+0,96 °C de día en verano con 0.3.98; +0,52 °C con 0.3.100), y con Landsat 1,7 °C más fresco. En las mismas celdas MODIS (10 parejas de estratos, verano 2013-2025), Landsat da el encinar 1,30 °C más fresco, mientras MODIS Aqua da +0,44 °C y MODIS Terra +0,10 °C con la rejilla nativa (+0,85 y +0,46 °C con 0.3.98). No es el lugar ni la hora, sino la LST de MODIS a 1 km en un encinar abierto (el 55 % con fracción de cabida cubierta menor de 40 %: a 1 km pesa el suelo entre las copas), con relieve abrupto y pocas celdas de referencia (no comprobado). La discrepancia se reduce, pero no se resuelve: para el encinar vale el dato de Landsat (1,3-1,7 °C más fresco a media mañana en verano); sus cifras de MODIS no son fiables. El pinar y el robledal sí coinciden en signo con Landsat.\n\n8. Anomalías y olas de calor (MODIS, z cada 16 días, julio-agosto de 2003-2025, pinar denso y pastizal-matorral de 1.600-2.000 m, recálculo 0.3.100). Los episodios cálidos de día coinciden en las dos cubiertas: el del 1 de julio de 2015 (ola de AEMET del 27 de junio al 22 de julio) da z = 2,02 en el pastizal-matorral y 2,19 en el pinar denso; los fríos de julio de 2004 y de 2011 también salen en ambas. Las anomalías de las dos cubiertas son casi iguales: el satélite no muestra que el pinar «se libre» de las olas, solo que parte de un nivel más fresco. De noche (Terra) los episodios cálidos se agrupan en 2022-2025, en parte porque Terra pasa cada vez más temprano (ver Limitaciones).",
+ "method": "Cubiertas: Mapa Forestal de España 1:50.000 de Granada y Almería (MITECO), recortado a la ZEC/ZEPA Sierra Nevada (WDPA 555588878) y agrupado en ocho cubiertas (pinar denso con TFCCARB ≥ 60 %, pinar claro, robledal, encinar, matorral, pastizal-matorral, herbazal y suelo desnudo). Contraste con capas de Earth Engine: la cubierta arbórea de Hansen (2000) media es 67 % en el pinar denso, 30 % en el pinar claro, 33 % en el robledal, 30 % en el encinar y 1-6 % en herbazal, pastizal-matorral y suelo desnudo; la altura del dosel de ETH (2020), 14,6 m en el pinar denso, 15,6 m en el robledal, 9,9 m en el pinar claro y 9,2 m en el encinar. Cotas medianas: encinar 1.492 m, pinar claro 1.624 m, robledal 1.700 m, pinar denso 1.736 m, pastizal-matorral 1.976 m, herbazal 2.680 m y suelo desnudo 2.808 m.\n\nHerramientas de MonitorEO (0.3.98 y, para las series diarias y las anomalías de MODIS, 0.3.100): image_count (Landsat 8/9, mediana de 4,0 observaciones válidas por píxel y verano en 13 veranos y 4,2 por invierno; MODIS, 32 por verano de día con Aqua y 41 de noche con Terra, y 16,6 por invierno de noche con Aqua; ECOSTRESS de noche, 1,8 por verano, con 2 veranos sin datos, y 3,3 por invierno); region_stats de la LST media de la temporada por cubierta (julio-agosto de 2013-2025 y diciembre-febrero de 2013/14-2024/25 con Landsat 8/9; los mismos meses de 2018-2025 con ECOSTRESS de noche), con zones de altitud (Copernicus DEM, cada 200 m de 1.000 a 3.200 m) y where de orientación (solana, 135-225°; umbría, 0-45° y 315-360° en dos llamadas); time_series diarias de la LST de MODIS (Aqua MYD11A1 de día, ~13:30; Terra MOD11A1, ~22:30, y Aqua, ~01:30, de noche) en julio-agosto de 2003-2025 y diciembre-febrero de 2003/04-2024/25, y de la nieve de MOD10A1 en invierno, sobre 105 estratos cubierta|banda|orientación de celdas MODIS con 75 % o más de una cubierta (676 celdas); anomalies (z, paso de 16 días, umbral 1,5) de la LST de día y de noche del pinar denso y del pastizal-matorral de 1.600-2.000 m; transect de la LST de día (Landsat) y de noche (ECOSTRESS) en la cara norte y la sur. Avisos de MonitorEO: las llamadas de ECOSTRESS de verano empiezan el 2018-07-01 y sus imágenes el 2018-07-09 (8 días sin datos); las demás no tuvieron avisos.\n\nCálculos fuera de MonitorEO (Python): en cada banda y orientación, ΔLST = LST de la cubierta − LST del abierto si ambas tienen 100 píxeles de 30 m o más (20 de 70 m), y su media ponderada por el menor número de píxeles; en MODIS, para cada día y estrato emparejado (misma banda y orientación) ΔLST, extremos (días con la LST del abierto en su percentil 95 o más en verano, o 5 o menos en invierno sin nieve), pendiente de la anomalía de la cubierta frente a la del abierto (De Frenne et al. 2019) y los días de las olas de calor de AEMET en Granada; en invierno solo los días con NDSI_Snow_Cover de MOD10A1 menor de 10 en las dos celdas comparadas (con 0.3.100 la LST de MODIS lleva además el filtro de nieve del mismo día de MonitorEO). Aire: cada celda MODIS toma la celda más cercana de HighResClimNevada (diferencia de cota −8 ± 76 m), y se compara la LST de día con tasmax y la de noche con tasmin del mismo día (2003-2022).",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Comprobado: el número de imágenes y observaciones de cada sensor y temporada; que las cubiertas del MFE50 se corresponden con la cubierta arbórea de Hansen y la altura del dosel de ETH; que las celdas del modelo de aire están a la cota de las celdas MODIS (−8 ± 76 m); que cada cifra sale de las tablas del caso o de las respuestas de MonitorEO guardadas; los DOI de la literatura (scite). No comprobado: la LST frente a la temperatura del aire medida (no hay estaciones en el análisis); la exactitud del MFE50 en 2013-2025; la significación estadística de los ΔLST (son medias de muchos días y estratos, autocorrelados, sin test formal).\n\nLa LST no es microclima. El satélite mide la superficie (copas, suelo); bajo un pinar denso el aire del sotobosque puede estar a otra temperatura. No se ha validado con estaciones: no se encontró una descarga abierta de las series de las estaciones del OBSNEV (hay un conjunto LTER de 2008-2014 en B2SHARE, sin revisar).\n\nHoras de paso. De día, 10:50 (Landsat) y 13:30 (MODIS Aqua), antes del máximo de la tarde; de noche, 22:30-01:30 (MODIS) y de 22 a 04 h (ECOSTRESS, irregular y con pocas noches despejadas: mediana de 1,8 por píxel y verano), antes del mínimo del alba. La hora de paso de MODIS Terra se adelanta desde 2022 y la de Aqua se retrasa desde 2023 (comprobado con la banda Day_view_time en el caso C14 de EVEREST): las anomalías nocturnas cálidas de 2022-2025 pueden deberse en parte a eso, y la LST absoluta de esos años no es comparable con la de antes. Las diferencias cubierta − abierto del mismo día son menos sensibles a la deriva.\n\nMezcla a 1 km. MODIS solo se usa en celdas con 75 % o más de una cubierta: quedan pocas de robledal (5 estratos, 7 celdas) y ninguna de herbazal ni suelo desnudo a la cota de los bosques, por lo que el abierto de MODIS es el pastizal-matorral, que tiene matas y algo de arbolado (cubierta arbórea media de Hansen, 6 %). Las series de MODIS de 0.3.98 se muestrearon a 1.000 m y mezclaban píxeles vecinos; el recálculo con 0.3.100 lo corrige, con menos días emparejados (pinar denso de día en verano, de 14.885 a 13.962 días-estrato), pero el encinar sigue sin coincidir con Landsat.\n\nConfusión con el terreno. Se empareja por banda de 200 m y orientación, no por suelo, pendiente, posición en la ladera ni historia (repoblaciones): el robledal más frío de noche puede deberse a su posición en fondos y umbrías con aire frío, no a la cubierta. Nieve: Landsat la filtra píxel a píxel y MODIS de invierno solo usa los días sin nieve; las noches más frías con nieve no se comparan. Landsat solo es 8/9 (2013-2025). La fecha del MFE50 de Granada y Almería es 2013 y puede no recoger cambios recientes (claras, incendios); su densidad es la del polígono, no la del píxel.\n\nHighResClimNevada es un modelo (WRF + Noah-MP, sin asimilación ni corrección de sesgo), con su propia vegetación (no es aire «libre»), a 1 km y hasta 2022, y tasmax y tasmin no son a la hora del paso del satélite; su TXx anual es 3-4 °C menor que el máximo anual de tasmax diaria de la misma celda (sin aclarar), por lo que los extremos se definen con los valores diarios. Olas de calor de AEMET: por provincia (Granada) y hasta 2024; una ola de 2016 con fechas incoherentes se descartó. anomalies no admite paso diario: el de 16 días diluye olas de 3 a 5 días.\n\nLo que haría falta: series de temperatura del aire bajo dosel y en abierto (estaciones del OBSNEV, o sensores nuevos emparejados) para pasar de la superficie al microclima; un sensor de hora de paso estable (VIIRS, Landsat o ECOSTRESS) para seguir el calor desde 2022."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "De día la mayoría de los bosques enfrían su superficie frente al terreno abierto y de noche muchos están más templados (Li et al. 2015); los bosques amortiguan los extremos de temperatura bajo el dosel (De Frenne et al. 2019) y la amortiguación depende de la cabida cubierta, también durante una ola de calor (Environmental Research Communications 2024); las áreas protegidas actúan como amortiguadores térmicos (Xu et al. 2022). La LST no es el microclima del sotobosque (Zellweger et al. 2019). En contra (scite): la amortiguación cambia con la densidad y la estación, y un trabajo que cita a De Frenne et al. (2019) encuentra que menos densidad sube tanto los máximos como los mínimos del sotobosque.\n\nDe Frenne, P., et al. (2019). Global buffering of temperatures under forest canopies. Nature Ecology & Evolution. https://doi.org/10.1038/s41559-019-0842-1\n\nLi, Y., et al. (2015). Local cooling and warming effects of forests based on satellite observations. Nature Communications. https://doi.org/10.1038/ncomms7603\n\nXu, X., et al. (2022). Protected areas provide thermal buffer against climate change. Science Advances. https://doi.org/10.1126/sciadv.abo0119\n\nZellweger, F., et al. (2019). Advances in microclimate ecology arising from remote sensing. Trends in Ecology & Evolution. https://doi.org/10.1016/j.tree.2018.12.012\n\nForest canopy cover affects microclimate buffering during an extreme heat event (2024). Environmental Research Communications. https://doi.org/10.1088/2515-7620/ad7705\n\nGarcía-Valdecasas Ojeda, M., et al. (2025). HighResClimNevada: a high-resolution climatological dataset for a high-altitude region in southern Spain (Sierra Nevada). Earth System Science Data, 17, 2809-2829. https://doi.org/10.5194/essd-17-2809-2025"
+  },
+  {
+   "title": "Fuentes y referencias del texto",
+   "text": "Mapa Forestal de España 1:50.000 (MFE50), provincias de Granada (18) y Almería (04), MITECO, Banco de Datos de la Naturaleza (descargado el 2026-11-28). AEMET (2024). Olas de calor en España desde 1975 (actualización 2024). Zenodo. https://doi.org/10.5281/zenodo.18005738. HighResClimNevada: García-Valdecasas Ojeda et al. (2025); datos en Zenodo, https://doi.org/10.5281/zenodo.14883471, CC BY 4.0 (tasmax y tasmin diarias, TXx y TNn anuales, 1991-2022). Polígonos de la WDPA del Parque Nacional y de la ZEC/ZEPA (UNEP-WCMC e IUCN, Protected Planet).\n\nDatos y cálculo: Landsat 8/9 Collection 2 Level-2 (cortesía del U.S. Geological Survey), ECOSTRESS L2T LSTE V2 y MODIS MYD11A1, MOD11A1 y MOD10A1 V061 (NASA LP DAAC), Copernicus DEM GLO-30, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las capas de contraste de las cubiertas, que no se publican aquí: Hansen, M. C., et al. (2013). High-resolution global maps of 21st-century forest cover change. Science, 342, 850-853. https://doi.org/10.1126/science.1244693 (Hansen/UMD/Google/USGS/NASA Global Forest Change v1.13, CC BY 4.0); Lang, N., Jetz, W., Schindler, K., & Wegner, J. D. (2023). A high-resolution canopy height model of the Earth. Nature Ecology & Evolution, 7, 1778-1789. https://doi.org/10.1038/s41559-023-02206-6 (ETH Zurich, CC BY 4.0). La nieve de MOD10A1 (NDSI_Snow_Cover) se usó por su ID de Earth Engine (MODIS/061/MOD10A1). Los DOI de la literatura se verificaron con scite el 2026-11-28 (sin retractaciones). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada",
+  "full_name": "Espacio natural de Sierra Nevada, Parque Nacional (WDPA 389011) y Parque Natural (ZEC/ZEPA Sierra Nevada, WDPA 555588878), Granada y Almería, España",
+  "designation": "Parque Nacional y Parque Natural (ZEC/ZEPA)",
+  "wdpa_id": 555588878,
+  "area_km2": 1722.4
+ },
+ "variables": [
+  {
+   "variable": "LST",
+   "sensor": "Landsat",
+   "name": "Land Surface Temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "LST_NIGHT",
+   "sensor": "ECOSTRESS",
+   "name": "Night land surface temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "LST",
+   "sensor": "MODIS",
+   "name": "Land Surface Temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "LST_NIGHT",
+   "sensor": "MODIS",
+   "name": "Night land surface temperature",
+   "unit": "°C"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "gradients",
+   "name": "Gradients"
+  }
+ ],
+ "periods": [
+  [
+   "2003-07-01",
+   "2025-08-31"
+  ],
+  [
+   "2013-07-01",
+   "2025-08-31"
+  ],
+  [
+   "2018-07-01",
+   "2025-08-31"
+  ],
+  [
+   "2018-07-09",
+   "2025-08-31"
+  ],
+  [
+   "2018-12-01",
+   "2025-02-28"
+  ]
+ ],
+ "years": [
+  2003,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "amortiguación térmica",
+  "refugio térmico",
+  "temperatura de la superficie",
+  "LST",
+  "pinar de repoblación",
+  "robledal",
+  "encinar",
+  "matorral",
+  "pastizal",
+  "Landsat",
+  "ECOSTRESS",
+  "MODIS",
+  "olas de calor",
+  "HighResClimNevada",
+  "naturalización",
+  "claras",
+  "Sierra Nevada",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Cuánto más fresca (de día) o templada (de noche) está la superficie de cada cubierta que el pastizal-matorral (Landsat y ECOSTRESS)",
+   "caption": "ΔLST = LST de la cubierta − LST del pastizal-matorral de su misma banda de 200 m y su misma orientación, media de los estratos (mínimo y máximo por banda). De día en verano (Landsat 8/9, ~10:50 h): pinar denso −6,24 °C, robledal −5,15, pinar claro −3,77, matorral −1,72 y encinar −1,71. De noche (ECOSTRESS, 22-04 h): pinar denso +0,91 °C en verano y +1,25 en invierno; robledal −0,43 y −0,25. Es temperatura de la superficie, no del aire.",
+   "tool": null,
+   "csv": "data/delta_lst_landsat_ecostress.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    11
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
+   "caption": "LST media de julio-agosto de 2013-2025 (Landsat 8/9, ~10:50 h, 30 m) de cada cubierta del MFE50 en las solanas (orientación de 135 a 225°), por bandas de 200 m de altitud. En cada banda el pinar denso y el robledal son las superficies más frescas, y el herbazal, el pastizal-matorral y el suelo desnudo las más cálidas.",
+   "tool": "region_stats",
+   "csv": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
+   "png": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "cubiertas_mfe50.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST",
+     "sensor": "Landsat",
+     "start": "2013-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stats": [
+      "mean",
+      "p50",
+      "std"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       1000,
+       1200,
+       1400,
+       1600,
+       1800,
+       2000,
+       2200,
+       2400,
+       2600,
+       2800,
+       3000,
+       3200
+      ]
+     },
+     "where": [
+      {
+       "variable": "ASPECT",
+       "sensor": "Copernicus",
+       "min": 135,
+       "max": 225
+      }
+     ]
+    },
+    "python": "mo.region_stats(region={\"file\": \"cubiertas_mfe50.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST\", sensor=\"Landsat\", start=\"2013-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stats=[\"mean\", \"p50\", \"std\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000, 3200]}, where=[{\"variable\": \"ASPECT\", \"sensor\": \"Copernicus\", \"min\": 135, \"max\": 225}])"
+   },
+   "ylabel": "[°C]",
+   "stats": [
+    "mean",
+    "p50",
+    "std"
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    11,
+    12,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "ASPECT",
+     "title": "ASPECT: aspect",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#aspect-aspect",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#aspect-orientación"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
+   "caption": "LST media de julio-agosto por cubierta y banda de altitud en las umbrías (la otra mitad de la umbría, de 315 a 360°, es otra llamada; el informe suma las dos ponderando por píxeles). Las diferencias entre cubiertas son menores que en las solanas.",
+   "tool": "region_stats",
+   "csv": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.csv",
+   "png": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "cubiertas_mfe50.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST",
+     "sensor": "Landsat",
+     "start": "2013-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stats": [
+      "mean",
+      "p50",
+      "std"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       1000,
+       1200,
+       1400,
+       1600,
+       1800,
+       2000,
+       2200,
+       2400,
+       2600,
+       2800,
+       3000,
+       3200
+      ]
+     },
+     "where": [
+      {
+       "variable": "ASPECT",
+       "sensor": "Copernicus",
+       "min": 0,
+       "max": 45
+      }
+     ]
+    },
+    "python": "mo.region_stats(region={\"file\": \"cubiertas_mfe50.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST\", sensor=\"Landsat\", start=\"2013-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stats=[\"mean\", \"p50\", \"std\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000, 3200]}, where=[{\"variable\": \"ASPECT\", \"sensor\": \"Copernicus\", \"min\": 0, \"max\": 45}])"
+   },
+   "ylabel": "[°C]",
+   "stats": [
+    "mean",
+    "p50",
+    "std"
+   ],
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    11,
+    12,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "ASPECT",
+     "title": "ASPECT: aspect",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#aspect-aspect",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#aspect-orientación"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
+   "caption": "LST nocturna media de julio-agosto (ECOSTRESS, de 22 a 04 h, 70 m) en las solanas. El templado nocturno del pinar denso crece con la cota: de −0,3/−0,1 °C a 1.000-1.200 m a +1,0/+1,4 °C a 1.800-2.000 m frente al pastizal-matorral. ECOSTRESS tiene pocas noches despejadas (mediana de 1,8 por píxel y verano): son medias de pocas pasadas, a horas distintas. Aviso de MonitorEO: sus imágenes empiezan el 2018-07-09 (8 días del periodo sin datos).",
+   "tool": "region_stats",
+   "csv": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.csv",
+   "png": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "cubiertas_mfe50.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "start": "2018-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stats": [
+      "mean",
+      "p50",
+      "std"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       1000,
+       1200,
+       1400,
+       1600,
+       1800,
+       2000,
+       2200,
+       2400,
+       2600,
+       2800,
+       3000,
+       3200
+      ]
+     },
+     "where": [
+      {
+       "variable": "ASPECT",
+       "sensor": "Copernicus",
+       "min": 135,
+       "max": 225
+      }
+     ]
+    },
+    "python": "mo.region_stats(region={\"file\": \"cubiertas_mfe50.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST_NIGHT\", sensor=\"ECOSTRESS\", start=\"2018-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stats=[\"mean\", \"p50\", \"std\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000, 3200]}, where=[{\"variable\": \"ASPECT\", \"sensor\": \"Copernicus\", \"min\": 135, \"max\": 225}])"
+   },
+   "ylabel": "[°C]",
+   "stats": [
+    "mean",
+    "p50",
+    "std"
+   ],
+   "references": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "ASPECT",
+     "title": "ASPECT: aspect",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#aspect-aspect",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#aspect-orientación"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
+   "caption": "LST nocturna media de diciembre-febrero (ECOSTRESS) en las umbrías de 0 a 45°. En invierno el pinar denso está de media 1,25 °C más templado que el pastizal-matorral, y hasta +2,0 °C a 1.800 m en umbría.",
+   "tool": "region_stats",
+   "csv": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.csv",
+   "png": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "cubiertas_mfe50.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "start": "2018-12-01",
+     "end": "2025-02-28",
+     "season": [
+      "12-01",
+      "02-28"
+     ],
+     "metric": "mean",
+     "stats": [
+      "mean",
+      "p50",
+      "std"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       1000,
+       1200,
+       1400,
+       1600,
+       1800,
+       2000,
+       2200,
+       2400,
+       2600,
+       2800,
+       3000,
+       3200
+      ]
+     },
+     "where": [
+      {
+       "variable": "ASPECT",
+       "sensor": "Copernicus",
+       "min": 0,
+       "max": 45
+      }
+     ]
+    },
+    "python": "mo.region_stats(region={\"file\": \"cubiertas_mfe50.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST_NIGHT\", sensor=\"ECOSTRESS\", start=\"2018-12-01\", end=\"2025-02-28\", season=[\"12-01\", \"02-28\"], metric=\"mean\", stats=[\"mean\", \"p50\", \"std\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [1000, 1200, 1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800, 3000, 3200]}, where=[{\"variable\": \"ASPECT\", \"sensor\": \"Copernicus\", \"min\": 0, \"max\": 45}])"
+   },
+   "ylabel": "[°C]",
+   "stats": [
+    "mean",
+    "p50",
+    "std"
+   ],
+   "references": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "ASPECT",
+     "title": "ASPECT: aspect",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#aspect-aspect",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#aspect-orientación"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Diferencia de cada cubierta con el pastizal-matorral cada día, de día y de noche, y en los días extremos (MODIS 2003-2025, MonitorEO 0.3.100)",
+   "caption": "ΔLST diaria en celdas MODIS homogéneas (75 % o más de una cubierta) de la misma banda y orientación, con MODIS reducido en su propia rejilla (recálculo con MonitorEO 0.3.100): media, mediana, días extremos (el 5 % más cálido del abierto en verano o el 5 % más frío en invierno sin nieve), pendiente de la cubierta frente al abierto (menos de 1: amortigua) y días de olas de calor de AEMET. Pinar denso de día en verano: −2,54 °C de media, −3,98 en los días más calurosos, pendiente 0,70; en las noches de invierno más frías, +1,61 (Terra) y +2,24 °C (Aqua). La fila del encinar no es fiable (siguiente tabla).",
+   "tool": null,
+   "csv": "data/delta_lst_modis_celdas_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    11
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "table",
+   "title": "El encinar, más fresco con Landsat y no con MODIS (verano 2013-2025, 10 parejas de estratos)",
+   "caption": "Encinar − pastizal-matorral de su banda y orientación según el sensor, la hora y el lugar, antes (MonitorEO 0.3.98) y después del recálculo (0.3.100). En las mismas celdas MODIS, Landsat da el encinar 1,30 °C más fresco, mientras MODIS lo da 0,44 °C (Aqua) y 0,10 °C (Terra) más cálido: la discrepancia se reduce, pero no se resuelve. Para el encinar vale Landsat.",
+   "tool": null,
+   "csv": "data/verificacion_encinar.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    11
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Oscilación diaria de la superficie en verano por cubierta (MODIS Aqua 13:30 − 01:30, 1.400-2.200 m)",
+   "caption": "Diferencia entre la LST de las 13:30 y la de las 01:30 del mismo día de julio-agosto (recálculo con MonitorEO 0.3.100): 19,7 °C en el pinar claro y 20,0 en el pinar denso, frente a 23,7 en el pastizal-matorral y 25,1 en el herbazal (el suelo desnudo, con una sola celda).",
+   "tool": null,
+   "csv": "data/amplitud_dia_noche_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    11
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Temperatura de la superficie frente a la del aire del modelo HighResClimNevada (1.600-2.200 m, 2003-2022)",
+   "caption": "LST de MODIS de cada cubierta frente a la temperatura máxima (de día) o mínima (de noche) del aire del mismo día de HighResClimNevada (WRF, 1 km): diferencia media, diferencia en los días extremos del aire (tasmax en su percentil 95 o más; tasmin en su percentil 5 o menos) y pendiente. En los días de aire más caluroso, +7,0 °C en el pinar denso frente a +9,6 °C en el pastizal-matorral. El aire es un modelo con su propia vegetación, no una medida.",
+   "tool": null,
+   "csv": "data/lst_frente_aire_1600_2200_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    11
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
+   "caption": "LST de MODIS Aqua (13:30) cada 16 días de julio-agosto y su anomalía estandarizada (z) frente a 2003-2025 (recálculo con MonitorEO 0.3.100). Los episodios cálidos y fríos coinciden en las dos cubiertas: el 1 de julio de 2015 (ola de calor de AEMET), z = 2,02 en el pastizal-matorral y 2,19 en el pinar denso. El pinar no «se libra» de las olas: parte de un nivel más fresco. Desde 2023 Aqua pasa cada vez más tarde.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.csv",
+   "png": "files/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.png",
+   "unit": "°C",
+   "step": "16-day",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MYD11A1",
+     "start": "2003-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "step": "16-day",
+     "threshold": 1.5
+    },
+    "python": "mo.anomalies(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST\", sensor=\"Modis\", collection=\"MODIS/061/MYD11A1\", start=\"2003-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], step=\"16-day\", threshold=1.5)"
+   },
+   "references": [
+    6,
+    7,
+    11,
+    14,
+    15,
+    16
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
+   "caption": "LST nocturna de MODIS Terra (22:30) cada 16 días de julio-agosto y su z. Los episodios cálidos se agrupan en 2022-2025 (en el pinar denso, episodios en 2022, 2023, 2024 y 2025), en parte porque desde 2022 Terra pasa cada vez más temprano: no son solo noches más cálidas.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.csv",
+   "png": "files/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.png",
+   "unit": "°C",
+   "step": "16-day",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "pares_1600_2000.gpkg",
+      "name_field": "cubierta"
+     },
+     "variable": "LST_NIGHT",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD11A1",
+     "start": "2003-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "step": "16-day",
+     "threshold": 1.5
+    },
+    "python": "mo.anomalies(region={\"file\": \"pares_1600_2000.gpkg\", \"name_field\": \"cubierta\"}, variable=\"LST_NIGHT\", sensor=\"Modis\", collection=\"MODIS/061/MOD11A1\", start=\"2003-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], step=\"16-day\", threshold=1.5)"
+   },
+   "references": [
+    6,
+    8,
+    11,
+    14,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "chart",
+   "chart": "transect",
+   "title": "Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
+   "caption": "LST media de julio-agosto cada 150 m a lo largo de 10,8 km, de 1.650 m al Veleta. De día no sigue la cota: oscila entre 26,5 y 38,1 °C según la cubierta que cruza (26,5-27,9 °C a 2.135-2.155 m y 38,1 °C a 2.090 m; no se ha cruzado cada punto con el MFE50).",
+   "tool": "transect",
+   "csv": "data/transect_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
+   "png": "files/transect_LST_Landsat_mean_2013-07-01_2025-08-31.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "transect",
+    "args": {
+     "line": [
+      [
+       -3.4425,
+       37.1323
+      ],
+      [
+       -3.3667,
+       37.0563
+      ]
+     ],
+     "variable": "LST",
+     "sensor": "Landsat",
+     "start": "2013-07-01",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "spacing": 150
+    },
+    "python": "mo.transect(line=[[-3.4425, 37.1323], [-3.3667, 37.0563]], variable=\"LST\", sensor=\"Landsat\", start=\"2013-07-01\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", spacing=150)"
+   },
+   "ylabel": "[°C]",
+   "references": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    11,
+    12,
+    18
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "transect",
+   "title": "Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
+   "caption": "LST nocturna media de julio-agosto a lo largo del mismo perfil: de noche sí baja con la cota, de 16,2 °C a 1.645 m a 6,0 °C a 3.266 m.",
+   "tool": "transect",
+   "csv": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.csv",
+   "png": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "transect",
+    "args": {
+     "line": [
+      [
+       -3.4425,
+       37.1323
+      ],
+      [
+       -3.3667,
+       37.0563
+      ]
+     ],
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "start": "2018-07-09",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "spacing": 150
+    },
+    "python": "mo.transect(line=[[-3.4425, 37.1323], [-3.3667, 37.0563]], variable=\"LST_NIGHT\", sensor=\"ECOSTRESS\", start=\"2018-07-09\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", spacing=150)"
+   },
+   "ylabel": "[°C]",
+   "references": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    18
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "transect",
+   "title": "Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
+   "caption": "LST nocturna media de julio-agosto a lo largo de 10,5 km: de 14,4 °C a 1.933 m a 4,3 °C en el Mulhacén. De día, Landsat no da valores por encima de unos 2.580 m en este perfil (nieve o nubes filtradas en todos los veranos).",
+   "tool": "transect",
+   "csv": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.csv",
+   "png": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.png",
+   "unit": "°C",
+   "step": null,
+   "call": {
+    "tool": "transect",
+    "args": {
+     "line": [
+      [
+       -3.33,
+       36.96
+      ],
+      [
+       -3.3114,
+       37.0533
+      ]
+     ],
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "start": "2018-07-09",
+     "end": "2025-08-31",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "spacing": 150
+    },
+    "python": "mo.transect(line=[[-3.33, 36.96], [-3.3114, 37.0533]], variable=\"LST_NIGHT\", sensor=\"ECOSTRESS\", start=\"2018-07-09\", end=\"2025-08-31\", season=[\"07-01\", \"08-31\"], metric=\"mean\", spacing=150)"
+   },
+   "ylabel": "[°C]",
+   "references": [
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    18
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
+   "caption": "Imágenes y observaciones válidas por píxel de ECOSTRESS de noche en julio-agosto: mediana de 1,8 por píxel y verano, con 2 veranos sin datos. Las medias nocturnas de ECOSTRESS son de pocas pasadas. Aviso de MonitorEO: sus imágenes empiezan el 2018-07-09.",
+   "tool": "image_count",
+   "csv": "data/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.csv",
+   "png": "files/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "image_count",
+    "args": {
+     "region": {
+      "wdpa_id": 555588878
+     },
+     "variable": "LST_NIGHT",
+     "sensor": "ECOSTRESS",
+     "start": "2018-07-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ]
+    },
+    "python": "mo.image_count(region={\"wdpa_id\": 555588878}, variable=\"LST_NIGHT\", sensor=\"ECOSTRESS\", start=\"2018-07-01\", end=\"2025-08-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
+   },
+   "references": [
+    4,
+    6,
+    9,
+    10,
+    11,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LST_NIGHT",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
+   "caption": "Imágenes y observaciones válidas por píxel de la LST de Landsat 8/9 en julio-agosto: mediana de 4,0 por píxel y verano en 13 veranos.",
+   "tool": "image_count",
+   "csv": "data/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.csv",
+   "png": "files/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "image_count",
+    "args": {
+     "region": {
+      "wdpa_id": 555588878
+     },
+     "variable": "LST",
+     "sensor": "Landsat",
+     "start": "2013-07-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ]
+    },
+    "python": "mo.image_count(region={\"wdpa_id\": 555588878}, variable=\"LST\", sensor=\"Landsat\", start=\"2013-07-01\", end=\"2025-08-31\", step=\"annual\", season=[\"07-01\", \"08-31\"])"
+   },
+   "references": [
+    1,
+    2,
+    5,
+    6,
+    11,
+    13
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/delta_lst_landsat_ecostress.csv",
+   "title": "Table (CSV): Cuánto más fresca (de día) o templada (de noche) está la superficie de cada cubierta que el pastizal-matorral (Landsat y ECOSTRESS)",
+   "type": "CSV",
+   "bytes": 1929
+  },
+  {
+   "path": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
+   "type": "CSV",
+   "bytes": 11652
+  },
+  {
+   "path": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de día en verano, en las solanas (Landsat 8/9, 2013-2025)",
+   "type": "PNG",
+   "bytes": 133106
+  },
+  {
+   "path": "data/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.csv",
+   "title": "Table (CSV): Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
+   "type": "CSV",
+   "bytes": 11390
+  },
+  {
+   "path": "files/zones_LST_Landsat_mean_2013-07-01_2025-08-31-2.png",
+   "title": "Chart (PNG): Lo mismo en las umbrías (orientaciones de 0 a 45°; Landsat 8/9, verano 2013-2025)",
+   "type": "PNG",
+   "bytes": 126860
+  },
+  {
+   "path": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
+   "type": "CSV",
+   "bytes": 12612
+  },
+  {
+   "path": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en verano, en las solanas (ECOSTRESS, 2018-2025)",
+   "type": "PNG",
+   "bytes": 124596
+  },
+  {
+   "path": "data/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.csv",
+   "title": "Table (CSV): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
+   "type": "CSV",
+   "bytes": 12283
+  },
+  {
+   "path": "files/zones_LST_NIGHT_ECOSTRESS_mean_2018-12-01_2025-02-28.png",
+   "title": "Chart (PNG): Temperatura de la superficie de cada cubierta por banda de altitud, de noche en invierno, en las umbrías (ECOSTRESS, 2018/19-2024/25)",
+   "type": "PNG",
+   "bytes": 121533
+  },
+  {
+   "path": "data/delta_lst_modis_celdas_0_3_100.csv",
+   "title": "Table (CSV): Diferencia de cada cubierta con el pastizal-matorral cada día, de día y de noche, y en los días extremos (MODIS 2003-2025, MonitorEO 0.3.100)",
+   "type": "CSV",
+   "bytes": 3160
+  },
+  {
+   "path": "data/verificacion_encinar.csv",
+   "title": "Table (CSV): El encinar, más fresco con Landsat y no con MODIS (verano 2013-2025, 10 parejas de estratos)",
+   "type": "CSV",
+   "bytes": 381
+  },
+  {
+   "path": "data/amplitud_dia_noche_0_3_100.csv",
+   "title": "Table (CSV): Oscilación diaria de la superficie en verano por cubierta (MODIS Aqua 13:30 − 01:30, 1.400-2.200 m)",
+   "type": "CSV",
+   "bytes": 356
+  },
+  {
+   "path": "data/lst_frente_aire_1600_2200_0_3_100.csv",
+   "title": "Table (CSV): Temperatura de la superficie frente a la del aire del modelo HighResClimNevada (1.600-2.200 m, 2003-2022)",
+   "type": "CSV",
+   "bytes": 4390
+  },
+  {
+   "path": "data/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
+   "type": "CSV",
+   "bytes": 31826
+  },
+  {
+   "path": "files/anomalies_LST_Modis_16-day_2003-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Anomalías de la temperatura de la superficie de día en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Aqua, 2003-2025)",
+   "type": "PNG",
+   "bytes": 45562
+  },
+  {
+   "path": "data/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
+   "type": "CSV",
+   "bytes": 33099
+  },
+  {
+   "path": "files/anomalies_LST_NIGHT_Modis_16-day_2003-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Anomalías de la temperatura de la superficie de noche en verano, pinar denso y pastizal-matorral de 1.600-2.000 m (MODIS Terra, 2003-2025)",
+   "type": "PNG",
+   "bytes": 45420
+  },
+  {
+   "path": "data/transect_LST_Landsat_mean_2013-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
+   "type": "CSV",
+   "bytes": 7605
+  },
+  {
+   "path": "files/transect_LST_Landsat_mean_2013-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Perfil de la temperatura de la superficie de día en la cara norte, de Güéjar Sierra al Veleta (Landsat, verano 2013-2025)",
+   "type": "PNG",
+   "bytes": 75784
+  },
+  {
+   "path": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.csv",
+   "title": "Table (CSV): Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
+   "type": "CSV",
+   "bytes": 8206
+  },
+  {
+   "path": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31.png",
+   "title": "Chart (PNG): Perfil de la temperatura de la superficie de noche en la cara norte (ECOSTRESS, verano 2018-2025)",
+   "type": "PNG",
+   "bytes": 57278
+  },
+  {
+   "path": "data/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.csv",
+   "title": "Table (CSV): Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
+   "type": "CSV",
+   "bytes": 7951
+  },
+  {
+   "path": "files/transect_LST_NIGHT_ECOSTRESS_mean_2018-07-09_2025-08-31-2.png",
+   "title": "Chart (PNG): Perfil de la temperatura de la superficie de noche en la cara sur, del pinar sobre la Alpujarra al Mulhacén (ECOSTRESS, verano 2018-2025)",
+   "type": "PNG",
+   "bytes": 58046
+  },
+  {
+   "path": "data/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
+   "type": "CSV",
+   "bytes": 775
+  },
+  {
+   "path": "files/image_count_LST_NIGHT_ECOSTRESS_annual_2018-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Noches despejadas de ECOSTRESS cada verano en el espacio natural (2018-2025)",
+   "type": "PNG",
+   "bytes": 43502
+  },
+  {
+   "path": "data/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.csv",
+   "title": "Table (CSV): Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
+   "type": "CSV",
+   "bytes": 1344
+  },
+  {
+   "path": "files/image_count_LST_Landsat_annual_2013-07-01_2025-08-31.png",
+   "title": "Chart (PNG): Observaciones válidas de Landsat 8/9 cada verano en el espacio natural (2013-2025)",
+   "type": "PNG",
+   "bytes": 47984
+  },
+  {
+   "path": "files/delta_landsat_ecostress_bandas.csv",
+   "title": "ΔLST de cada cubierta frente al abierto por banda de altitud y orientación (Landsat y ECOSTRESS; CSV)",
+   "type": "CSV",
+   "bytes": 105470
+  },
+  {
+   "path": "files/delta_modis_celdas.csv",
+   "title": "ΔLST de MODIS por cubierta y abierto de referencia, todas las cifras (recálculo 0.3.100; CSV)",
+   "type": "CSV",
+   "bytes": 7952
+  },
+  {
+   "path": "files/comparacion_0_3_98_vs_0_3_100.csv",
+   "title": "Cifras de MODIS antes y después del recálculo con MonitorEO 0.3.100 (CSV)",
+   "type": "CSV",
+   "bytes": 14645
+  },
+  {
+   "path": "files/lst_frente_aire_wrf.csv",
+   "title": "LST frente al aire de HighResClimNevada, todas las bandas (recálculo 0.3.100; CSV)",
+   "type": "CSV",
+   "bytes": 18031
+  },
+  {
+   "path": "files/olas_calor_aemet.csv",
+   "title": "Olas de calor de AEMET que afectaron a Granada, 2003-2024 (CSV; AEMET, Zenodo)",
+   "type": "CSV",
+   "bytes": 1864
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Cook, M., Schott, J., Mandel, J., & Raqueno, N. (2014). Development of an operational calibration methodology for the Landsat thermal data archive and initial testing of the atmospheric compensation component of a Land Surface Temperature (LST) product from the archive. Remote Sensing, 6(11), 11244–11266.",
+   "doi": "10.3390/rs61111244",
+   "url": "https://doi.org/10.3390/rs61111244"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Fisher, J. B., Lee, B., Purdy, A. J., Halverson, G. H., Dohlen, M. B., Cawse-Nicholson, K., Wang, A., Anderson, R. G., Aragon, B., Arain, M. A., Baldocchi, D. D., Baker, J. M., Barral, H., Bernacchi, C. J., Bernhofer, C., Biraud, S. C., Bohrer, G., Brunsell, N., Cappelaere, B., et al. (2020). ECOSTRESS: NASA's next generation mission to measure evapotranspiration from the International Space Station. Water Resources Research, 56(4), e2019WR026058.",
+   "doi": "10.1029/2019WR026058",
+   "url": "https://doi.org/10.1029/2019WR026058"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Aqua Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Hook, S., & Hulley, G. (2022). ECOSTRESS Tiled Land Surface Temperature and Emissivity Instantaneous L2 Global 70 m v002 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/ECOSTRESS/ECO_L2T_LSTE.002",
+   "url": "https://doi.org/10.5067/ECOSTRESS/ECO_L2T_LSTE.002"
+  },
+  {
+   "citation": "Hulley, G. C., Gottsche, F. M., Rivera, G., Hook, S. J., Freepartner, R. J., Martin, M. A., Cawse-Nicholson, K., & Johnson, W. R. (2022). Validation and quality assessment of the ECOSTRESS Level-2 land surface temperature and emissivity product. IEEE Transactions on Geoscience and Remote Sensing, 60, 1–23.",
+   "doi": "10.1109/TGRS.2021.3079879",
+   "url": "https://doi.org/10.1109/TGRS.2021.3079879"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Wan, Z. (2014). New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product. Remote Sensing of Environment, 140, 36–45.",
+   "doi": "10.1016/j.rse.2013.08.027",
+   "url": "https://doi.org/10.1016/j.rse.2013.08.027"
+  },
+  {
+   "citation": "Wan, Z., & Dozier, J. (1996). A generalized split-window algorithm for retrieving land-surface temperature from space. IEEE Transactions on Geoscience and Remote Sensing, 34(4), 892–905.",
+   "doi": "10.1109/36.508406",
+   "url": "https://doi.org/10.1109/36.508406"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Aqua Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD11A1.061"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD11A1.061"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  },
+  {
+   "citation": "Zevenbergen, L. W., & Thorne, C. R. (1987). Quantitative analysis of land surface topography. Earth Surface Processes and Landforms, 12(1), 47–56.",
+   "doi": "10.1002/esp.3290120107",
+   "url": "https://doi.org/10.1002/esp.3290120107"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "ECOSTRESS data courtesy of NASA Land Processes Distributed Active Archive Center (LP DAAC)"
+ ]
+}

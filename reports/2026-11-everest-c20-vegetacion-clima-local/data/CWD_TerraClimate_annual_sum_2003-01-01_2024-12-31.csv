@@ -1,0 +1,23 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Sierra Nevada,2003-01-01,612.6048602579461,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2004-01-01,519.3626685750152,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2005-01-01,603.3845227656603,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2006-01-01,497.1222963263409,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2007-01-01,472.7490704089362,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2008-01-01,438.7180162403267,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2009-01-01,564.5085006119001,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2010-01-01,465.28178638979904,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2011-01-01,534.0427739224798,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2012-01-01,539.539958787169,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2013-01-01,528.5606324753427,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2014-01-01,531.8148564446394,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2015-01-01,562.305215723159,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2016-01-01,622.9390235360222,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2017-01-01,646.4858506354713,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2018-01-01,472.7539812605128,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2019-01-01,631.2033954477149,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2020-01-01,589.8046548762729,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2021-01-01,608.8961018973517,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2022-01-01,697.9207923981096,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2023-01-01,558.9278079963865,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0
+Sierra Nevada,2024-01-01,635.4726752891568,71,12,CWD,TerraClimate,annual,sum,mean,mm,4638.0

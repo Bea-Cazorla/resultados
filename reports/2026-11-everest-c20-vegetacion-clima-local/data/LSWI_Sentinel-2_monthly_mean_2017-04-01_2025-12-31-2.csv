@@ -1,0 +1,316 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+affected,2017-04-01,0.0548000516148138,67406,5,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-05-01,0.10570829667875388,67406,7,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-06-01,0.0706938439101694,67406,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-07-01,0.03489070478619572,67406,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-08-01,0.017036808329768525,67406,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-09-01,0.018429979413934112,67406,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-10-01,0.026816171509237246,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-11-01,0.06388098549889745,67406,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2017-12-01,0.0711773587955452,67406,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-01-01,0.0651143369563122,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-02-01,0.08683572943885752,67334,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-03-01,0.11436127337811862,54487,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-04-01,0.028894824366002922,67398,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-05-01,0.09883612939237892,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-06-01,0.1141046046501404,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-07-01,0.10803872060805816,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-08-01,0.06754762308364712,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-09-01,0.06802959787634973,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-10-01,0.10124585573390153,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-11-01,0.10226041177988036,66036,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2018-12-01,0.09155261420011701,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-01-01,0.09693170628196433,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-02-01,0.1086252383603316,67401,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-03-01,0.06536057501423767,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-04-01,0.0801094308949244,62820,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-05-01,0.10727120724968513,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-06-01,0.12288472852391746,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-07-01,0.07519943822212209,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-08-01,0.06180245908209549,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-09-01,0.05701033555320618,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-10-01,0.06574943974659159,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-11-01,0.1095230690264092,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2019-12-01,0.07061800458444954,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-01-01,0.1237326028379931,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-02-01,0.06701857422619485,67399,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-03-01,0.06430485734922387,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-04-01,0.13604829508766222,36430,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-05-01,0.11783731194714392,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-06-01,0.16669173051752573,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-07-01,0.09038410732904589,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-08-01,0.053028805127790526,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-09-01,0.08312489149888204,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-10-01,0.0830176711278755,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-11-01,0.09695412383158074,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2020-12-01,0.11379203521236911,67376,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-01-01,0.11671425674582755,67246,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-02-01,0.12063676142043597,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-03-01,0.058138385257267555,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-04-01,0.06802168885717168,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-05-01,0.1075995806786437,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-06-01,0.15624816343724543,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-07-01,0.10854345568483016,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-08-01,0.07023302652080449,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-09-01,0.05804928158585746,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-10-01,0.06251357867636222,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-11-01,0.06003773333592427,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2021-12-01,0.056481942904833035,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-01-01,0.06638918595387451,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-02-01,0.025775128020277864,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-03-01,0.17048639441207872,50144,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-04-01,0.054023280076403835,65396,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-05-01,0.07558617847036436,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-06-01,0.1056548200269466,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-07-01,0.06904936793531982,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-08-01,0.04083373045147962,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-09-01,0.04195100350256476,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-10-01,0.03615924243011677,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-11-01,0.06164048719123016,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2022-12-01,0.051391641508137055,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-01-01,0.06335349463955682,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-02-01,0.05384237244171181,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-03-01,0.036875524492387166,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-04-01,0.04795791684938536,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-05-01,0.07289125872381925,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-06-01,0.08413690194434618,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-07-01,0.07008408660388891,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-08-01,0.026033398789205776,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-09-01,0.017532159651267924,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-10-01,0.04088267975842736,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-11-01,0.060920905182884975,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2023-12-01,0.07355746445312007,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-01-01,0.1166604237301772,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-02-01,0.09838808749989182,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-03-01,0.21024535917109383,58156,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-04-01,0.08526942657144684,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-05-01,0.12487151618482681,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-06-01,0.1258877892788278,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-07-01,0.07334369067924257,67406,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-08-01,0.046767460306295236,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-09-01,0.05361935695818835,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-10-01,0.06002323829593592,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-11-01,0.06398371795506277,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2024-12-01,0.07662270710943475,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-01-01,0.11200364448668926,67406,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-02-01,0.07893482062847888,67406,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-03-01,0.036432065921940406,65722,16,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-04-01,0.05322993063986616,65477,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-05-01,0.0894572684073064,67406,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-06-01,0.09003849959507156,67406,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-07-01,0.047210383560886165,67406,20,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-08-01,0.02085489263157867,67406,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-09-01,0.018319744436566393,67406,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-10-01,0.015494469829488874,67406,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-11-01,0.04123686595522377,67406,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected,2025-12-01,0.09518953655611732,67406,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-04-01,0.04062835579629,67217,5,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-05-01,0.10852173322934201,67217,7,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-06-01,0.10112039643712341,67217,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-07-01,0.07108031818895522,67217,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-08-01,0.05578050671237866,67217,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-09-01,0.05811284304839523,67217,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-10-01,0.06625181569115157,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-11-01,0.09432449008236936,67217,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2017-12-01,0.08746712452369135,67217,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-01-01,0.09076846121134054,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-02-01,0.12283312410717134,65948,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-03-01,0.16886428432485626,52157,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-04-01,0.05934769789726909,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-05-01,0.06121540459826022,67164,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-06-01,0.09635013926037936,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-07-01,0.11543841330122499,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-08-01,0.08534989142005471,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-09-01,0.09124696506229037,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-10-01,0.11254840783907104,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-11-01,0.11419303359676862,64099,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2018-12-01,0.08171245179664448,67197,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-01-01,0.10056003799128248,67211,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-02-01,0.12337784287490726,65011,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-03-01,0.04158092032310852,67179,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-04-01,0.056884828651684906,65001,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-05-01,0.08034349178434735,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-06-01,0.11829539068504184,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-07-01,0.0812593596334629,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-08-01,0.07234973369836274,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-09-01,0.07736881291950158,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-10-01,0.08749750865136992,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-11-01,0.1338684118519572,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2019-12-01,0.08298581400581505,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-01-01,0.12130309594080559,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-02-01,0.06650120753353211,66958,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-03-01,0.04718321954054718,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-04-01,0.1206802328171412,59356,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-05-01,0.09250480906097125,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-06-01,0.155354905112546,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-07-01,0.10559129865637577,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-08-01,0.07647943360264467,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-09-01,0.10184963914479135,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-10-01,0.11336232493044768,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-11-01,0.10432890353697069,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2020-12-01,0.13651403175973403,66764,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-01-01,0.1655031872476558,66386,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-02-01,0.12810328607909513,67170,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-03-01,0.04960424080564064,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-04-01,0.042206461020388907,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-05-01,0.07683018629534255,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-06-01,0.1435205754475609,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-07-01,0.11831148266423018,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-08-01,0.08690809647648406,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-09-01,0.08581817480600779,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-10-01,0.090020096528502,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-11-01,0.08140987775330621,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2021-12-01,0.07343932552569091,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-01-01,0.08774606541847708,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-02-01,0.04439400851460393,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-03-01,0.14027464300347986,33403,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-04-01,0.06690550157093131,66463,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-05-01,0.06706875834156793,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-06-01,0.10874220506677464,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-07-01,0.08220676678531764,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-08-01,0.06476951203616008,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-09-01,0.07467096307330755,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-10-01,0.07475856947770813,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-11-01,0.0969061400826327,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2022-12-01,0.0738143426341136,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-01-01,0.09532447450789683,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-02-01,0.069006543821339,67182,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-03-01,0.04110175023381907,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-04-01,0.04061193015712397,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-05-01,0.08815820213504759,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-06-01,0.09034643078674505,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-07-01,0.08408184502720575,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-08-01,0.05804398035686545,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-09-01,0.051977677350570545,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-10-01,0.07331023536229772,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-11-01,0.08083582748097089,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2023-12-01,0.07855021304055465,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-01-01,0.13059627385273626,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-02-01,0.08464914447410486,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-03-01,0.19162444276036977,52377,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-04-01,0.05476686757972525,67172,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-05-01,0.10531784064891712,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-06-01,0.12389991188422525,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-07-01,0.09179040362123715,67217,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-08-01,0.07141141620726128,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-09-01,0.08559552909988709,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-10-01,0.09463600534208506,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-11-01,0.09027204282470763,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2024-12-01,0.0797338660782527,67217,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-01-01,0.1275968632507796,67217,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-02-01,0.09357110301731504,66710,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-03-01,0.08134608168171951,63503,16,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-04-01,0.05121535572720023,66538,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-05-01,0.07013080320073109,67217,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-06-01,0.09158417682727137,67217,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-07-01,0.07351815778834274,67217,20,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-08-01,0.0526816037068548,67217,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-09-01,0.05183938771272503,67217,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-10-01,0.058675869121586004,67217,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-11-01,0.08433278761550642,67217,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+control,2025-12-01,0.14774762185186394,67217,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-04-01,0.014171695818523802,,5,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-05-01,-0.002813436550588133,,7,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-06-01,-0.030426552526954004,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-07-01,-0.036189613402759495,,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-08-01,-0.03874369838261013,,9,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-09-01,-0.03968286363446112,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-10-01,-0.03943564418191432,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-11-01,-0.030443504583471906,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2017-12-01,-0.016289765728146152,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-01-01,-0.025654124255028332,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-02-01,-0.03599739466831382,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-03-01,-0.05450301094673764,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-04-01,-0.03045287353126617,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-05-01,0.037620724794118696,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-06-01,0.01775446538976104,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-07-01,-0.007399692693166829,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-08-01,-0.017802268336407592,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-09-01,-0.02321736718594064,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-10-01,-0.011302552105169505,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-11-01,-0.011932621816888256,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2018-12-01,0.009840162403472533,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-01-01,-0.0036283317093181444,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-02-01,-0.014752604514575662,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-03-01,0.02377965469112915,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-04-01,0.023224602243239488,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-05-01,0.026927715465337773,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-06-01,0.004589337838875621,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-07-01,-0.0060599214113408045,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-08-01,-0.010547274616267255,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-09-01,-0.020358477366295404,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-10-01,-0.02174806890477833,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-11-01,-0.024345342825547997,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2019-12-01,-0.012367809421365505,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-01-01,0.0024295068971875167,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-02-01,0.0005173666926627379,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-03-01,0.017121637808676683,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-04-01,0.015368062270521024,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-05-01,0.02533250288617267,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-06-01,0.011336825404979739,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-07-01,-0.01520719132732988,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-08-01,-0.023450628474854143,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-09-01,-0.018724747645909312,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-10-01,-0.030344653802572175,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-11-01,-0.007374779705389953,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2020-12-01,-0.022721996547364925,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-01-01,-0.048788930501828254,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-02-01,-0.007466524658659157,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-03-01,0.008534144451626917,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-04-01,0.02581522783678277,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-05-01,0.030769394383301146,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-06-01,0.012727587989684541,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-07-01,-0.009768026979400019,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-08-01,-0.016675069955679578,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-09-01,-0.027768893220150324,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-10-01,-0.027506517852139784,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-11-01,-0.021372144417381944,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2021-12-01,-0.016957382620857872,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-01-01,-0.021356879464602574,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-02-01,-0.018618880494326064,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-03-01,0.030211751408598858,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-04-01,-0.012882221494527474,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-05-01,0.00851742012879643,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-06-01,-0.0030873850398280417,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-07-01,-0.013157398849997823,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-08-01,-0.023935781584680453,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-09-01,-0.032719959570742786,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-10-01,-0.038599327047591364,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-11-01,-0.03526565289140254,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2022-12-01,-0.022422701125976545,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-01-01,-0.03197097986834001,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-02-01,-0.015164171379627188,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-03-01,-0.004226225741431902,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-04-01,0.007345986692261386,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-05-01,-0.015266943411228334,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-06-01,-0.006209528842398865,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-07-01,-0.013997758423316839,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-08-01,-0.03201058156765967,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-09-01,-0.034445517699302625,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-10-01,-0.03242755560387036,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-11-01,-0.01991492229808591,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2023-12-01,-0.004992748587434578,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-01-01,-0.01393585012255906,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-02-01,0.01373894302578696,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-03-01,0.018620916410724053,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-04-01,0.030502558991721593,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-05-01,0.019553675535909684,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-06-01,0.001987877394602544,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-07-01,-0.018446712941994584,,14,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-08-01,-0.024643955900966047,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-09-01,-0.03197617214169874,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-10-01,-0.03461276704614914,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-11-01,-0.026288324869644858,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2024-12-01,-0.0031111589688179453,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-01-01,-0.015593218764090339,,10,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-02-01,-0.014636282388836158,,12,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-03-01,-0.04491401575977911,,16,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-04-01,0.002014574912665934,,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-05-01,0.019326465206575313,,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-06-01,-0.0015456772321998102,,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-07-01,-0.026307774227456573,,20,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-08-01,-0.031826711075276126,,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-09-01,-0.03351964327615864,,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-10-01,-0.04318139929209713,,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-11-01,-0.04309592166028264,,17,LSWI,Sentinel-2,monthly,mean,mean,1,20.0
+affected - control,2025-12-01,-0.05255808529574661,,18,LSWI,Sentinel-2,monthly,mean,mean,1,20.0

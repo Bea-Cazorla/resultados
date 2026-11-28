@@ -1,0 +1,146 @@
+grupo,cifra,v0_3_98,v0_3_100,fichero
+delta_por_cubierta_mediana,pinar_denso d_lstd_ver,-2.652,-2.7942,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_lstd_pri,-2.9763,-3.2896,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_lstd_inv,-0.6089,-1.4464,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_lstn_ver,1.1368,1.2398,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_et_ver,1.8416,2.1115,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_alb_ver,-0.0213,-0.0215,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_denso d_alb_inv,-0.0224,-0.0279,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_lstd_ver,-1.2744,-1.5812,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_lstd_pri,-1.1863,-0.9923,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_lstd_inv,0.0161,-0.5229,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_lstn_ver,1.6827,1.5496,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_et_ver,0.8513,0.9331,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_alb_ver,-0.0121,-0.0125,tablas/resumen.json
+delta_por_cubierta_mediana,pinar_claro d_alb_inv,-0.0138,-0.0139,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_lstd_ver,-1.4512,-2.5763,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_lstd_pri,-0.9763,-1.0702,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_lstd_inv,2.3974,1.8028,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_lstn_ver,-1.4397,-1.2691,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_et_ver,6.806,7.4337,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_alb_ver,0.0042,0.0032,tablas/resumen.json
+delta_por_cubierta_mediana,robledal d_alb_inv,0.0122,0.01,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_lstd_ver,1.1991,0.5628,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_lstd_pri,0.4089,-0.0105,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_lstd_inv,-0.2245,-0.531,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_lstn_ver,-0.0525,-0.1283,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_et_ver,1.6836,1.9554,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_alb_ver,-0.014,-0.0142,tablas/resumen.json
+delta_por_cubierta_mediana,encinar d_alb_inv,-0.0172,-0.0162,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_lstd_ver,0.1459,0.1257,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_lstd_pri,1.3583,1.7102,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_lstd_inv,-1.3456,-2.0832,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_lstn_ver,1.5123,1.328,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_et_ver,0.5797,0.375,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_alb_ver,0.0046,0.0044,tablas/resumen.json
+delta_por_cubierta_mediana,matorral d_alb_inv,-0.0093,0.0204,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_lstd_ver,-0.0098,-0.001,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_lstd_pri,0.0303,-0.1231,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_lstd_inv,-0.3948,-0.2784,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_lstn_ver,1.2315,0.9238,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_et_ver,-0.2474,-0.2279,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_alb_ver,0.0023,0.0019,tablas/resumen.json
+delta_por_cubierta_mediana,herbazal d_alb_inv,-0.0011,0.0141,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_lstd_ver,-1.1608,-1.4445,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_lstd_pri,-3.3982,-0.3919,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_lstd_inv,-3.7602,-3.2841,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_lstn_ver,-0.5122,-0.8258,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_et_ver,-1.9438,-1.9865,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_alb_ver,-0.0121,-0.0122,tablas/resumen.json
+delta_por_cubierta_mediana,suelo_desnudo d_alb_inv,0.0233,-0.0107,tablas/resumen.json
+media_por_cubierta,pinar_denso alb_inv,0.1003,0.1088,tablas/resumen.json
+media_por_cubierta,pinar_denso lstd_inv,11.181,11.4555,tablas/resumen.json
+media_por_cubierta,pinar_denso lstd_ver,33.9761,33.9661,tablas/resumen.json
+media_por_cubierta,pastizal_matorral alb_inv,0.1291,0.1714,tablas/resumen.json
+media_por_cubierta,pastizal_matorral lstd_inv,10.8312,12.579,tablas/resumen.json
+media_por_cubierta,pastizal_matorral lstd_ver,35.7828,35.9189,tablas/resumen.json
+media_por_cubierta,herbazal alb_inv,0.1447,0.2186,tablas/resumen.json
+media_por_cubierta,herbazal lstd_inv,8.6398,12.245,tablas/resumen.json
+media_por_cubierta,herbazal lstd_ver,35.359,35.4196,tablas/resumen.json
+media_por_cubierta,matorral alb_inv,0.1111,0.2063,tablas/resumen.json
+media_por_cubierta,matorral lstd_inv,5.733,9.5808,tablas/resumen.json
+media_por_cubierta,matorral lstd_ver,35.0912,35.1425,tablas/resumen.json
+media_por_cubierta,suelo_desnudo alb_inv,0.1613,0.2006,tablas/resumen.json
+media_por_cubierta,suelo_desnudo lstd_inv,2.0321,6.1282,tablas/resumen.json
+media_por_cubierta,suelo_desnudo lstd_ver,33.7948,33.5417,tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB R2,0.201,0.254,tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB coef intercept (p),-0.3495 (0.1356),-0.5176 (0.022),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB coef d_et_ver (p),-0.1666 (0.0342),-0.2205 (0.0031),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB coef d_alb_ver (p),50.8073 (0.001),47.8379 (0.0009),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF R2,0.294,0.341,tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF coef intercept (p),-0.2557 (0.2585),-0.4305 (0.0483),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF coef d_et_ver (p),-0.1886 (0.0133),-0.2436 (0.0008),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF coef d_alb_ver (p),58.4332 (0.0012),57.4035 (0.0007),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF coef d_tasmax_ver (p),0.5096 (0.0051),0.4889 (0.005),tablas/resumen.json
+regresion,LSTdia_ver~ET+ALB+WRF coef d_net_radiation_ver (p),-0.0108 (0.5023),-0.0063 (0.6803),tablas/resumen.json
+regresion,LSTdia_pri~ET+ALB R2,0.03,0.136,tablas/resumen.json
+regresion,LSTdia_pri~ET+ALB coef intercept (p),-1.1286 (0.0058),-0.104 (0.7482),tablas/resumen.json
+regresion,LSTdia_pri~ET+ALB coef d_et_pri (p),-0.1016 (0.7543),-0.4592 (0.0858),tablas/resumen.json
+regresion,LSTdia_pri~ET+ALB coef d_alb_pri (p),-31.8965 (0.1835),25.5778 (0.1903),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB R2,0.177,0.167,tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB coef intercept (p),-1.5603 (0.0002),-1.1065 (0.001),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB coef d_et_inv (p),-4.2099 (0.0005),-3.3229 (0.001),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB coef d_alb_inv (p),14.9258 (0.2792),31.7475 (0.0244),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF R2,0.404,0.393,tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF coef intercept (p),-1.6051 (0.0),-1.1082 (0.0002),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF coef d_et_inv (p),-3.8938 (0.004),-3.78 (0.0005),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF coef d_alb_inv (p),11.372 (0.3681),14.337 (0.2868),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF coef d_tasmax_inv (p),2.5905 (0.0),1.9646 (0.0),tablas/resumen.json
+regresion,LSTdia_inv~ET+ALB+WRF coef d_net_radiation_inv (p),-0.1717 (0.0196),-0.2109 (0.0008),tablas/resumen.json
+regresion,LSTdia_ver~LSWI_S2+ALB R2,0.197,0.237,tablas/resumen.json
+regresion,LSTdia_ver~LSWI_S2+ALB coef intercept (p),-0.3421 (0.1484),-0.5274 (0.0219),tablas/resumen.json
+regresion,LSTdia_ver~LSWI_S2+ALB coef d_lswi_s2_ver (p),-4.9705 (0.0398),-6.3964 (0.0072),tablas/resumen.json
+regresion,LSTdia_ver~LSWI_S2+ALB coef d_alb_ver (p),32.2517 (0.067),25.5473 (0.1239),tablas/resumen.json
+correlacion,d_lstd_ver~d_et_ver,-0.24,-0.343,tablas/resumen.json
+correlacion,d_lswi_s2_ver~d_lstd_ver,-0.394,-0.457,tablas/resumen.json
+correlacion,d_lstd_pri~d_alb_pri,-0.17,0.309,tablas/resumen.json
+secos_humedos,delta_secos lstd,-3.2115,-3.3374,tablas/resumen.json
+secos_humedos,delta_secos et,2.1405,2.4611,tablas/resumen.json
+secos_humedos,delta_secos alb,-0.0232,-0.0243,tablas/resumen.json
+secos_humedos,delta_secos lai,0.7833,0.8348,tablas/resumen.json
+secos_humedos,delta_humedos lstd,-3.0009,-3.1776,tablas/resumen.json
+secos_humedos,delta_humedos et,2.4915,2.8341,tablas/resumen.json
+secos_humedos,delta_humedos alb,-0.023,-0.024,tablas/resumen.json
+secos_humedos,delta_humedos lai,0.7865,0.8395,tablas/resumen.json
+tendencia_delta,lstd_verano,0.02086 (p 0.0722),0.02752 (p 0.0566),tablas/resumen.json
+tendencia_delta,et_verano,-0.03125 (p 0.0812),-0.02993 (p 0.1265),tablas/resumen.json
+tendencia_delta,lai_anual,-0.00413 (p 0.0438),-0.00447 (p 0.0566),tablas/resumen.json
+tendencia_delta,lai_verano,-0.00467 (p 0.0292),-0.00508 (p 0.0335),tablas/resumen.json
+tendencia_delta,alb_anual,8e-05 (p 0.1715),0.00044 (p 0.0061),tablas/resumen.json
+tendencia_delta,alb_verano,6e-05 (p 0.4023),5e-05 (p 0.5304),tablas/resumen.json
+par_delta_por_mes,alb mes 1,-0.0249,-0.0407,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,lstd mes 1,-0.9977,-1.9446,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,alb mes 2,-0.0261,-0.0481,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,lstd mes 2,-1.6976,-2.7212,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,alb mes 3,-0.0174,-0.0247,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,lstd mes 3,-3.4889,-3.8249,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,alb mes 12,-0.0242,-0.0312,tablas/par_climatologia_mensual.csv
+par_delta_por_mes,lstd mes 12,-0.9111,-1.3937,tablas/par_climatologia_mensual.csv
+incendio,rec_et referencia,0.848684608001505,0.8801118395015625,llamadas/rec_et.json
+incendio,rec_et primer año,"['2006-09-01', -0.5933325927750421]","['2006-09-01', -0.7321050637156381]",llamadas/rec_et.json
+incendio,rec_et 2024,"[['2024-09-01', -0.46929528869459686]]","[['2024-09-01', -0.6441072714510774]]",llamadas/rec_et.json
+incendio,rec_et impact_mad,-19.93,-16.73,llamadas/rec_et.json
+incendio,rec_et recovered_pct,69.0,65.9,llamadas/rec_et.json
+incendio,rec_et RET_years,3.94,3.94,llamadas/rec_et.json
+incendio,rec_et sen_after (p),0.015180956652570646 (0.015),0.01290807105730082 (0.0252),llamadas/rec_et.json
+incendio,rec_albedo referencia,-0.0011506873425917053,-0.0032800348895702025,llamadas/rec_albedo.json
+incendio,rec_albedo primer año,"['2007-12-01', 0.019095395307994666]","['2008-01-01', 0.01805040443344607]",llamadas/rec_albedo.json
+incendio,rec_albedo 2024,"[['2024-12-01', 0.011283366422131944]]","[['2024-01-01', 0.010589539697485488]]",llamadas/rec_albedo.json
+incendio,rec_albedo impact_mad,16.38,5.24,llamadas/rec_albedo.json
+incendio,rec_albedo recovered_pct,39.9,-12.0,llamadas/rec_albedo.json
+incendio,rec_albedo RET_years,13.19,4.28,llamadas/rec_albedo.json
+incendio,rec_albedo sen_after (p),-0.0003306853998692824 (0.0252),-0.00010808578445491005 (0.7212),llamadas/rec_albedo.json
+incendio,rec_lst_dia referencia,0.21426775652460567,0.15795387153763593,llamadas/rec_lst_dia.json
+incendio,rec_lst_dia primer año,"['2006-04-01', 2.006263293062335]","['2006-04-01', 2.0378660142640697]",llamadas/rec_lst_dia.json
+incendio,rec_lst_dia 2024,"[['2024-04-01', 0.833371264875664]]","[['2024-04-01', 0.8029682744041401]]",llamadas/rec_lst_dia.json
+incendio,rec_lst_dia impact_mad,12.68,14.99,llamadas/rec_lst_dia.json
+incendio,rec_lst_dia recovered_pct,83.2,84.6,llamadas/rec_lst_dia.json
+incendio,rec_lst_dia RET_years,6.52,1.52,llamadas/rec_lst_dia.json
+incendio,rec_lst_dia sen_after (p),-0.04993378495813886 (0.0002),-0.05263716382114854 (0.0),llamadas/rec_lst_dia.json
+incendio,rec_lst_noche referencia,0.5026179343889678,0.5726839652188039,llamadas/rec_lst_noche.json
+incendio,rec_lst_noche primer año,"['2006-02-01', 0.146121920154343]","['2006-02-01', 0.1330992574500872]",llamadas/rec_lst_noche.json
+incendio,rec_lst_noche 2024,"[['2024-02-01', 0.18795561035295405]]","[['2024-02-01', 0.2683361181828169]]",llamadas/rec_lst_noche.json
+incendio,rec_lst_noche impact_mad,-9.03,-8.24,llamadas/rec_lst_noche.json
+incendio,rec_lst_noche recovered_pct,82.8,74.9,llamadas/rec_lst_noche.json
+incendio,rec_lst_noche RET_years,1.36,1.36,llamadas/rec_lst_noche.json
+incendio,rec_lst_noche sen_after (p),0.002425485751250546 (0.8203),0.003449472610049296 (0.7212),llamadas/rec_lst_noche.json

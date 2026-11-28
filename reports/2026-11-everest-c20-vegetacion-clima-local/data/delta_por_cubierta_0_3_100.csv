@@ -1,0 +1,8 @@
+cubierta,estratos,delta_lst_dia_verano_C,delta_lst_dia_primavera_C,delta_lst_dia_invierno_sin_nieve_C,delta_lst_noche_verano_C,delta_et_verano_kg_m2_8d,delta_albedo_verano,delta_albedo_invierno,delta_lai_verano,delta_lswi_s2_verano,delta_msi_s2_verano,delta_lswi_landsat_verano
+Pinar denso,15,-2.79,-3.29,-1.45,1.24,2.11,-0.022,-0.028,0.62,0.188,-0.296,0.195
+Pinar claro,10,-1.58,-0.99,-0.52,1.55,0.93,-0.012,-0.014,0.14,0.081,-0.145,0.081
+Robledal,5,-2.58,-1.07,1.8,-1.27,7.43,0.003,0.01,0.67,0.15,-0.283,0.152
+Encinar,10,0.56,-0.01,-0.53,-0.13,1.96,-0.014,-0.016,0.26,0.088,-0.168,0.09
+Matorral,7,0.13,1.71,-2.08,1.33,0.38,0.004,0.02,0.07,-0.009,0.009,-0.012
+Herbazal,13,-0.0,-0.12,-0.28,0.92,-0.23,0.002,0.014,-0.02,-0.004,0.02,-0.012
+Suelo desnudo,9,-1.44,-0.39,-3.28,-0.83,-1.99,-0.012,-0.011,-0.15,-0.056,0.116,-0.058
