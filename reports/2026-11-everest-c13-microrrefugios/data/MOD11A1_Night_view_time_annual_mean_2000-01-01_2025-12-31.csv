@@ -1,0 +1,105 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Aigüestortes i Estany de Sant Maurici,2000-07-01,22.194236846255706,86,50,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2001-07-01,22.13777732849121,86,60,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2002-07-01,22.021293453704146,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2003-07-01,22.057777404785156,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2004-07-01,22.004762649536133,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2005-07-01,21.941736991361065,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2006-07-01,22.00731658935547,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2007-07-01,21.9777774810791,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2008-07-01,22.08478164672852,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2009-07-01,22.111379503097957,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2010-07-01,22.02499961853027,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2011-07-01,22.016666412353516,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2012-07-01,21.97399569541831,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2013-07-01,22.049999237060543,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2014-07-01,22.009611309780166,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2015-07-01,22.009049987792967,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2016-07-01,22.031999588012695,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2017-07-01,22.057142257690433,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2018-07-01,22.027536562173676,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2019-07-01,22.009627382417296,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2020-07-01,21.960975646972656,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2021-07-01,21.93265342712402,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2022-07-01,21.899999618530273,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2023-07-01,21.534042358398438,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2024-07-01,21.222000122070312,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2025-07-01,20.858139038085938,86,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2000-07-01,22.172222137451172,37,50,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2001-07-01,22.02666664123535,37,60,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2002-07-01,21.954545974731445,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2003-07-01,21.960464477539062,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2004-07-01,21.947500228881836,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2005-07-01,21.9061222076416,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2006-07-01,21.923255920410156,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2007-07-01,21.976316452026367,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2008-07-01,21.978723526000977,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2009-07-01,22.03023338317871,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2010-07-01,22.004255294799805,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2011-07-01,21.9424991607666,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2012-07-01,21.927907943725586,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2013-07-01,21.988094329833984,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2014-07-01,21.950000762939453,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2015-07-01,21.927499771118164,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2016-07-01,21.990739822387695,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2017-07-01,21.99268341064453,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2018-07-01,21.944000244140625,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2019-07-01,22.045454025268555,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2020-07-01,22.012821197509766,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2021-07-01,21.971738815307617,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2022-07-01,21.873332977294922,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2023-07-01,21.583999633789062,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2024-07-01,21.233999252319336,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2025-07-01,20.82790756225586,37,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2000-07-01,22.29323604137059,215,50,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2001-07-01,22.218366622924805,215,60,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2002-07-01,22.16840714348687,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2003-07-01,22.092727661132812,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2004-07-01,22.17037010192871,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2005-07-01,22.16034507751465,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2006-07-01,22.125925064086914,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2007-07-01,22.191228866577152,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2008-07-01,22.12181854248047,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2009-07-01,22.10862159729004,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2010-07-01,22.175926208496094,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2011-07-01,22.1396541595459,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2012-07-01,22.12181854248047,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2013-07-01,22.110689036051433,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2014-07-01,22.148376655578613,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2015-07-01,22.168008302387438,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2016-07-01,22.144067764282227,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2017-07-01,22.1407413482666,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2018-07-01,22.108928680419925,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2019-07-01,22.129310607910156,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2020-07-01,22.122034072875977,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2021-07-01,22.04464340209961,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2022-07-01,21.91964340209961,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2023-07-01,21.63103485107422,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2024-07-01,21.366098401123676,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2025-07-01,20.866089248657225,215,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2000-07-01,,0,50,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2001-07-01,,0,60,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2002-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2003-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2004-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2005-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2006-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2007-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2008-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2009-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2010-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2011-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2012-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2013-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2014-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2015-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2016-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2017-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2018-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2019-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2020-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2021-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2022-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2023-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2024-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497
+Sierra de Guadarrama,2025-07-01,,0,62,MODIS/061/MOD11A1 Night_view_time,,annual,mean,median,h,926.6254331387497

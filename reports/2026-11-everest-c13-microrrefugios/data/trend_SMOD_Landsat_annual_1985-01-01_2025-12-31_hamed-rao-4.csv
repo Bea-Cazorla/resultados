@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Aigüestortes i Estany de Sant Maurici,all,year,40,-0.33589743589743587,-3.6502368390359297,0.0002619986172601333,True,-0.6312045017937561,185.60309312530842,1985,2025,0.6993417824399359,,SMOD,Landsat,annual,melt,mean,hamed-rao,day,day year-1,30.0

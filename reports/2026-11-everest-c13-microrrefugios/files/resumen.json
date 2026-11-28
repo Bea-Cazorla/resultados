@@ -1,0 +1,229 @@
+{
+ "sierra_nevada": {
+  "zona": "Sierra Nevada (>2800 m)",
+  "pixeles_validos": 51705,
+  "ha_validas": 4653.4,
+  "pixel_m": 30.0,
+  "pixeles_descartados_por_pocos_anos": 181,
+  "anos_smod_mediana": 39.0,
+  "anos_lst_mediana": 37.0,
+  "smod_s2_2017_2025_mediana_doy": 134.4,
+  "smod_s2_p75_doy": 148.3,
+  "smod_landsat_pendiente_mediana_dias_ano": -0.467,
+  "pct_adelanto_smod_significativo": 16.1,
+  "lst_julago_pendiente_mediana_C_ano": 0.1893,
+  "pct_calentamiento_lst_significativo": 99.4,
+  "ha_refugio_estricto": 430.5,
+  "pct_refugio_estricto": 9.3,
+  "ha_refugio_vegetado": 23.4,
+  "pct_refugio_vegetado": 0.5,
+  "pct_zona_vegetada": 18.8,
+  "ecostress_noche_julago_mediana_C": 6.82,
+  "ecostress_en_indice": true,
+  "spearman_smod_ndvi": [
+   -0.502,
+   0.0
+  ],
+  "spearman_smod_lstnoche": [
+   0.211,
+   0.0
+  ],
+  "refugio_vs_resto": {
+   "ndvi_julago_mediana": [
+    0.028,
+    0.062
+   ],
+   "lst_noche_mediana_C": [
+    6.72,
+    6.83
+   ],
+   "altitud_mediana_m": [
+    2955.0,
+    2904.0
+   ]
+  },
+  "gbif": {
+   "Plantago nivalis": {
+    "citas": 30,
+    "celdas_30m": 28,
+    "indice_mediano_celdas": 0.52,
+    "indice_mediano_zona": 0.494,
+    "pct_celdas_en_refugio_estricto": 10.7,
+    "pct_zona_refugio_estricto": 9.3,
+    "pct_celdas_en_refugio_vegetado": 10.7,
+    "pct_zona_refugio_vegetado": 0.5,
+    "mannwhitney_p": 0.19034239979150958
+   }
+  }
+ },
+ "guadarrama": {
+  "zona": "Guadarrama (>2000 m)",
+  "pixeles_validos": 63979,
+  "ha_validas": 5758.1,
+  "pixel_m": 30.0,
+  "pixeles_descartados_por_pocos_anos": 0,
+  "anos_smod_mediana": 40.0,
+  "anos_lst_mediana": 40.0,
+  "smod_s2_2017_2025_mediana_doy": 104.1,
+  "smod_s2_p75_doy": 110.0,
+  "smod_landsat_pendiente_mediana_dias_ano": -0.778,
+  "pct_adelanto_smod_significativo": 29.9,
+  "lst_julago_pendiente_mediana_C_ano": 0.098,
+  "pct_calentamiento_lst_significativo": 71.8,
+  "ha_refugio_estricto": 275.1,
+  "pct_refugio_estricto": 4.8,
+  "ha_refugio_vegetado": 274.2,
+  "pct_refugio_vegetado": 4.8,
+  "pct_zona_vegetada": 99.8,
+  "ecostress_noche_julago_mediana_C": 11.45,
+  "ecostress_en_indice": true,
+  "spearman_smod_ndvi": [
+   -0.174,
+   0.0
+  ],
+  "spearman_smod_lstnoche": [
+   -0.119,
+   2.1410594499973695e-195
+  ],
+  "refugio_vs_resto": {
+   "ndvi_julago_mediana": [
+    0.487,
+    0.423
+   ],
+   "lst_noche_mediana_C": [
+    11.47,
+    11.45
+   ],
+   "altitud_mediana_m": [
+    2086.0,
+    2069.0
+   ]
+  },
+  "gbif": {
+   "Parnassius apollo": {
+    "citas": 33,
+    "celdas_30m": 11,
+    "indice_mediano_celdas": 0.426,
+    "indice_mediano_zona": 0.504,
+    "pct_celdas_en_refugio_estricto": 0.0,
+    "pct_zona_refugio_estricto": 4.8,
+    "pct_celdas_en_refugio_vegetado": 0.0,
+    "pct_zona_refugio_vegetado": 4.8,
+    "mannwhitney_p": 0.8508454664938988
+   }
+  }
+ },
+ "ordesa": {
+  "zona": "Ordesa y Monte Perdido (>2500 m)",
+  "pixeles_validos": 16083,
+  "ha_validas": 1447.5,
+  "pixel_m": 30.0,
+  "pixeles_descartados_por_pocos_anos": 10797,
+  "anos_smod_mediana": 37.0,
+  "anos_lst_mediana": 27.0,
+  "smod_s2_2017_2025_mediana_doy": 160.3,
+  "smod_s2_p75_doy": 174.1,
+  "smod_landsat_pendiente_mediana_dias_ano": -0.462,
+  "pct_adelanto_smod_significativo": 28.6,
+  "lst_julago_pendiente_mediana_C_ano": 0.0869,
+  "pct_calentamiento_lst_significativo": 37.9,
+  "ha_refugio_estricto": 152.5,
+  "pct_refugio_estricto": 10.5,
+  "ha_refugio_vegetado": 38.8,
+  "pct_refugio_vegetado": 2.7,
+  "pct_zona_vegetada": 53.1,
+  "ecostress_noche_julago_mediana_C": 9.13,
+  "ecostress_en_indice": true,
+  "spearman_smod_ndvi": [
+   -0.432,
+   0.0
+  ],
+  "spearman_smod_lstnoche": [
+   -0.499,
+   0.0
+  ],
+  "refugio_vs_resto": {
+   "ndvi_julago_mediana": [
+    0.057,
+    0.115
+   ],
+   "lst_noche_mediana_C": [
+    7.09,
+    9.27
+   ],
+   "altitud_mediana_m": [
+    2697.0,
+    2592.0
+   ]
+  },
+  "gbif": {
+   "Androsace ciliata": {
+    "citas": 3,
+    "celdas_30m": 3,
+    "indice_mediano_celdas": 0.499,
+    "indice_mediano_zona": 0.491,
+    "pct_celdas_en_refugio_estricto": 33.3,
+    "pct_zona_refugio_estricto": 10.5,
+    "pct_celdas_en_refugio_vegetado": 0.0,
+    "pct_zona_refugio_vegetado": 2.7,
+    "mannwhitney_p": null
+   },
+   "Erebia lefebvrei": {
+    "citas": 1,
+    "celdas_30m": 1,
+    "indice_mediano_celdas": 0.624,
+    "indice_mediano_zona": 0.491,
+    "pct_celdas_en_refugio_estricto": 100.0,
+    "pct_zona_refugio_estricto": 10.5,
+    "pct_celdas_en_refugio_vegetado": 0.0,
+    "pct_zona_refugio_vegetado": 2.7,
+    "mannwhitney_p": null
+   }
+  }
+ },
+ "aiguestortes": {
+  "zona": "Aigüestortes (>2500 m)",
+  "pixeles_validos": 55382,
+  "ha_validas": 4984.4,
+  "pixel_m": 30.0,
+  "pixeles_descartados_por_pocos_anos": 1781,
+  "anos_smod_mediana": 40.0,
+  "anos_lst_mediana": 38.0,
+  "smod_s2_2017_2025_mediana_doy": 150.9,
+  "smod_s2_p75_doy": 163.1,
+  "smod_landsat_pendiente_mediana_dias_ano": -0.5,
+  "pct_adelanto_smod_significativo": 41.8,
+  "lst_julago_pendiente_mediana_C_ano": 0.1259,
+  "pct_calentamiento_lst_significativo": 91.6,
+  "ha_refugio_estricto": 289.9,
+  "pct_refugio_estricto": 5.8,
+  "ha_refugio_vegetado": 141.3,
+  "pct_refugio_vegetado": 2.8,
+  "pct_zona_vegetada": 79.1,
+  "ecostress_noche_julago_mediana_C": 9.93,
+  "ecostress_en_indice": true,
+  "spearman_smod_ndvi": [
+   -0.549,
+   0.0
+  ],
+  "spearman_smod_lstnoche": [
+   -0.281,
+   0.0
+  ],
+  "refugio_vs_resto": {
+   "ndvi_julago_mediana": [
+    0.095,
+    0.249
+   ],
+   "lst_noche_mediana_C": [
+    9.6,
+    9.95
+   ],
+   "altitud_mediana_m": [
+    2639.0,
+    2621.0
+   ]
+  },
+  "gbif": {}
+ }
+}

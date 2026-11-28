@@ -1,0 +1,101 @@
+parque,ano,z_deshielo,z_ndvi_abr_15jul,z_50pc_reverdecimiento,z_lst_jul_ago,primavera_pobre,verano_calido
+Aigüestortes,2001,0.18,-0.79,0.79,0.24,no,no
+Aigüestortes,2002,0.64,-0.60,0.03,0.21,no,no
+Aigüestortes,2003,-0.20,-0.13,-0.63,0.95,no,no
+Aigüestortes,2004,0.95,0.19,1.26,-1.37,no,no
+Aigüestortes,2005,-0.73,-0.35,-0.72,0.17,no,no
+Aigüestortes,2006,-1.65,-0.69,-0.72,-0.77,no,no
+Aigüestortes,2007,-0.81,-0.46,-0.63,-0.48,no,no
+Aigüestortes,2008,1.40,0.08,0.70,-0.13,no,no
+Aigüestortes,2009,-0.35,-0.16,0.13,-0.20,no,no
+Aigüestortes,2010,1.48,1.75,0.60,0.02,no,no
+Aigüestortes,2011,-1.65,0.09,-1.86,-1.01,no,no
+Aigüestortes,2012,-0.50,-0.57,-0.72,0.66,no,no
+Aigüestortes,2013,1.56,-3.06,2.21,-0.72,sí,no
+Aigüestortes,2014,0.95,-0.14,0.98,-2.57,no,no
+Aigüestortes,2015,-1.19,0.65,-0.91,0.88,no,no
+Aigüestortes,2016,0.18,1.22,0.41,1.03,no,sí
+Aigüestortes,2017,-0.58,0.66,-1.01,0.76,no,no
+Aigüestortes,2018,0.95,0.89,1.17,-0.48,no,no
+Aigüestortes,2019,0.03,0.43,-0.16,1.25,no,sí
+Aigüestortes,2020,-0.66,1.00,-0.91,1.56,no,sí
+Aigüestortes,2021,-1.19,-0.80,-1.10,0.51,no,no
+Aigüestortes,2022,-1.42,-0.01,-1.48,2.31,no,sí
+Aigüestortes,2023,-3.25,0.99,-1.77,0.81,no,no
+Aigüestortes,2024,-0.05,0.55,-0.06,0.49,no,no
+Aigüestortes,2025,-0.20,0.32,,-2.18,no,no
+Ordesa,2001,0.56,0.58,1.35,-0.79,no,no
+Ordesa,2002,-0.18,-1.24,-0.13,-0.18,sí,no
+Ordesa,2003,-0.25,-0.19,-0.73,1.07,no,sí
+Ordesa,2004,0.70,-0.82,0.86,-1.76,no,no
+Ordesa,2005,-0.79,-0.98,-0.83,0.64,no,no
+Ordesa,2006,-0.45,-0.55,-0.83,-0.54,no,no
+Ordesa,2007,-0.86,-0.29,-0.73,-0.28,no,no
+Ordesa,2008,1.57,-0.02,0.96,0.39,no,no
+Ordesa,2009,-0.72,-0.54,0.06,0.56,no,no
+Ordesa,2010,1.57,1.47,0.96,-1.02,no,no
+Ordesa,2011,-1.80,0.86,-1.22,-0.70,no,no
+Ordesa,2012,-0.11,-1.51,-0.33,1.30,sí,sí
+Ordesa,2013,1.57,2.49,2.24,-0.68,no,no
+Ordesa,2014,0.56,-0.63,0.36,-2.22,no,no
+Ordesa,2015,-1.60,-0.45,-1.52,1.33,no,sí
+Ordesa,2016,0.56,1.56,0.36,0.87,no,no
+Ordesa,2017,-0.65,-0.02,-0.83,0.44,no,no
+Ordesa,2018,1.10,0.40,1.15,-0.15,no,no
+Ordesa,2019,-0.72,-0.37,-0.23,0.74,no,no
+Ordesa,2020,-0.05,0.24,-0.93,0.99,no,no
+Ordesa,2021,0.22,-0.63,-0.83,0.81,no,no
+Ordesa,2022,-1.26,-1.24,-1.12,1.26,sí,sí
+Ordesa,2023,1.03,0.59,-2.02,0.32,no,no
+Ordesa,2024,-0.11,0.85,0.16,1.21,no,sí
+Ordesa,2025,0.56,-0.55,,-1.78,no,no
+Picos de Europa,2001,-0.28,0.02,-0.59,-1.26,no,no
+Picos de Europa,2002,0.05,-0.79,-1.13,-1.13,no,no
+Picos de Europa,2003,-0.22,-0.99,-0.82,0.97,no,no
+Picos de Europa,2004,0.88,-0.41,0.58,-0.68,no,no
+Picos de Europa,2005,0.50,-0.83,0.19,0.89,no,no
+Picos de Europa,2006,-0.89,-0.93,-0.67,-0.23,no,no
+Picos de Europa,2007,-0.11,-0.51,0.83,-0.85,no,no
+Picos de Europa,2008,-0.28,-0.47,-1.36,-0.85,no,no
+Picos de Europa,2009,0.72,1.54,1.69,-1.22,no,no
+Picos de Europa,2010,0.33,2.18,-0.67,1.20,no,sí
+Picos de Europa,2011,-1.89,-0.20,-0.45,-0.89,no,no
+Picos de Europa,2012,0.33,-0.89,0.19,0.93,no,no
+Picos de Europa,2013,2.05,1.49,1.51,0.31,no,no
+Picos de Europa,2014,-0.56,0.33,0.50,-1.18,no,no
+Picos de Europa,2015,-0.06,-0.40,0.19,0.81,no,no
+Picos de Europa,2016,0.83,0.33,0.33,1.70,no,sí
+Picos de Europa,2017,-2.00,-1.16,-0.82,0.55,sí,no
+Picos de Europa,2018,1.66,1.75,1.61,-0.05,no,no
+Picos de Europa,2019,-0.28,-0.35,0.73,-0.52,no,no
+Picos de Europa,2020,-0.78,0.27,-1.83,1.50,no,sí
+Picos de Europa,2021,-1.33,-0.10,-0.37,0.37,no,no
+Picos de Europa,2022,-0.45,-0.88,-0.78,2.30,no,sí
+Picos de Europa,2023,-2.28,-0.10,-1.29,0.87,no,no
+Picos de Europa,2024,-2.00,-0.30,-1.08,0.38,no,no
+Picos de Europa,2025,-1.39,-0.31,,-0.36,no,no
+Sierra Nevada,2001,0.75,-1.01,-1.18,-0.41,sí,no
+Sierra Nevada,2002,-0.26,-0.56,-0.66,-1.94,no,no
+Sierra Nevada,2003,0.21,-0.11,-0.27,-0.01,no,no
+Sierra Nevada,2004,1.64,1.53,1.56,-1.94,no,no
+Sierra Nevada,2005,-1.28,-2.17,-0.92,1.13,sí,sí
+Sierra Nevada,2006,-1.49,-0.26,-0.79,-0.47,no,no
+Sierra Nevada,2007,0.62,-0.12,0.52,-0.25,no,no
+Sierra Nevada,2008,-0.06,0.33,0.12,-0.20,no,no
+Sierra Nevada,2009,0.48,-0.56,1.43,0.33,no,no
+Sierra Nevada,2010,1.09,1.23,1.17,-0.81,no,no
+Sierra Nevada,2011,-0.06,1.84,0.52,-0.74,no,no
+Sierra Nevada,2012,1.64,-1.01,0.39,0.67,sí,no
+Sierra Nevada,2013,0.82,0.33,0.12,-0.35,no,no
+Sierra Nevada,2014,-0.74,-0.71,-0.92,0.95,no,no
+Sierra Nevada,2015,-1.08,0.18,-0.92,1.06,no,sí
+Sierra Nevada,2016,-0.94,0.33,0.25,0.74,no,no
+Sierra Nevada,2017,-1.90,-0.72,-0.92,1.94,no,sí
+Sierra Nevada,2018,0.62,-0.11,2.21,-0.87,no,no
+Sierra Nevada,2019,-0.13,-0.11,-1.05,0.47,no,no
+Sierra Nevada,2020,0.07,1.69,-0.66,0.70,no,no
+Sierra Nevada,2021,-2.10,2.13,-0.27,-0.39,no,no
+Sierra Nevada,2022,0.55,-1.61,0.65,1.40,sí,sí
+Sierra Nevada,2023,-3.53,0.03,-1.18,0.08,no,no
+Sierra Nevada,2024,0.28,0.93,-0.79,-0.67,no,no
+Sierra Nevada,2025,-0.11,1.53,,-3.74,no,no

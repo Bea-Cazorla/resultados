@@ -1,0 +1,2694 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c13-microrrefugios",
+ "title": "¿Qué rincones de las cumbres mantienen la nieve hasta tarde y se calientan menos desde 1985, y coinciden con la flora de cumbre y las mariposas de montaña que resisten?",
+ "question": null,
+ "summary": "Resultados principales. En las cumbres de los cuatro parques la nieve se va antes y las noches de verano son más cálidas que hace décadas. El día medio en que se va la nieve (Landsat, 1985-2025) se adelanta entre 0,4 y 0,8 días por año (unas 2 a 4 semanas en 40 años), de forma significativa en los cuatro. La temperatura nocturna de la superficie en julio-agosto (MODIS) sube entre 0,07 y 0,10 °C por año de 2000 a 2021, y MODIS Aqua da una subida parecida de 2003 a 2025 (0,07 a 0,10 °C por año); la cifra de 2000-2025 de MODIS Terra (0,11 a 0,13) está inflada porque su paso nocturno se ha adelantado desde 2022. Aun así quedan refugios: los píxeles de 30 m que hoy pierden la nieve tarde (el 25 % más tardío de su zona), cuyo deshielo no se ha adelantado de forma significativa y cuya superficie de verano se ha calentado menos que la mediana son entre el 4,8 % de la zona de cumbre (Guadarrama, 275 ha) y el 10,5 % (Ordesa, 153 ha); 430 ha en Sierra Nevada y 290 ha en Aigüestortes. Están sobre todo en las laderas norte y este y, salvo en Sierra Nevada, en las vaguadas. Muchos son roca o nieve casi permanente: con plantas (NDVI de verano de 0,1 o más) quedan 23 ha en Sierra Nevada, 39 en Ordesa, 141 en Aigüestortes y 274 en Guadarrama. El cruce con las especies es débil por falta de citas precisas en las cumbres; solo Plantago nivalis aparece en refugios con plantas más de lo esperado (3 de 28 celdas). Los refugios no están validados en campo. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) usar los mapas de refugio para poner los sensores de temperatura del suelo, las parcelas de flora de neveros y los transectos de mariposas y comprobar que son refugios reales; (2) proteger del pisoteo, del pastoreo intensivo y de nuevas pistas las manchas de refugio con plantas (umbrías y vaguadas altas) y recoger en ellas semilla de las especies de neveros para su conservación fuera del parque; y (3) usar el resultado para priorizar, no como delimitación: es relativo dentro de cada parque.",
+ "answer": "1. Qué se ha medido. Las zonas de cumbre son los píxeles de cada parque por encima de la cota del piso crioromediterráneo o alpino de cada sierra (elegida por el analista): Sierra Nevada por encima de 2.800 m, Guadarrama de 2.000 m y Ordesa y Aigüestortes de 2.500 m. En cada una se calcularon con MonitorEO las tendencias de la zona y de cada píxel de 30 m del día de deshielo (SMOD) y de la temperatura de la superficie de julio-agosto (LST) de Landsat de 1985 a 2025, la LST nocturna de MODIS y los mapas actuales del deshielo y del verdor de Sentinel-2 y de la LST nocturna de ECOSTRESS. Con ellos se hizo fuera de MonitorEO un índice de refugio por píxel y se cruzó con las citas precisas de flora y mariposas de GBIF.\n\n2. La nieve se va antes en las cuatro cumbres (SMOD de Landsat, 1985-2025; pendiente de Sen y Mann-Kendall de Hamed y Rao). Sierra Nevada −0,61 días por año (p = 0,011), Guadarrama −0,78 (p = 0,045), Ordesa −0,41 (p = 0,034) y Aigüestortes −0,63 (p < 0,001). Los días con nieve (SCD de Landsat, una estimación gruesa) bajan en Sierra Nevada (−0,84 días por año, p = 0,005) y en Guadarrama (−1,48, p = 0,004), y no de forma significativa en Ordesa y Aigüestortes. Píxel a píxel, el deshielo se adelanta de forma significativa en el 16,1 % de la cumbre de Sierra Nevada, el 29,9 % de Guadarrama, el 28,6 % de Ordesa y el 41,8 % de Aigüestortes.\n\n3. Las noches de verano de las cumbres se calientan. La LST nocturna de julio-agosto de MODIS Terra de 2000 a 2025 sube +0,109 °C por año en Sierra Nevada, +0,130 en Guadarrama, +0,117 en Ordesa y +0,108 en Aigüestortes (todas p < 0,001; recálculo con MonitorEO 0.3.100, con MODIS en su malla nativa y el filtro de nieve, que cambian la tendencia en 0,003 °C por año o menos). Pero el paso nocturno de Terra se ha adelantado: estaba hacia las 22,0 h solares en 2000-2021 y pasó a 21,5-21,6 h en 2023, 21,2-21,4 h en 2024 y 20,8-20,9 h en 2025, y un paso más temprano mide una superficie menos enfriada. Sin esos años (2000-2021), la subida es un 20-35 % menor: +0,073 °C por año en Sierra Nevada, +0,104 en Guadarrama, +0,082 en Ordesa y +0,070 en Aigüestortes (p de 0,004 o menos). MODIS Aqua, que no tiene esa deriva, da de 2003 a 2025 +0,068, +0,096, +0,090 y +0,089 °C por año (p de 0,011 o menos): el calentamiento nocturno se confirma con dos satélites, y la cifra fiable es la de hasta 2021 o la de Aqua. La LST diurna de Landsat sube aún más (p. ej. +0,197 °C por año en Sierra Nevada), demasiado para ser solo calentamiento: incluye el salto de Landsat 5 a Landsat 8/9 y la menor nieve, y solo se usa para comparar píxeles dentro de cada zona.\n\n4. Dónde quedan refugios. Refugio estricto: el píxel con el deshielo actual de Sentinel-2 (2017-2025) en el 25 % más tardío de su zona, sin adelanto significativo del deshielo y con una pendiente de la LST de verano no mayor que la mediana de la zona. Son 430,5 ha en Sierra Nevada (9,3 % de las 4.653 ha válidas), 275,1 ha en Guadarrama (4,8 % de 5.758 ha), 152,5 ha en Ordesa (10,5 % de 1.448 ha) y 289,9 ha en Aigüestortes (5,8 % de 4.984 ha). En laderas norte y este frente a sur y oeste: Sierra Nevada 15,4 y 18,6 % frente a 4,2 y 1,6 %; Guadarrama 6,4 y 7,4 % frente a 2,0 y 3,7 %; Ordesa 12,6 y 16,7 % frente a 11,2 y 3,7 %; Aigüestortes 7,3 y 9,8 % frente a 5,4 y 2,0 %. Las laderas este tienen además la menor pendiente de la LST en los cuatro parques. En Guadarrama, Ordesa y Aigüestortes el refugio crece de las crestas a las vaguadas (de 3,7 a 6,2 %, de 5,2 a 18,1 % y de 3,8 a 8,2 %); en Sierra Nevada al revés (12,6 % en crestas y 6,9 % en vaguadas), aunque sus refugios con plantas sí están más en las vaguadas (de 0,3 a 0,8 %).\n\n5. Muchos refugios nivales tienen pocas plantas. Donde la nieve dura más hay menos verdor en verano (Spearman entre el deshielo y el NDVI: −0,50 en Sierra Nevada, −0,17 en Guadarrama, −0,43 en Ordesa y −0,55 en Aigüestortes), como en el «espacio deshielo-biomasa» de Dedieu et al. (2016). Exigiendo además vegetación (NDVI de julio-agosto de 0,1 o más), los refugios con plantas son 23,4 ha en Sierra Nevada (0,5 %), 274,2 ha en Guadarrama (4,8 %, donde casi toda la cumbre es pasto), 38,8 ha en Ordesa (2,7 %) y 141,3 ha en Aigüestortes (2,8 %). Las noches de verano de ECOSTRESS (70 m) son más frías en los refugios que en el resto en Ordesa (7,1 frente a 9,3 °C) y algo en Aigüestortes (9,6 frente a 9,95 °C), pero no en Guadarrama (11,5 °C) ni en Sierra Nevada (6,7 frente a 6,8 °C).\n\n6. Cruce con las especies (GBIF, citas con 100 m de incertidumbre o menos). En Sierra Nevada, 3 de las 28 celdas con Plantago nivalis caen en refugios con plantas, que solo ocupan el 0,5 % de la cumbre (más de lo esperado por azar, binomial p = 0,0004), pero el índice continuo de sus celdas (0,52) no difiere del de la zona (0,49; p = 0,19). Parnassius apollo en Guadarrama (11 celdas) no cae en refugios (índice 0,43 frente a 0,50; p = 0,85). En Ordesa solo hay 3 celdas de Androsace ciliata y 1 de Erebia lefebvrei, y no hay citas útiles de Agriades zullichi ni de P. apollo en Sierra Nevada ni de las especies de Aigüestortes: con tan pocas citas no se puede concluir.",
+ "method": "Zonas de cumbre: región de MonitorEO por el ID de la WDPA de cada parque (389011, 555546231, 893 y 196014) con where de ELEVATION de Copernicus por encima de 2.800, 2.000, 2.500 y 2.500 m.\n\nHerramientas de MonitorEO (0.3.96; las tendencias de la LST nocturna de MODIS, también con 0.3.100): image_count del NDSI de Landsat de 1985 a 2025 (1 de enero-31 de agosto; 1.115 a 2.082 escenas por zona) y de la LST nocturna de ECOSTRESS de julio-agosto de 2018 a 2025; trend_table anual (Mann-Kendall modificado de Hamed y Rao y pendiente de Sen) del SMOD (métrica melt), de los SCD (métrica days) y de la LST de julio-agosto (mediana) de Landsat de 1985 a 2025 y de la LST nocturna de julio-agosto de MODIS Terra (MOD11A1) de 2000 a 2025; con 0.3.100, la misma de 2000 a 2025 y de 2000 a 2021 y la de MODIS Aqua (MYD11A1, paso hacia la 01:30) de 2003 a 2025; download_trend (Mann-Kendall, 30 m) del SMOD y de la LST de julio-agosto de Landsat de 1985 a 2025 (en Sierra Nevada la del SMOD dio «User memory limit exceeded» y se partió en dos rectángulos, oeste y este, con la misma cota); download_image del SMOD medio de Sentinel-2 de 2017 a 2025, del NDVI de Sentinel-2 de julio-agosto, de la LST nocturna de ECOSTRESS de julio-agosto de 2018 a 2025 (70 m), de la ELEVATION (Copernicus DEM) y del TWI (MERIT Hydro, 90 m). La revisión del 2026-11-28 añadió la serie anual de la hora de paso nocturna de MOD11A1 (banda Night_view_time) por encima de 2.500 m. Avisos de las herramientas: Sentinel-2 SR empieza el 2017-03-28 y ECOSTRESS el 2018-07-09, así que los primeros días de los periodos pedidos no tienen datos. De las 54 llamadas, 53 terminaron sin error.\n\nÍndice de refugio (fuera de MonitorEO, con Python, en cada píxel con al menos 10 años de dato en las dos tendencias): (a) SMOD de Sentinel-2 en el percentil 75 de la zona o más; (b) sin adelanto significativo del SMOD (no: pendiente negativa con p < 0,05); (c) pendiente de la LST no mayor que la mediana de la zona. Refugio estricto = a, b y c; refugio con plantas = estricto y NDVI de 0,1 o más. Índice continuo de 0 a 1 = media de los rangos percentiles del SMOD actual, de la pendiente del SMOD, de la pendiente de la LST (invertida) y de la LST nocturna de ECOSTRESS (invertida). La orientación se calcula del DEM y el TWI se reparte en terciles de cada zona. Especies: citas de GBIF con incertidumbre de 100 m o menos dentro de los píxeles válidos; se compara el índice de sus celdas con el de la zona (Mann-Whitney) y la parte de celdas en refugio con la de la zona (binomial unilateral, con scipy).",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "No hay validación de campo: no se encontraron datos abiertos de sensores de temperatura del suelo ni de las cumbres GLORIA con coordenadas descargables. Los refugios son hipótesis para dirigir el muestreo.\n\nLa LST es la de la superficie, no la del aire ni la del microhábitat. La de Landsat mezcla el salto de sensores (de Landsat 5 a 8/9, y el hueco del 2012-05-05 al 2013-03-18) y píxeles térmicos de 60-120 m remuestreados a 30 m: solo se usa de forma relativa dentro de cada zona. La LST nocturna de MODIS Terra de 2000-2025 está inflada por el adelanto de su hora de paso (unas 1,1 h en 2025); úsese la de 2000-2021 o la de Aqua. No se ha comprobado si la hora de paso de Aqua también cambia en los últimos años, y sus periodos no son idénticos (Aqua desde 2003). Las zonas de cumbre tienen solo unas decenas de píxeles de 1 km de MODIS, así que su media incluye bordes de cumbre.\n\nEl SMOD de Landsat es el día de una imagen (de 8 a 16 días entre pasadas, más con nubes). En Ordesa se descartaron 10.797 píxeles (el 40 % de la zona) por tener menos de 10 años de dato en alguna de las dos tendencias. El SMOD acaba el 31 de agosto: la nieve que no se va antes (neveros, glaciar de Monte Perdido) no tiene dato y no entra en el análisis. El SMOD corrige la sombra con el DEM, pero los píxeles más encajados, justo los refugios, pueden tener deshielos algo retrasados. Los días con nieve de Landsat son una estimación gruesa. El image_count del NDSI solo sirve como número de escenas, y el de la fracción de nieve no se pudo contar. ECOSTRESS tiene pocas noches de verano: 92 imágenes en Sierra Nevada (2019-2025) y 11-33 en los demás parques, con 5 de 8 veranos sin datos válidos.\n\nLas citas de GBIF están sesgadas a los senderos y hay pocas precisas en las cumbres; se obtuvieron con la API de búsqueda de GBIF (2026-11-28; 4.351 registros), sin DOI: para una versión final hay que repetirlas como descarga de GBIF y citar su DOI. No se usaron los transectos del BMS ni las citas de flora amenazada de las comunidades autónomas (no hay descarga abierta directa). El índice da el mismo peso a sus cuatro componentes; otros pesos o umbrales (percentil 75, NDVI 0,1, 10 años) y otras cotas de cumbre cambiarían las hectáreas.\n\nLo que haría falta: sensores de temperatura del suelo y datos de las cumbres GLORIA, las citas de flora amenazada de las comunidades autónomas y los transectos de mariposas, y en MonitorEO un índice de refugio por píxel y la orientación (ASPECT) como variable."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "La flora de las cumbres europeas se está desplazando hacia arriba y cambiando con el calentamiento (Pauli et al. 2012), y las comunidades de neveros son las más afectadas (Matteodo et al. 2016). La topografía crea diferencias de temperatura a escala de metros que amortiguan ese calentamiento (Scherrer y Körner 2011) y puede mantener microrrefugios (Dobrowski 2011). En Sierra de Guadarrama, las mariposas de montaña han subido su límite inferior y cambiado su composición con el calentamiento (Wilson et al. 2005, 2007). La duración de la nieve condiciona el hábitat de las plantas alpinas (Dedieu et al. 2016), y en los Alpes franceses y los Pirineos el día de deshielo se ha adelantado desde 1986 (Barrou Dumont et al. 2025), como aquí. scite señala citas en contra de Pauli et al. (2012), Wilson et al. (2005, 2007) y Dobrowski (2011); las mostradas no contradicen el uso que se hace aquí.\n\nBarrou Dumont, Z., et al. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429. https://doi.org/10.5194/tc-19-2407-2025\n\nDedieu, J.-P., et al. (2016). On the importance of high-resolution time series of optical imagery for quantifying the effects of snow cover duration on alpine plant habitat. Remote Sensing, 8(6), 481. https://doi.org/10.3390/rs8060481\n\nDobrowski, S. Z. (2011). A climatic basis for microrefugia: the influence of terrain on climate. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2010.02263.x\n\nHamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nMatteodo, M., et al. (2016). Snowbeds are more affected than other subalpine–alpine plant communities by climate change in the Swiss Alps. Ecology and Evolution. https://doi.org/10.1002/ece3.2354\n\nPauli, H., et al. (2012). Recent plant diversity changes on Europe's mountain summits. Science, 336, 353–355. https://doi.org/10.1126/science.1219033\n\nScherrer, D., & Körner, C. (2011). Topographically controlled thermal-habitat differentiation buffers alpine plant diversity against climate warming. Journal of Biogeography. https://doi.org/10.1111/j.1365-2699.2010.02407.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934\n\nWilson, R. J., et al. (2005). Changes to the elevational limits and extent of species ranges associated with climate change. Ecology Letters. https://doi.org/10.1111/j.1461-0248.2005.00824.x\n\nWilson, R. J., et al. (2007). An elevational shift in butterfly species richness and composition accompanying recent climate change. Global Change Biology. https://doi.org/10.1111/j.1365-2486.2007.01418.x"
+  },
+  {
+   "title": "Fuentes y referencias del texto",
+   "text": "Citas de especies: GBIF.org (2026-11-28), búsqueda de ocurrencias por su API de Parnassius apollo, Agriades zullichi, Plantago nivalis, Androsace ciliata y Erebia lefebvrei (4.351 registros, sin DOI).\n\nDatos y cálculo: Landsat Collection 2 Level-1 y Level-2 (cortesía del U.S. Geological Survey), Copernicus Sentinel-2 (2017-2025), MODIS MOD11A1 y MYD11A1 y su filtro de nieve MOD10A1 y MYD10A1 (NASA), ECOSTRESS (NASA LP DAAC), Copernicus DEM GLO-30 (Copernicus WorldDEM-30 © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, proporcionado bajo COPERNICUS por la Unión Europea y la ESA) y MERIT Hydro v1.0.1 (Yamazaki et al. 2019; CC BY-NC 4.0 u ODbL 1.0), con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Los mapas de refugio y sus tablas se hicieron fuera de MonitorEO con esos GeoTIFF. Los DOI de la literatura se verificaron con scite el 2026-11-28. Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Cumbres de Sierra Nevada, Guadarrama, Ordesa y Aigüestortes",
+  "full_name": "Zonas de cumbre de los Parques Nacionales de Sierra Nevada (WDPA 389011, por encima de 2.800 m), Sierra de Guadarrama (WDPA 555546231, por encima de 2.000 m), Ordesa y Monte Perdido (WDPA 893, por encima de 2.500 m) y Aigüestortes i Estany de Sant Maurici (WDPA 196014, por encima de 2.500 m), España",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389011,
+  "area_km2": 1494.6,
+  "bounds": [
+   -4.143749,
+   36.898229,
+   1.071233,
+   42.705966
+  ]
+ },
+ "variables": [
+  {
+   "variable": "SMOD",
+   "sensor": "Landsat",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "MODIS/061/MOD11A1 Night_view_time",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": "h"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2000-01-01",
+   "2025-12-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "microrrefugios",
+  "nieve",
+  "día de deshielo",
+  "SMOD",
+  "temperatura de la superficie",
+  "LST",
+  "ECOSTRESS",
+  "MODIS",
+  "flora de cumbre",
+  "Plantago nivalis",
+  "mariposas",
+  "Parnassius apollo",
+  "Sierra Nevada",
+  "Sierra de Guadarrama",
+  "Ordesa y Monte Perdido",
+  "Aigüestortes",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "Índice de microrrefugio nival y térmico en las cuatro cumbres, con los refugios estrictos y las citas de especies",
+   "caption": "Índice continuo de 0 a 1 de cada píxel de 30 m (relativo a cada zona: deshielo actual tardío, deshielo sin adelanto y menos calentamiento de la superficie y noches más frías), los refugios estrictos en rojo y las citas de GBIF con 100 m de incertidumbre o menos. Los refugios están sobre todo en las laderas norte y este.",
+   "tool": null,
+   "image": "files/fig_indice_refugio.png",
+   "file": "files/fig_indice_refugio.png",
+   "call": null,
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "map",
+   "title": "Microrrefugios de la cumbre de Sierra Nevada (por encima de 2.800 m)",
+   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (430,5 ha, el 9,3 % de la zona); vegetated_refuge, 1 en los refugios con plantas (23,4 ha, el 0,5 %). Aquí los refugios están más en las crestas que en las vaguadas. Son hipótesis para el muestreo, sin validar en campo.",
+   "tool": null,
+   "cog": "maps/sierra_nevada_refugio.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "refuge_index",
+     "label": "refuge_index",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.1839308750629425,
+      "max": 0.8356840586662291,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.025152307003736496,
+      "max": 0.9659134745597839,
+      "p_low": 0.1839308750629425,
+      "p_high": 0.8356840586662291,
+      "mean": 0.49988197832276543,
+      "count": 51705
+     }
+    },
+    {
+     "name": "strict_refuge",
+     "label": "strict_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.09250556039067788,
+      "count": 51705
+     }
+    },
+    {
+     "name": "vegetated_refuge",
+     "label": "vegetated_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -0.5,
+      "max": 0.5,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 0.0,
+      "mean": 0.00502852722173871,
+      "count": 51705
+     }
+    }
+   ],
+   "band": "refuge_index",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    451290.0,
+    4088340.0,
+    529890.0,
+    4118340.0
+   ],
+   "bounds": [
+    -3.548964,
+    36.939854,
+    -2.663134,
+    37.211496
+   ],
+   "size": [
+    2620,
+    1000
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "map",
+   "title": "Microrrefugios de la cumbre de la Sierra de Guadarrama (por encima de 2.000 m)",
+   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (275,1 ha, el 4,8 % de la zona); vegetated_refuge, 1 en los refugios con plantas (274,2 ha: casi toda la cumbre es pasto). Crecen de las crestas a las vaguadas. Sin validar en campo.",
+   "tool": null,
+   "cog": "maps/guadarrama_refugio.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "refuge_index",
+     "label": "refuge_index",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.17926783233880997,
+      "max": 0.7682110643386842,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.04248599708080292,
+      "max": 0.9577361345291138,
+      "p_low": 0.17926783233880997,
+      "p_high": 0.7682110643386842,
+      "mean": 0.4998940813832127,
+      "count": 63979
+     }
+    },
+    {
+     "name": "strict_refuge",
+     "label": "strict_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.04778130324012567,
+      "count": 63979
+     }
+    },
+    {
+     "name": "vegetated_refuge",
+     "label": "vegetated_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.04762500195376608,
+      "count": 63979
+     }
+    }
+   ],
+   "band": "refuge_index",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    403860.0,
+    4509990.0,
+    438630.0,
+    4543350.0
+   ],
+   "bounds": [
+    -4.143749,
+    40.735238,
+    -3.726846,
+    41.039061
+   ],
+   "size": [
+    1159,
+    1112
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "map",
+   "title": "Microrrefugios de la cumbre de Ordesa y Monte Perdido (por encima de 2.500 m)",
+   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (152,5 ha, el 10,5 % de la zona válida); vegetated_refuge, 1 en los refugios con plantas (38,8 ha, el 2,7 %). El 40 % de la zona no tiene dato (menos de 10 años en alguna tendencia), ni tampoco la nieve que no se va antes del 31 de agosto. Sin validar en campo.",
+   "tool": null,
+   "cog": "maps/ordesa_refugio.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "refuge_index",
+     "label": "refuge_index",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.13842263519763948,
+      "max": 0.8854266941547394,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.04190760478377342,
+      "max": 0.9741945266723633,
+      "p_low": 0.13842263519763948,
+      "p_high": 0.8854266941547394,
+      "mean": 0.49938622096798163,
+      "count": 16083
+     }
+    },
+    {
+     "name": "strict_refuge",
+     "label": "strict_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.10539078530124976,
+      "count": 16083
+     }
+    },
+    {
+     "name": "vegetated_refuge",
+     "label": "vegetated_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.026798482870111297,
+      "count": 16083
+     }
+    }
+   ],
+   "band": "refuge_index",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:32631",
+   "proj4": "+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    245490.0,
+    4711050.0,
+    266370.0,
+    4732110.0
+   ],
+   "bounds": [
+    -0.107269,
+    42.509954,
+    0.155968,
+    42.705966
+   ],
+   "size": [
+    696,
+    702
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "map",
+   "title": "Microrrefugios de la cumbre de Aigüestortes i Estany de Sant Maurici (por encima de 2.500 m)",
+   "caption": "Capas: refuge_index, el índice de 0 a 1; strict_refuge, 1 en los refugios estrictos (289,9 ha, el 5,8 % de la zona); vegetated_refuge, 1 en los refugios con plantas (141,3 ha, el 2,8 %). Sin validar en campo.",
+   "tool": null,
+   "cog": "maps/aiguestortes_refugio.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "refuge_index",
+     "label": "refuge_index",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.10374121986329556,
+      "max": 0.8389499735832221,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.01994156278669834,
+      "max": 0.9875824451446533,
+      "p_low": 0.10374121986329556,
+      "p_high": 0.8389499735832221,
+      "mean": 0.49967229877307356,
+      "count": 55382
+     }
+    },
+    {
+     "name": "strict_refuge",
+     "label": "strict_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.058159690874291285,
+      "count": 55382
+     }
+    },
+    {
+     "name": "vegetated_refuge",
+     "label": "vegetated_refuge",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 1.0,
+      "palette": [
+       "#000080",
+       "#0000ff",
+       "#0080ff",
+       "#00ffff",
+       "#80ffff",
+       "#ffffff",
+       "#ffff00",
+       "#ff8000",
+       "#ff0000",
+       "#800000"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 1.0,
+      "p_low": 0.0,
+      "p_high": 1.0,
+      "mean": 0.028348560904264925,
+      "count": 55382
+     }
+    }
+   ],
+   "band": "refuge_index",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:32631",
+   "proj4": "+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    318870.0,
+    4708500.0,
+    341550.0,
+    4722120.0
+   ],
+   "bounds": [
+    0.79102,
+    42.50767,
+    1.071233,
+    42.635236
+   ],
+   "size": [
+    756,
+    454
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Refugios por orientación de la ladera en cada cumbre",
+   "caption": "Hectáreas de cada orientación, % de refugio estricto y con plantas, índice mediano, día de deshielo mediano de Sentinel-2 (día del año) y pendiente mediana de la LST de verano (°C por año). Las laderas norte y este tienen más refugios en los cuatro parques, y las este, la menor pendiente de la LST.",
+   "tool": null,
+   "csv": "data/refugio_por_orientacion.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Refugios de las crestas a las vaguadas (terciles del índice topográfico de humedad)",
+   "caption": "Hectáreas, % de refugio estricto y con plantas e índice mediano de cada tercil del TWI de cada cumbre. En Guadarrama, Ordesa y Aigüestortes los refugios crecen hacia las vaguadas; en Sierra Nevada, al revés.",
+   "tool": null,
+   "csv": "data/refugio_por_twi.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen del día medio en que se va la nieve por encima de 2.800 m: −0,61 días por año (p = 0,011, Hamed y Rao).",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2800
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 389011}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2800}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "caption": "Por encima de 2.000 m: −0,78 días por año (p = 0,045, Hamed y Rao).",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555546231}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "caption": "Por encima de 2.500 m: −0,41 días por año (p = 0,034, Hamed y Rao).",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 893
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 893}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "caption": "Por encima de 2.500 m: −0,63 días por año (p < 0,001, Hamed y Rao).",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 196014
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 196014}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "map",
+   "title": "Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad oeste (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año; negativa: la nieve se va antes), en gris lo que no tiene tendencia significativa. La cumbre se calculó en dos mitades por el límite de memoria de Earth Engine. En toda la cumbre, el deshielo se adelanta de forma significativa en el 16,1 % de los píxeles.",
+   "tool": "download_trend",
+   "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "day of year/year",
+     "legend": {
+      "type": "continuous",
+      "min": -1.25,
+      "max": 1.25,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -2.6666667461395264,
+      "max": 1.2000000476837158,
+      "p_low": -1.25,
+      "p_high": 0.06666667014360428,
+      "mean": -0.45758952552819687,
+      "count": 69592
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -0.5128205418586731,
+      "max": 0.24036836624145508,
+      "p_low": -0.31333898395299914,
+      "p_high": 0.017157548256218347,
+      "mean": -0.14686368335030453,
+      "count": 69592
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -2.7122836112976074,
+      "max": 2.7122836112976074,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -4.336174488067627,
+      "max": 2.0937371253967285,
+      "p_low": -2.7122836112976074,
+      "p_high": 0.15161961317062378,
+      "mean": -1.2927220255902618,
+      "count": 69592
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 1.4498383279715199e-05,
+      "max": 1.0,
+      "p_low": 0.006682141218334436,
+      "p_high": 0.9394835829734802,
+      "mean": 0.2601748360954382,
+      "count": 69592
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 135.82863998413086,
+      "max": 208.39116088867186,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 91.125,
+      "max": 254.65516662597656,
+      "p_low": 135.82863998413086,
+      "p_high": 208.39116088867186,
+      "mean": 172.04877782934136,
+      "count": 69592
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 7.0,
+      "max": 40.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 7.0,
+      "max": 40.0,
+      "p_low": 27.0,
+      "p_high": 40.0,
+      "mean": 37.88869410277044,
+      "count": 69592
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "bbox": [
+       -3.65,
+       36.9,
+       -3.25,
+       37.25
+      ]
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2800
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "resolution": 30
+    },
+    "python": "mo.download_trend(region={\"bbox\": [-3.65, 36.9, -3.25, 37.25]}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2800}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", resolution=30)"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    442080.0,
+    4083780.0,
+    477840.0,
+    4122810.0
+   ],
+   "bounds": [
+    -3.653103,
+    36.898229,
+    -3.248729,
+    37.251573
+   ],
+   "size": [
+    1192,
+    1301
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "map",
+   "title": "Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad este (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa.",
+   "tool": "download_trend",
+   "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-2.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "day of year/year",
+     "legend": {
+      "type": "continuous",
+      "min": -1.5909091234207153,
+      "max": 1.5909091234207153,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -2.680000066757202,
+      "max": 0.18010753393173218,
+      "p_low": -1.5909091234207153,
+      "p_high": -0.13755050331354204,
+      "mean": -0.7012512314788533,
+      "count": 10995
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -0.4036003053188324,
+      "max": 0.05152600258588791,
+      "p_low": -0.3301226496696472,
+      "p_high": -0.03520670160651207,
+      "mean": -0.18011657632878894,
+      "count": 10995
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -2.9758622741699217,
+      "max": 2.9758622741699217,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -3.667841672897339,
+      "max": 0.46186789870262146,
+      "p_low": -2.9758622741699217,
+      "p_high": -0.3159745812416079,
+      "mean": -1.6171825042225696,
+      "count": 10995
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 0.0002446065773256123,
+      "max": 1.0,
+      "p_low": 0.002921660575084388,
+      "p_high": 0.7429948031902311,
+      "mean": 0.15968453001632824,
+      "count": 10995
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 123.37229461669922,
+      "max": 195.45495056152345,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 107.57828521728516,
+      "max": 232.89352416992188,
+      "p_low": 123.37229461669922,
+      "p_high": 195.45495056152345,
+      "mean": 158.0651115414011,
+      "count": 10995
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 20.0,
+      "max": 40.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 20.0,
+      "max": 40.0,
+      "p_low": 35.0,
+      "p_high": 40.0,
+      "mean": 39.14988631195998,
+      "count": 10995
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "bbox": [
+       -3.25,
+       36.9,
+       -2.55,
+       37.25
+      ]
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2800
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "resolution": 30
+    },
+    "python": "mo.download_trend(region={\"bbox\": [-3.25, 36.9, -2.55, 37.25]}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2800}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", resolution=30)"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    477720.0,
+    4083780.0,
+    540120.0,
+    4122720.0
+   ],
+   "bounds": [
+    -3.251232,
+    36.899154,
+    -2.547607,
+    37.251001
+   ],
+   "size": [
+    2080,
+    1298
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "map",
+   "title": "Dónde se adelanta el deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 29,9 % de los píxeles.",
+   "tool": "download_trend",
+   "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-3.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "day of year/year",
+     "legend": {
+      "type": "continuous",
+      "min": -2.1180624961853027,
+      "max": 2.1180624961853027,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -4.199999809265137,
+      "max": 1.1013157367706299,
+      "p_low": -2.118062610626221,
+      "p_high": 0.4037036895751953,
+      "mean": -0.7874907430738148,
+      "count": 63979
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -0.5150941014289856,
+      "max": 0.19653216004371643,
+      "p_low": -0.3701811730861664,
+      "p_high": 0.07207261025905609,
+      "mean": -0.14834429085221537,
+      "count": 63979
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -3.3641350269317627,
+      "max": 3.3641350269317627,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -4.681075572967529,
+      "max": 1.7860462665557861,
+      "p_low": -3.3641350269317627,
+      "p_high": 0.6549819707870483,
+      "mean": -1.3480351835350373,
+      "count": 63979
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 2.8537367597891716e-06,
+      "max": 1.0,
+      "p_low": 0.0007678396650590003,
+      "p_high": 0.9813374280929565,
+      "mean": 0.30315138933189445,
+      "count": 63979
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 87.80681610107422,
+      "max": 188.28675842285156,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 51.403018951416016,
+      "max": 214.1666717529297,
+      "p_low": 87.80681610107422,
+      "p_high": 188.28675842285156,
+      "mean": 140.6562874214653,
+      "count": 63979
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 36.0,
+      "max": 40.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 36.0,
+      "max": 40.0,
+      "p_low": 40.0,
+      "p_high": 40.0,
+      "mean": 39.99687397427281,
+      "count": 63979
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "resolution": 30
+    },
+    "python": "mo.download_trend(region={\"wdpa_id\": 555546231}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", resolution=30)"
+   },
+   "crs": "EPSG:32630",
+   "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    403860.0,
+    4509990.0,
+    438630.0,
+    4543350.0
+   ],
+   "bounds": [
+    -4.143749,
+    40.735238,
+    -3.726846,
+    41.039061
+   ],
+   "size": [
+    1159,
+    1112
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "map",
+   "title": "Dónde se adelanta el deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 28,6 % de los píxeles válidos.",
+   "tool": "download_trend",
+   "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-4.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "day of year/year",
+     "legend": {
+      "type": "continuous",
+      "min": -2.153846263885498,
+      "max": 2.153846263885498,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -73.5,
+      "max": 43.0,
+      "p_low": -2.153846263885498,
+      "p_high": 1.5512421226501736,
+      "mean": -0.38218455174837207,
+      "count": 33293
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -1.0,
+      "max": 1.0,
+      "p_low": -1.0,
+      "p_high": 0.8745214003323701,
+      "mean": -0.14260704267702673,
+      "count": 33284
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -2.9987169528007507,
+      "max": 2.9987169528007507,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -4.340488910675049,
+      "max": 2.9192018508911133,
+      "p_low": -2.9987169528007507,
+      "p_high": 1.5666989088058472,
+      "mean": -1.067449465268385,
+      "count": 33284
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 1.4216602721717209e-05,
+      "max": 1.0,
+      "p_low": 0.0027111934591084715,
+      "p_high": 1.0,
+      "mean": 0.31600342474455073,
+      "count": 33284
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 161.61105041503907,
+      "max": 256.1222253417971,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -1486.0,
+      "max": 1858.0,
+      "p_low": 161.61105041503907,
+      "p_high": 256.1222253417971,
+      "mean": 211.50021231315904,
+      "count": 33293
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 2.0,
+      "max": 40.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 2.0,
+      "max": 40.0,
+      "p_low": 2.0,
+      "p_high": 40.0,
+      "mean": 26.63265551317094,
+      "count": 33293
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "wdpa_id": 893
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "resolution": 30
+    },
+    "python": "mo.download_trend(region={\"wdpa_id\": 893}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", resolution=30)"
+   },
+   "crs": "EPSG:32631",
+   "proj4": "+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    245490.0,
+    4711050.0,
+    266370.0,
+    4732110.0
+   ],
+   "bounds": [
+    -0.107269,
+    42.509954,
+    0.155968,
+    42.705966
+   ],
+   "size": [
+    696,
+    702
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "map",
+   "title": "Dónde se adelanta el deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m (días por año), en gris lo que no tiene tendencia significativa: se adelanta de forma significativa en el 41,8 % de los píxeles.",
+   "tool": "download_trend",
+   "cog": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-5.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "day of year/year",
+     "legend": {
+      "type": "continuous",
+      "min": -1.4515615701675415,
+      "max": 1.4515615701675415,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -3.4666666984558105,
+      "max": 1.5549451112747192,
+      "p_low": -1.4515615212917328,
+      "p_high": 0.0,
+      "mean": -0.5350227065828563,
+      "count": 57174
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -1.0,
+      "max": 0.7378647923469543,
+      "p_low": -0.4167363837361336,
+      "p_high": -0.0013400476344397423,
+      "mean": -0.20308340665819755,
+      "count": 57174
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -3.500700941085815,
+      "max": 3.500700941085815,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -5.1230058670043945,
+      "max": 2.593838930130005,
+      "p_low": -3.500700941085815,
+      "p_high": -0.012055245945231401,
+      "mean": -1.8000802659071669,
+      "count": 57174
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 3.0070322054598364e-07,
+      "max": 1.0,
+      "p_low": 0.0004640368386753835,
+      "p_high": 0.8596096432209009,
+      "mean": 0.14060719188064064,
+      "count": 57174
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "day of year",
+     "legend": {
+      "type": "continuous",
+      "min": 150.48241226196288,
+      "max": 232.0968406677246,
+      "palette": [
+       "#ffffd9",
+       "#edf8b1",
+       "#c7e9b4",
+       "#7fcdbb",
+       "#41b6c4",
+       "#1d91c0",
+       "#225ea8",
+       "#253494",
+       "#081d58"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 51.389610290527344,
+      "max": 313.0874938964844,
+      "p_low": 150.48241226196288,
+      "p_high": 232.0968406677246,
+      "mean": 189.618139109173,
+      "count": 57174
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 3.0,
+      "max": 40.0,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 3.0,
+      "max": 40.0,
+      "p_low": 17.0,
+      "p_high": 40.0,
+      "mean": 38.54722426277679,
+      "count": 57174
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "wdpa_id": 196014
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ],
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "metric": "melt",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "resolution": 30
+    },
+    "python": "mo.download_trend(region={\"wdpa_id\": 196014}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}], variable=\"SMOD\", sensor=\"Landsat\", metric=\"melt\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", resolution=30)"
+   },
+   "crs": "EPSG:32631",
+   "proj4": "+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs",
+   "extent": [
+    318870.0,
+    4708500.0,
+    341550.0,
+    4722120.0
+   ],
+   "bounds": [
+    0.79102,
+    42.50767,
+    1.071233,
+    42.635236
+   ],
+   "size": [
+    756,
+    454
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Calentamiento de las noches de verano en las cumbres según el satélite y el periodo (LST nocturna de MODIS)",
+   "caption": "Pendiente de Sen (°C por año) y p de Hamed y Rao de la LST nocturna de julio-agosto de cada zona: MODIS Terra de 2000 a 2025 (con MonitorEO 0.3.96 y 0.3.100), Terra de 2000 a 2021 (antes de la deriva de su hora de paso) y MODIS Aqua de 2003 a 2025. La cifra fiable es la de Terra hasta 2021 (+0,070 a +0,104) o la de Aqua (+0,068 a +0,096), no la de Terra hasta 2025 (+0,108 a +0,130).",
+   "tool": null,
+   "csv": "data/comparacion_lstnight.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    18
+   ]
+  },
+  {
+   "id": "r18",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
+   "caption": "Hora solar local media del paso nocturno (banda Night_view_time de MOD11A1), mediana de los píxeles por encima de 2.500 m de cada parque (Guadarrama no tiene píxeles por encima de 2.500 m). Hacia las 22,0 h en 2000-2021; 21,5-21,6 h en 2023, 21,2-21,4 h en 2024 y 20,8-20,9 h en 2025. Por eso la tendencia de 2000-2025 está inflada.",
+   "tool": "time_series",
+   "csv": "data/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.csv",
+   "png": "files/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.png",
+   "unit": "h",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       555546231,
+       893,
+       196014
+      ]
+     },
+     "collection": "MODIS/061/MOD11A1",
+     "band": "Night_view_time",
+     "band_scale": 0.1,
+     "unit": "h",
+     "start": "2000-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 555546231, 893, 196014]}, collection=\"MODIS/061/MOD11A1\", band=\"Night_view_time\", band_scale=0.1, unit=\"h\", start=\"2000-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}])"
+   },
+   "ylabel": "[h]",
+   "references": [
+    9,
+    12,
+    18,
+    19,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/fig_indice_refugio.png",
+   "title": "Figure (PNG): Índice de microrrefugio nival y térmico en las cuatro cumbres, con los refugios estrictos y las citas de especies",
+   "type": "PNG",
+   "bytes": 197543
+  },
+  {
+   "path": "maps/sierra_nevada_refugio.tif",
+   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Sierra Nevada (por encima de 2.800 m)",
+   "type": "GeoTIFF",
+   "bytes": 575395
+  },
+  {
+   "path": "maps/guadarrama_refugio.tif",
+   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de la Sierra de Guadarrama (por encima de 2.000 m)",
+   "type": "GeoTIFF",
+   "bytes": 595304
+  },
+  {
+   "path": "maps/ordesa_refugio.tif",
+   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Ordesa y Monte Perdido (por encima de 2.500 m)",
+   "type": "GeoTIFF",
+   "bytes": 185910
+  },
+  {
+   "path": "maps/aiguestortes_refugio.tif",
+   "title": "Map (GeoTIFF): Microrrefugios de la cumbre de Aigüestortes i Estany de Sant Maurici (por encima de 2.500 m)",
+   "type": "GeoTIFF",
+   "bytes": 471933
+  },
+  {
+   "path": "data/refugio_por_orientacion.csv",
+   "title": "Table (CSV): Refugios por orientación de la ladera en cada cumbre",
+   "type": "CSV",
+   "bytes": 870
+  },
+  {
+   "path": "data/refugio_por_twi.csv",
+   "title": "Table (CSV): Refugios de las crestas a las vaguadas (terciles del índice topográfico de humedad)",
+   "type": "CSV",
+   "bytes": 658
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 377
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Sierra Nevada (SMOD de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 43891
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 370
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 45426
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 385
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-3.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 44251
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 405
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-4.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 46168
+  },
+  {
+   "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31.tif",
+   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad oeste (SMOD de Landsat, 1985-2025)",
+   "type": "GeoTIFF",
+   "bytes": 1941554
+  },
+  {
+   "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-2.tif",
+   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Sierra Nevada, mitad este (SMOD de Landsat, 1985-2025)",
+   "type": "GeoTIFF",
+   "bytes": 572666
+  },
+  {
+   "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-3.tif",
+   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Guadarrama (SMOD de Landsat, 1985-2025)",
+   "type": "GeoTIFF",
+   "bytes": 1832657
+  },
+  {
+   "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-4.tif",
+   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Ordesa (SMOD de Landsat, 1985-2025)",
+   "type": "GeoTIFF",
+   "bytes": 956503
+  },
+  {
+   "path": "maps/trend_SMOD_Landsat_annual_1985-01-01_2025-12-31-5.tif",
+   "title": "Map (GeoTIFF): Dónde se adelanta el deshielo en la cumbre de Aigüestortes (SMOD de Landsat, 1985-2025)",
+   "type": "GeoTIFF",
+   "bytes": 1559901
+  },
+  {
+   "path": "data/comparacion_lstnight.csv",
+   "title": "Table (CSV): Calentamiento de las noches de verano en las cumbres según el satélite y el periodo (LST nocturna de MODIS)",
+   "type": "CSV",
+   "bytes": 3914
+  },
+  {
+   "path": "data/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
+   "type": "CSV",
+   "bytes": 13651
+  },
+  {
+   "path": "files/MOD11A1_Night_view_time_annual_mean_2000-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Hora de paso nocturna de MODIS Terra sobre las cumbres en julio-agosto (2000-2025)",
+   "type": "PNG",
+   "bytes": 97897
+  },
+  {
+   "path": "files/resumen.json",
+   "title": "Resumen por cumbre del índice de refugio, sus criterios y el cruce con las especies (JSON)",
+   "type": "JSON",
+   "bytes": 5490
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Barrou Dumont, Z., Gascoin, S., Inglada, J., Dietz, A., Köhler, J., Lafaysse, M., Monteiro, D., Carmagnola, C., Bayle, A., Dedieu, J.-P., Hagolle, O., & Choler, P. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429.",
+   "doi": "10.5194/tc-19-2407-2025",
+   "url": "https://doi.org/10.5194/tc-19-2407-2025"
+  },
+  {
+   "citation": "Chander, G., Markham, B. L., & Helder, D. L. (2009). Summary of current radiometric calibration coefficients for Landsat MSS, TM, ETM+, and EO-1 ALI sensors. Remote Sensing of Environment, 113(5), 893–903.",
+   "doi": "10.1016/j.rse.2009.01.007",
+   "url": "https://doi.org/10.1016/j.rse.2009.01.007"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1982). Landsat 4-5 Thematic Mapper Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P918ROHC",
+   "url": "https://doi.org/10.5066/P918ROHC"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9TU80IG",
+   "url": "https://doi.org/10.5066/P9TU80IG"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P975CC9B",
+   "url": "https://doi.org/10.5066/P975CC9B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Farr, T. G., Rosen, P. A., Caro, E., Crippen, R., Duren, R., Hensley, S., Kobrick, M., Paller, M., Rodriguez, E., Roth, L., Seal, D., Shaffer, S., Shimada, J., Umland, J., Werner, M., Oskin, M., Burbank, D., & Alsdorf, D. (2007). The Shuttle Radar Topography Mission. Reviews of Geophysics, 45(2), RG2004.",
+   "doi": "10.1029/2005RG000183",
+   "url": "https://doi.org/10.1029/2005RG000183"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Hamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196.",
+   "doi": "10.1016/S0022-1694(97)00125-X",
+   "url": "https://doi.org/10.1016/S0022-1694(97)00125-X"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+   "url": "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD11A1.061"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Landsat Collection 2 Level-1 data courtesy of the U.S. Geological Survey",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

@@ -1,0 +1,1544 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c14-ungulados",
+ "title": "¿Explican el deshielo, el reverdecimiento del pasto y el calor del verano los años buenos y malos de la cabra montés y el rebeco en cuatro parques nacionales de montaña?",
+ "question": null,
+ "summary": "Resultados principales (caso parcial). En los pastos de alta montaña el deshielo marca el calendario: el año en que la nieve se va tarde el pasto brota tarde (correlación de 0,53 en Sierra Nevada a 0,92 en Aigüestortes), así que el día del deshielo, conocido a principios del verano, sirve de aviso de «año tardío o temprano». Cada vez hay menos nieve: los días con nieve bajan 2,8 días por año en Sierra Nevada y 1,65 en Picos de Europa (2001-2025). El verdor de final de verano sube en Aigüestortes y Sierra Nevada. En la cabra montés de Sierra Nevada todavía no se ve el efecto: con los censos públicos de 2001-2018, los cabritos por hembra no se relacionan con ninguna variable de satélite, y del rebeco no hay datos abiertos. La temperatura de la superficie de MODIS desde 2022 no es fiable porque la hora de paso de los satélites Terra y Aqua ha cambiado.",
+ "answer": "Resumen para gestores. (1) El deshielo marca el calendario del pasto. En los pastos por encima de 1.800 m y sin arbolado, el año en que la nieve se va tarde el pasto también brota tarde: la correlación entre el día del deshielo y el inicio del reverdecimiento va de 0,53 (Sierra Nevada) a 0,92 (Aigüestortes). Cuando el deshielo es tardío, el reverdecimiento es además más rápido en los tres parques del norte. El día del deshielo, que se conoce a principios del verano, sirve por tanto para saber si el pasto va adelantado o retrasado ese año. (2) Cada vez hay menos nieve. Los días con nieve al año bajan 2,78 días por año en Sierra Nevada y 1,65 en Picos de Europa (2001-2025, tendencias significativas); en Ordesa y Aigüestortes también bajan, pero sin significación estadística. El deshielo se adelanta 1,11 días por año en Picos (significativo); en los demás parques la tendencia no es significativa. (3) La superficie del pasto tiende a calentarse en verano, pero solo se demuestra en Ordesa. La temperatura de la superficie (no la del aire) de julio-agosto tiene pendientes positivas en los cuatro parques; en los periodos en que la hora de paso de los satélites no había cambiado (Terra 2001-2021, Aqua 2003-2021), en el conjunto del pasto solo Ordesa sube de forma significativa (Aqua, +0,121 °C por año); en los demás parques, de +0,04 a +0,07 °C por año sin significación. (4) El pasto de final de verano ha aumentado. El verdor de mediados de agosto a septiembre sube en Aigüestortes y en Sierra Nevada, y la amplitud del verdor de la temporada sube en Aigüestortes y en Ordesa. No hay relación demostrada entre el calor del verano y el verdor de final de verano en ningún parque. (5) En la cabra montés de Sierra Nevada todavía no se ve el efecto. Con los censos públicos de 2001-2018 (16 años), el número de cabritos por hembra no se relaciona de forma significativa con ninguna variable de satélite, ni siquiera usando solo los 12 años censados en otoño (la más alta, el verdor de primavera, ρ +0,48, p 0,11). Los censos cambian de mes según el año y la sarna no está en los datos: todavía no se puede dar un indicador de julio para fijar cupos. Lo que sí se puede hacer ya es marcar los años extremos y comprobarlos con los datos de caza y de sanidad del parque.\n\nQué hacer. (1) Llevar cada año, en julio, el día del deshielo y la anomalía del verdor de primavera como señal temprana de «año tardío o temprano». (2) Pedir a los parques y a las reservas de caza las series de cabritos por hembra, los pesos y la sarna por sector, para repetir la prueba con datos que lo permitan. (3) Para medir el calor del verano desde 2022, cambiar MODIS por un sensor de hora de paso estable (VIIRS, Landsat o ECOSTRESS): la hora de paso de Terra se adelanta desde 2022 y la de Aqua se retrasa desde 2023, así que ninguno de los dos sirve de relevo.\n\nCalendario del pasto (medias de 2001-2024 de MCD12Q2; días del año). Inicio del reverdecimiento: 93 en Sierra Nevada, 120 en Picos, 123 en Ordesa y 142 en Aigüestortes; 50 % del reverdecimiento: 122, 147, 152 y 167; pico: 168, 193, 200 y 212. Deshielo medio (2001-2025): día 116, 133, 151 y 149; días de nieve al año: 106, 152, 176 y 192; temperatura de la superficie de julio-agosto: 33,0, 22,2, 24,8 y 22,3 °C (en ese orden). En Sierra Nevada el inicio que da MCD12Q2 es anterior al deshielo mediano: con un píxel de 500 m, la mediana mezcla las cotas bajas, que reverdecen antes, con las altas, que aún tienen nieve.\n\nNieve y reverdecimiento (Spearman entre años). Deshielo frente al inicio del reverdecimiento: 0,92 en Aigüestortes, 0,63 en Ordesa, 0,61 en Picos y 0,53 en Sierra Nevada (todas con p ≤ 0,008); frente al 50 % del reverdecimiento, de 0,63 a 0,92; frente a la velocidad del reverdecimiento, 0,73 (p < 0,001) en Aigüestortes, 0,42 (p 0,041) en Ordesa y 0,45 (p 0,029) en Picos, sin relación en Sierra Nevada (0,13). Frente a la anomalía del verdor de abril a mediados de julio, solo Ordesa se acerca a la significación (0,39, p 0,057). Lo que el satélite llama inicio del reverdecimiento sigue muy de cerca al deshielo: es lo que se espera en la alta montaña, pero también puede ser en parte un artefacto, porque MCD12Q2 puede confundir la fusión de la nieve con el brote.\n\nTendencias de 2001-2025 (test de Hamed y Rao, pendiente de Sen). Días de nieve en todo el pasto: −2,78 días por año en Sierra Nevada (p 0,005), −1,65 en Picos (p 0,028), −1,14 en Aigüestortes (p 0,11) y −0,77 en Ordesa (p 0,26). En Sierra Nevada bajan en todas las bandas de altitud (−1,55 a 1.800-2.200 m, −2,75 a 2.200-2.600 m y −1,53 por encima de 2.600 m) y en Picos a 1.800-2.200 m (−1,98). Deshielo: −1,11 días por año en Picos (p 0,034); −0,61 en Sierra Nevada, −0,53 en Aigüestortes y 0,00 en Ordesa, sin significación; ninguna banda de altitud tiene una tendencia significativa del deshielo (calculadas con MonitorEO 0.3.96; las más cercanas, Aigüestortes a 1.800-2.200 m, −0,81 días por año, p 0,069). Temperatura de la superficie de julio-agosto de Terra, 2001-2025: +0,080 °C por año en Picos a 2.200-2.600 m (p 0,020) y +0,083 en Ordesa por encima de 2.600 m (p 0,031); en todo el pasto, de +0,032 a +0,064 sin significación. Como 2022-2025 están enfriados por la deriva de la hora de paso, se dan también los periodos sin deriva: Terra 2001-2021 en todo el pasto, +0,058 a +0,071 °C por año (p ≥ 0,08); Aqua 2003-2021, +0,121 en Ordesa (p 0,039) y +0,036 a +0,074 sin significación en los demás.\n\nVerdor. El NDVI de mediados de agosto a septiembre sube +0,0024 por año en Aigüestortes (p < 0,001) y +0,0015 por año en Sierra Nevada (p 0,001) (Mann-Kendall); el inicio del reverdecimiento se adelanta 0,71 días por año en Aigüestortes (p 0,037), sin tendencia en los demás; la amplitud del EVI2 sube en Aigüestortes (p 0,001) y Ordesa (p 0,023); la velocidad del reverdecimiento no tiene tendencia en ningún parque. Comparando 2013-2024 con 2001-2012, el NDVI de finales de julio a octubre es mayor de +0,027 a +0,047 en Aigüestortes y de +0,008 a +0,029 en Sierra Nevada. La correlación entre la temperatura de la superficie de julio-agosto y el verdor de agosto-septiembre no es significativa en ningún parque (Sierra Nevada −0,34, p 0,100; con Aqua, −0,25, p 0,25).\n\nAños extremos (indicador de julio; z frente a 2001-2020). Primavera pobre (z del NDVI de abril-15 de julio ≤ −1): Sierra Nevada 2001, 2005 (z −2,2), 2012 y 2022; Picos 2017; Ordesa 2002, 2012 y 2022; Aigüestortes 2013 (z −3,1). Deshielo tardío (z ≥ 1): Sierra Nevada 2004, 2010 y 2012; Picos 2013 y 2018; Ordesa 2008, 2010, 2013, 2018 y 2023; Aigüestortes 2008, 2010 y 2013. Superficie cálida en verano (z ≥ 1): Sierra Nevada 2005, 2015, 2017 y 2022; Picos 2010, 2016, 2020 y 2022; Ordesa 2003, 2012, 2015, 2022 y 2024; Aigüestortes 2016, 2019, 2020 y 2022. 2022 sale como año malo (primavera pobre y verano cálido) en Sierra Nevada y en Ordesa, y 2005 en Sierra Nevada: son los años que habría que contrastar primero con los censos, los pesos y la sarna.\n\nCabra montés de Sierra Nevada. Cabritos por hembra según los transectos públicos del parque (GBIF, 2001-2018, años con 50 hembras o más; faltan 2005 y 2006): de 0,13 (2014) a 0,45 (2002). Correlación de Spearman con las variables del mismo año (n = 16): inicio del reverdecimiento ρ −0,13 (p 0,62), velocidad −0,13 (p 0,64), deshielo −0,17 (p 0,53), temperatura de la superficie de julio-agosto −0,36 (p 0,18), verdor de abril-15 de julio +0,30 (p 0,25), pendiente máxima del verdor +0,32 (p 0,24); con la temperatura de Aqua, −0,22 (n 14, p 0,45). Con los 12 años censados de septiembre a diciembre: verdor de primavera +0,48 (p 0,11) y temperatura −0,30 (p 0,34). Ninguna relación es significativa. Los signos (más verdor en primavera y menos calor, más cabritos) van en el sentido que se espera, pero no bastan.\n\nEstado del caso: parcial (2026-11-28). La parte del rebeco queda pendiente porque no hay series abiertas de censos, reclutamiento ni pesos; la de la cabra montés no encuentra relación con los datos públicos disponibles. Es un borrador, aún no revisado por los gestores de los parques.",
+ "method": "Región: los cuatro parques en cada llamada (por su límite de la WDPA, una serie por parque), solo con los píxeles de pasto supraforestal: altitud de 1.800 m o más (Copernicus DEM) y cubierta arbórea de 2000 de 10 % o menos (Hansen). Las bandas de altitud (1.800-2.200, 2.200-2.600 y 2.600 m o más) se hicieron con el mismo filtro (`where`). Picos no tiene píxeles por encima de 2.600 m con estos filtros. El valor de cada parque y año es la mediana espacial.\n\nDatos (MODIS, 2001-2025): fenología de MCD12Q2 (inicio, 50 %, madurez, pico y senescencia del reverdecimiento, amplitud del EVI2 y calidad, 2001-2024, 500 m); día del deshielo (SMOD, del 1 de enero al 31 de agosto) y días de nieve por año natural (SCD) de MOD10A1; temperatura de la superficie (LST) media de julio-agosto de Terra (MOD11A1) y de Aqua (MYD11A1, 2003-2025), con filtro de nubes y de nieve (MOD10A1/MYD10A1 del mismo día), y su hora de paso (banda Day_view_time); NDVI de MOD13Q1 cada 16 días. Hay NDVI todos los años en los cuatro parques (23 compuestos al año) y LST de julio-agosto todos los años (de 23,6 a 42,9 observaciones por píxel y año).\n\nVersión: los resultados de nieve, LST y NDVI son del recálculo con MonitorEO 0.3.100 (2026-11-28), que reduce las variables MODIS en su malla sinusoidal (un valor por píxel MODIS) y filtra la nieve en la LST. MCD12Q2, la comparación de periodos del NDVI, las tendencias del deshielo por banda y la LST de 1.800-2.200 m son de MonitorEO 0.3.96 (MCD12Q2 no cambia entre versiones; las demás no se repitieron por la cuota de Earth Engine). Las cifras recalculadas cambian poco: ≤ 1,5 días en el deshielo y los días de nieve y ≤ 0,28 °C en la LST de un año.\n\nCálculos locales: día del año de MCD12Q2 (días desde 1970 menos los días hasta el 1 de enero, más 1); velocidad del reverdecimiento = amplitud del EVI2 / (madurez − inicio), como Zhang et al. (2003); de la serie de 16 días del NDVI, el verdor de abril a 15 de julio, el de 13 de agosto a 30 de septiembre, el pico y el cruce del 50 %. Tendencias de nieve y LST con el test de Hamed y Rao y la pendiente de Sen (la misma función que trend_table de MonitorEO, comprobada con los datos de 0.3.96); tendencias del verdor y de MCD12Q2 con Mann-Kendall simple; correlaciones de Spearman entre años; z de cada año frente a 2001-2020. Cabra montés: cabritos por hembra de cada año de los transectos del parque publicados en GBIF (años con 50 hembras o más).\n\nAvisos: ningún resultado de MonitorEO devolvió warnings. Landsat no se usó. Las tendencias de LST que incluyen 2022-2025 están sesgadas a la baja por la deriva de la hora de paso (ver Limitaciones).",
+ "sections": [
+  {
+   "title": "Limitaciones y lo que no se pudo hacer",
+   "text": "No hay datos de rebeco. No se encontraron series abiertas (CSV) de censos, de reclutamiento ni de pesos de rebeco para Picos, Ordesa o Aigüestortes; solo hay memorias en PDF. Esa parte de la pregunta queda pendiente de los datos de los parques y de las reservas de caza.\n\nCensos de cabra montés. Los censos públicos se hicieron en distintos meses (de julio a diciembre) y con distinto esfuerzo cada año, cubren todo el macizo y no solo el pasto supraforestal, y no traen la sarna ni los pesos. Con 16 años, la potencia para detectar una correlación moderada es baja.\n\nHora de paso de MODIS. La LST de 2025 sale por debajo de la de 2024 en los cuatro parques a la vez (0,7 °C en Picos, 2,7 en Aigüestortes, 2,9 en Sierra Nevada y 3,3 en Ordesa). La causa es el adelanto de la hora de paso de Terra: unas 10,9-11,1 h solares en 2001-2021, 10,7-10,8 en 2022, 10,5-10,6 en 2023, 10,1-10,2 en 2024 y 9,8-9,9 h en 2025. También 2022-2024 salen algo más fríos de lo que serían. Aqua tampoco es estable: pasa a 12,9-13,3 h en 2003-2022, 13,3-13,5 en 2023, 13,6-13,8 en 2024 y 14,2-14,4 h en 2025, y su LST de 2025 baja frente a 2024 2,9 °C en Aigüestortes, 3,1 en Sierra Nevada, 1,2 en Ordesa y 0,1 en Picos. Por eso las tendencias limpias de la LST terminan en 2021, y para seguir midiendo el calor hace falta otro sensor (VIIRS, Landsat o ECOSTRESS).\n\nMCD12Q2 en alta montaña. El inicio del reverdecimiento puede reflejar la desaparición de la nieve más que el brote. Su calidad media es buena en Sierra Nevada (0,09, de 0 a 3) y peor en el Pirineo (0,3-0,4 de media y hasta 0,8 algunos años). No se filtraron los píxeles por su calidad; solo se da la calidad media de cada año.\n\nPíxel de 500 m a 1 km. Mezcla pasto, roca y lagos. La mediana del parque esconde los contrastes entre laderas y macizos; no se usaron las unidades de censo porque no hay polígonos públicos. Los días de nieve se cuentan por año natural (incluyen la nieve del otoño siguiente); para el invierno de los ungulados sería mejor un año hidrológico. Las métricas de la serie de 16 días del NDVI (pico, cruce del 50 %, senescencia) son ruidosas porque el filtro de nieve cambia los píxeles válidos de un paso a otro, y las tendencias calculadas fuera de MonitorEO con Mann-Kendall no corrigen la autocorrelación.\n\nNo se hizo: el desplazamiento de los animales en altitud (requiere telemetría o avistamientos con altitud), Sentinel-2 o Landsat para escalas finas, VIIRS (VNP22Q2) como relevo de MODIS para la fenología, Aigüestortes y Picos por unidades de caza, y métricas fenológicas por píxel. En el recálculo con 0.3.100 no se repitieron, por la cuota de Earth Engine, las tendencias del deshielo por banda, la LST de 1.800-2.200 m ni los recuentos de imágenes, y no se comprobó si el filtro de nieve quita píxeles de pasto con neveros pequeños."
+  },
+  {
+   "title": "Qué se ha comprobado y qué no",
+   "text": "Comprobado: cada cifra sale de las respuestas de MonitorEO y de sus ficheros o de las tablas del análisis local del caso. Las correlaciones y las z se recalcularon desde los CSV; la conversión de fechas de MCD12Q2 se comprobó a mano (11.479 días = 6 de junio de 2001, día 157); el cálculo local de las tendencias de Hamed y Rao y de la comparación de periodos reproduce exactamente las salidas de MonitorEO 0.3.96. La causa de la LST baja de 2025 (hora de paso de Terra) se comprobó con la banda Day_view_time de MOD11A1, y la deriva de Aqua con la de MYD11A1. La LST recalculada descarta nubes y nieve (dice su README), y sin el filtro de nieve difiere de la filtrada en 0,003 °C de media (máximo 0,125 °C) y da las mismas tendencias. Los DOI de la literatura se verificaron con scite.\n\nNo comprobado: la calidad de los transectos de GBIF año a año (se usaron tal como están publicados); la validación en campo del deshielo y de MCD12Q2 en estos parques; que la malla de las salidas de 0.3.100 sea la sinusoidal (se deduce del código de esa versión y del cambio del número de píxeles, p. ej. de 149 a 157 en Aigüestortes en la LST).\n\nCorrecciones de la revisión de 2026-11-28: se habla de la temperatura de la superficie, no de veranos más cálidos; la relación entre el calor del verano y el verdor de final de verano es una correlación que no se sostiene (no significativa tras el recálculo); la deriva de la hora de paso empieza en 2022 y está comprobada; la banda de deshielo más cercana a la significación es Aigüestortes a 1.800-2.200 m. Recálculo con 0.3.100: las conclusiones no cambian, salvo que la relación entre la LST y el verdor de agosto-septiembre en Sierra Nevada deja de ser significativa, la relación entre el deshielo y el verdor de primavera en Ordesa queda en el límite (p 0,057) y Aqua también deriva desde 2023."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "El NDVI y la fenología de satélite se usan para relacionar el pasto con la dinámica de los grandes herbívoros (Pettorelli et al., 2005, 2011). En ungulados de montaña jóvenes, Pettorelli et al. (2007) compararon el inicio temprano de la vegetación con la velocidad del reverdecimiento como explicación de la supervivencia; un trabajo posterior en el alce (Journal of Animal Ecology, 2011) encontró que el inicio temprano predecía mejor el reclutamiento que la velocidad. Por eso aquí se miden las dos cosas, el inicio y la velocidad. La temperatura de primavera y verano se ha relacionado con el peso de los rebecos (Rughetti y Festa-Bianchet, 2012), pero el efecto varía entre regiones (Ecology Letters, 2013, sobre el crecimiento de los cuernos del íbice en los Alpes suizos). La sarna cambia el peso y la condición de la cabra montés con independencia del ambiente (Journal of Wildlife Diseases, 2015), y los ungulados alpinos se desplazan en altitud con el clima (Büntgen et al., 2017). La fenología de MODIS sigue a Zhang et al. (2003) y los productos de nieve, a Hall et al. (2002). Los censos de cabra montés de Sierra Nevada están descritos en Granados et al. (2020).\n\nPettorelli, N., et al. (2005). Using the satellite-derived NDVI to assess ecological responses to environmental change. Trends in Ecology & Evolution. https://doi.org/10.1016/j.tree.2005.05.011\n\nPettorelli, N., et al. (2007). Early onset of vegetation growth vs. rapid green-up: impacts on juvenile mountain ungulates. Ecology. https://doi.org/10.1890/06-0875\n\nPatterns and causes of demographic variation in a harvested moose population: evidence for the effects of climate and density-dependent drivers (2011). Journal of Animal Ecology. https://doi.org/10.1111/j.1365-2656.2011.01875.x\n\nPettorelli, N., et al. (2011). The Normalized Difference Vegetation Index (NDVI): unforeseen successes in animal ecology. Climate Research. https://doi.org/10.3354/cr00936\n\nRughetti, M., y Festa-Bianchet, M. (2012). Effects of spring-summer temperature on body mass of chamois. Journal of Mammalogy. https://doi.org/10.1644/11-MAMM-A-402.1\n\nEuropean springtime temperature synchronises ibex horn growth across the eastern Swiss Alps (2013). Ecology Letters. https://doi.org/10.1111/ele.12231\n\nDistinguishing disease effects from environmental effects in a mountain ungulate: seasonal variation in body weight, hematology, and serum chemistry among Iberian ibex (Capra pyrenaica) affected by sarcoptic mange (2015). Journal of Wildlife Diseases. https://doi.org/10.7589/2014-01-008\n\nBüntgen, U., et al. (2017). Elevational range shifts in four mountain ungulate species from the Swiss Alps. Ecosphere. https://doi.org/10.1002/ecs2.1761\n\nZhang, X., et al. (2003). Monitoring vegetation phenology using MODIS. Remote Sensing of Environment. https://doi.org/10.1016/S0034-4257(02)00135-9\n\nHall, D. K., et al. (2002). MODIS snow-cover products. Remote Sensing of Environment. https://doi.org/10.1016/S0034-4257(02)00095-0\n\nGranados, J. E., Ros-Candeira, A., Pérez-Luque, A. J., et al. (2020). Long-term monitoring of the Iberian ibex population in the Sierra Nevada of the southeast Iberian Peninsula. Scientific Data. https://doi.org/10.1038/s41597-020-0544-1"
+  },
+  {
+   "title": "Fuentes, datos externos y referencias de MonitorEO",
+   "text": "Datos de cabra montés: Dataset of Iberian ibex population in Sierra Nevada (Spain), GBIF España (IPT), CC0, https://doi.org/10.15470/3ucqfm (https://ipt.gbif.es/archive.do?r=iberianibex; 47,8 MB, descargado el 2026-11-28), de OBSNEV / Espacio Natural Sierra Nevada. Pendientes: censos, reclutamiento y pesos de rebeco (parques de Picos, Ordesa y Aigüestortes y reservas de caza de Asturias, Castilla y León, Cantabria, Aragón y Cataluña); registros de sarna y pesos de cabra montés (Espacio Natural Sierra Nevada); unidades de censo en polígonos; telemetría GPS.\n\nReferencias que devuelven las herramientas de MonitorEO (todas, tal como vienen):\n\nObservatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo. https://doi.org/10.5281/zenodo.23814894\n\nGorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27. https://doi.org/10.1016/j.rse.2017.06.031\n\nNASA LP DAAC at the USGS EROS Center. MCD12Q2.006 Land Cover Dynamics Yearly Global 500m [Dataset]. Earth Engine data catalog, MODIS/061/MCD12Q2. https://doi.org/10.5067/MODIS/MCD12Q2.061\n\nDidan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA LP DAAC. https://doi.org/10.5067/MODIS/MOD13Q1.061\n\nHuete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213. https://doi.org/10.1016/S0034-4257(02)00096-2\n\nTucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150. https://doi.org/10.1016/0034-4257(79)90013-0\n\nHall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NSIDC DAAC. https://doi.org/10.5067/MODIS/MOD10A1.061\n\nHall, D. K., & Riggs, G. A. (2021). MODIS/Aqua Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center. https://doi.org/10.5067/MODIS/MYD10A1.061\n\nHall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140. https://doi.org/10.1016/0034-4257(95)00137-P\n\nRiggs, G. A., Hall, D. K., & Román, M. O. (2017). Overview of NASA's MODIS and VIIRS snow-cover Earth System Data Records. Earth System Science Data, 9(2), 765–777. https://doi.org/10.5194/essd-9-765-2017\n\nDietz, A. J., Wohner, C., & Kuenzer, C. (2012). European snow cover characteristics between 2000 and 2011 derived from improved MODIS daily snow cover products. Remote Sensing, 4(8), 2432–2454. https://doi.org/10.3390/rs4082432\n\nGascoin, S., et al. (2015). A snow cover climatology for the Pyrenees from MODIS snow products. Hydrology and Earth System Sciences, 19(5), 2337–2351. https://doi.org/10.5194/hess-19-2337-2015\n\nHammond, J. C., Saavedra, F. A., & Kampf, S. K. (2018). Global snow zone maps and trends in snow persistence 2001–2016. International Journal of Climatology, 38(12), 4369–4383. https://doi.org/10.1002/joc.5674\n\nWan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA LP DAAC. https://doi.org/10.5067/MODIS/MOD11A1.061\n\nWan, Z., Hook, S., & Hulley, G. (2021). MODIS/Aqua Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center. https://doi.org/10.5067/MODIS/MYD11A1.061\n\nWan, Z. (2014). New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product. Remote Sensing of Environment, 140, 36–45. https://doi.org/10.1016/j.rse.2013.08.027\n\nWan, Z., & Dozier, J. (1996). A generalized split-window algorithm for retrieving land-surface temperature from space. IEEE Transactions on Geoscience and Remote Sensing, 34(4), 892–905. https://doi.org/10.1109/36.508406\n\nEuropean Space Agency, & Airbus (2022). Copernicus DEM [Data set]. https://doi.org/10.5270/ESA-c5d3d65\n\nRizzoli, P., et al. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139. https://doi.org/10.1016/j.isprsjprs.2017.08.008\n\nHansen, M. C., et al. (2013). High-resolution global maps of 21st-century forest cover change. Science, 342(6160), 850–853. https://doi.org/10.1126/science.1244693\n\nMann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259. https://doi.org/10.2307/1907187\n\nKendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93. https://doi.org/10.1093/biomet/30.1-2.81\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389. https://doi.org/10.1080/01621459.1968.10480934\n\nHamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nUNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA), November 2026. https://www.protectedplanet.net\n\nCréditos: Hansen/UMD/Google/USGS/NASA Global Forest Change v1.13 (2000-2025), licence CC BY 4.0. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. MCD12Q2 (MODIS/061/MCD12Q2): terms of use in https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD12Q2#terms-of-use.\n\nManual de MonitorEO (cada variable): NDVI https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada · SMOD https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo · SCD https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve · LST https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie · datos por su ID https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada, Picos de Europa, Ordesa y Aigüestortes",
+  "full_name": "Pastos por encima de 1.800 m y sin arbolado de los Parques Nacionales de Sierra Nevada (WDPA 389011), Picos de Europa (71213), Ordesa y Monte Perdido (893) y Aigüestortes i Estany de Sant Maurici (196014), España",
+  "designation": "Parque Nacional",
+  "area_km2": 1815.3,
+  "wdpa_id": [
+   389011,
+   71213,
+   893,
+   196014
+  ]
+ },
+ "variables": [
+  {
+   "variable": "SMOD",
+   "sensor": "MODIS",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "SCD",
+   "sensor": "MODIS",
+   "name": "Snow cover days",
+   "unit": "days"
+  },
+  {
+   "variable": "LST",
+   "sensor": "MODIS",
+   "name": "Land Surface Temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "MODIS/061/MOD11A1 Day_view_time",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": "h"
+  },
+  {
+   "variable": "MODIS/061/MYD11A1 Day_view_time",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": "h"
+  },
+  {
+   "variable": "MODIS/061/MCD12Q2 EVI_Amplitude_1",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "MODIS",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "comparison",
+   "name": "Comparison of periods"
+  }
+ ],
+ "periods": [
+  [
+   "2001-01-01",
+   "2012-12-31"
+  ],
+  [
+   "2001-01-01",
+   "2024-12-31"
+  ],
+  [
+   "2001-01-01",
+   "2025-07-31"
+  ],
+  [
+   "2001-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2003-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2013-01-01",
+   "2024-12-31"
+  ]
+ ],
+ "years": [
+  2001,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "ungulados",
+  "cabra montés",
+  "Capra pyrenaica",
+  "rebeco",
+  "Rupicapra",
+  "pastos de alta montaña",
+  "reclutamiento",
+  "deshielo",
+  "SMOD",
+  "días de nieve",
+  "SCD",
+  "fenología",
+  "MCD12Q2",
+  "NDVI",
+  "temperatura de la superficie",
+  "LST",
+  "MODIS",
+  "caza",
+  "sarna",
+  "Sierra Nevada",
+  "Picos de Europa",
+  "Ordesa y Monte Perdido",
+  "Aigüestortes"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Día del deshielo de cada año en el pasto de alta montaña (SMOD de MODIS, 2001-2025)",
+   "caption": "Mediana del día del año en que se va la nieve (del 1 de enero al 31 de agosto) en los pastos por encima de 1.800 m y sin arbolado de cada parque (elige el parque). Media: día 116 en Sierra Nevada, 133 en Picos, 149 en Aigüestortes y 151 en Ordesa. Solo en Picos se adelanta de forma significativa (−1,11 días por año, test de Hamed y Rao, p 0,034). Es la señal de principios de verano que dice si el pasto irá tarde o temprano.",
+   "tool": "time_series",
+   "csv": "data/SMOD_Modis_annual_melt_2001-01-01_2025-12-31.csv",
+   "png": "files/SMOD_Modis_annual_melt_2001-01-01_2025-12-31.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "SMOD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "melt",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"SMOD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"melt\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "references": [
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    13,
+    14,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Inicio del reverdecimiento del pasto de cada año (MCD12Q2, 2001-2024)",
+   "caption": "Día del año del inicio del reverdecimiento (Greenup_1 de MCD12Q2, mediana espacial del pasto supraforestal), pasado de días desde 1970 a día del año en el análisis local; la recta es la de Sen de cada parque (Mann-Kendall simple en la leyenda). Media: día 93 en Sierra Nevada, 120 en Picos, 123 en Ordesa y 142 en Aigüestortes. Solo se adelanta de forma significativa en Aigüestortes (−0,71 días por año, p 0,037). Sigue muy de cerca al deshielo.",
+   "tool": null,
+   "csv": "data/inicio_reverdecimiento_dia_del_ano.csv",
+   "png": null,
+   "unit": "día del año",
+   "step": "annual",
+   "call": null,
+   "ylabel": "Inicio del reverdecimiento (día del año)",
+   "references": [
+    13
+   ],
+   "sen": [
+    {
+     "region": "Aigüestortes i Estany de Sant Maurici",
+     "trend": null,
+     "start": "2001-01-01",
+     "end": "2024-12-31",
+     "period": "2001-2024",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2024,
+     "slope": -0.7071428571428571,
+     "intercept": 146.475,
+     "p_value": 0.04195552308586141,
+     "significant": true
+    },
+    {
+     "region": "Ordesa y Monte Perdido",
+     "trend": null,
+     "start": "2001-01-01",
+     "end": "2024-12-31",
+     "period": "2001-2024",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2024,
+     "slope": -0.6,
+     "intercept": 129.6,
+     "p_value": 0.20586252630799226,
+     "significant": false
+    },
+    {
+     "region": "Picos de Europa",
+     "trend": null,
+     "start": "2001-01-01",
+     "end": "2024-12-31",
+     "period": "2001-2024",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2024,
+     "slope": -0.16666666666666666,
+     "intercept": 119.16666666666666,
+     "p_value": 0.6732623633112398,
+     "significant": false
+    },
+    {
+     "region": "Sierra Nevada",
+     "trend": null,
+     "start": "2001-01-01",
+     "end": "2024-12-31",
+     "period": "2001-2024",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2024,
+     "slope": -0.09722222222222221,
+     "intercept": 92.21527777777777,
+     "p_value": 0.7098436764690533,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "table",
+   "title": "¿Va el pasto al ritmo de la nieve? Correlaciones entre años de cada parque",
+   "caption": "Correlación de Spearman entre años (rho) y su p-valor de cada par de variables de cada parque (MonitorEO 0.3.100; MCD12Q2, 2001-2024). El día del deshielo frente al inicio del reverdecimiento: 0,92 en Aigüestortes, 0,63 en Ordesa, 0,61 en Picos y 0,53 en Sierra Nevada. La temperatura de la superficie de julio-agosto frente al verdor de agosto-septiembre no es significativa en ningún parque (Sierra Nevada −0,34, p 0,100).",
+   "tool": null,
+   "csv": "data/correlaciones_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    13
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Días con nieve de cada año en el pasto de alta montaña (SCD de MODIS, 2001-2025)",
+   "caption": "Mediana de los días con nieve de cada año natural en el pasto supraforestal de cada parque. Bajan de forma significativa en Sierra Nevada (−2,78 días por año, p 0,005) y Picos (−1,65, p 0,028); en Aigüestortes (−1,14) y Ordesa (−0,77) también bajan, sin significación (test de Hamed y Rao).",
+   "tool": "time_series",
+   "csv": "data/SCD_Modis_annual_days_2001-01-01_2025-12-31.csv",
+   "png": "files/SCD_Modis_annual_days_2001-01-01_2025-12-31.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "days",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"SCD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"days\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "bars": true,
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Días con nieve de cada año entre 2.200 y 2.600 m (SCD de MODIS, 2001-2025)",
+   "caption": "La misma serie solo en la banda de 2.200-2.600 m. En Sierra Nevada es donde más baja (−2,75 días por año, p 0,004); en Aigüestortes (−1,16, p 0,069) y Picos (−1,31, p 0,076) se queda cerca de la significación.",
+   "tool": "time_series",
+   "csv": "data/SCD_Modis_annual_days_2001-01-01_2025-12-31-2.csv",
+   "png": "files/SCD_Modis_annual_days_2001-01-01_2025-12-31-2.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "days",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2200,
+       "max": 2600
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"SCD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"days\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2200, \"max\": 2600}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "bars": true,
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Tendencias de la nieve y de la temperatura de la superficie por parque, banda de altitud, satélite y periodo",
+   "caption": "Pendiente de Sen por año, τ de Kendall y p-valor del test de Hamed y Rao de las series anuales de MonitorEO 0.3.100 (deshielo en días, días de nieve en días y LST de julio-agosto en °C por año). Las de la LST se dan para Terra 2001-2025, 2001-2024 y 2001-2021 (antes de la deriva de la hora de paso) y 2003-2021, y para Aqua 2003-2021 y 2003-2025; también la LST de Terra sin el filtro de nieve, que da lo mismo. En Picos no hay píxeles por encima de 2.600 m.",
+   "tool": null,
+   "csv": "data/tendencias_nieve_lst_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    13
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie del pasto en julio y agosto (MODIS Terra, 2001-2025)",
+   "caption": "Mediana espacial de la LST media de julio-agosto de Terra (MOD11A1), sin nubes ni nieve. Media de 33,0 °C en Sierra Nevada, 24,8 en Ordesa, 22,3 en Aigüestortes y 22,2 en Picos. Ninguna tendencia de 2001-2025 es significativa en todo el pasto (+0,032 a +0,064 °C por año). Los años 2022-2025, y sobre todo 2025, salen fríos porque Terra pasa cada vez más temprano (siguiente gráfico): no son veranos frescos.",
+   "tool": "time_series",
+   "csv": "data/LST_Modis_annual_mean_2001-01-01_2025-12-31.csv",
+   "png": "files/LST_Modis_annual_mean_2001-01-01_2025-12-31.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD11A1",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"LST\", sensor=\"Modis\", collection=\"MODIS/061/MOD11A1\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "references": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    17,
+    18,
+    19,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Hora solar de paso de MODIS Terra sobre el pasto en julio y agosto (2001-2025)",
+   "caption": "Banda Day_view_time de MOD11A1 (horas solares locales). Terra pasaba a unas 10,9-11,1 h en 2001-2021 y se adelanta desde 2022: 10,7-10,8 h en 2022, 10,5-10,6 en 2023, 10,1-10,2 en 2024 y 9,8-9,9 h en 2025. Una hora antes, la superficie está más fría: por eso la LST de Terra de 2022-2025 no es comparable con la de antes.",
+   "tool": "time_series",
+   "csv": "data/MOD11A1_Day_view_time_annual_mean_2001-01-01_2025-12-31.csv",
+   "png": "files/MOD11A1_Day_view_time_annual_mean_2001-01-01_2025-12-31.png",
+   "unit": "h",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "collection": "MODIS/061/MOD11A1",
+     "band": "Day_view_time",
+     "band_scale": 0.1,
+     "unit": "h",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, collection=\"MODIS/061/MOD11A1\", band=\"Day_view_time\", band_scale=0.1, unit=\"h\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "ylabel": "[h]",
+   "references": [
+    3,
+    5,
+    10,
+    13,
+    15,
+    17,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Hora solar de paso de MODIS Aqua sobre el pasto en julio y agosto (2003-2025)",
+   "caption": "Banda Day_view_time de MYD11A1. Aqua, que se pensaba estable, también deriva, en sentido contrario: pasaba a 12,9-13,3 h en 2003-2022 y se retrasa a 13,3-13,5 h en 2023, 13,6-13,8 en 2024 y 14,2-14,4 h en 2025. No sirve de relevo de Terra para la temperatura desde 2023.",
+   "tool": "time_series",
+   "csv": "data/MYD11A1_Day_view_time_annual_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/MYD11A1_Day_view_time_annual_mean_2003-01-01_2025-12-31.png",
+   "unit": "h",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "collection": "MODIS/061/MYD11A1",
+     "band": "Day_view_time",
+     "band_scale": 0.1,
+     "unit": "h",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, collection=\"MODIS/061/MYD11A1\", band=\"Day_view_time\", band_scale=0.1, unit=\"h\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "ylabel": "[h]",
+   "references": [
+    3,
+    5,
+    10,
+    13,
+    15,
+    17,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie del pasto en julio y agosto (MODIS Aqua, 2003-2025)",
+   "caption": "Mediana espacial de la LST media de julio-agosto de Aqua (MYD11A1), sin nubes ni nieve. En 2003-2021, antes de su deriva, solo Ordesa sube de forma significativa (+0,121 °C por año, p 0,039); los demás, de +0,036 a +0,074 °C por año sin significación. Su 2025 baja frente a 2024 2,9 °C en Aigüestortes y 3,1 en Sierra Nevada por la hora de paso más tardía.",
+   "tool": "time_series",
+   "csv": "data/LST_Modis_annual_mean_2003-01-01_2025-12-31.csv",
+   "png": "files/LST_Modis_annual_mean_2003-01-01_2025-12-31.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MYD11A1",
+     "start": "2003-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"LST\", sensor=\"Modis\", collection=\"MODIS/061/MYD11A1\", start=\"2003-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "references": [
+    3,
+    5,
+    6,
+    10,
+    13,
+    15,
+    17,
+    18,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura de la superficie en julio y agosto por encima de 2.600 m (MODIS Terra, 2001-2025)",
+   "caption": "La LST de Terra solo en la banda de 2.600 m o más (sin píxeles en Picos). En Ordesa sube +0,083 °C por año (p 0,031) en 2001-2025, aun con los años enfriados por la deriva; en 2001-2021, +0,084 sin significación (p 0,17). Es la superficie, no la temperatura del aire.",
+   "tool": "time_series",
+   "csv": "data/LST_Modis_annual_mean_2001-01-01_2025-12-31-2.csv",
+   "png": "files/LST_Modis_annual_mean_2001-01-01_2025-12-31-2.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "LST",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD11A1",
+     "start": "2001-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "07-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2600
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"LST\", sensor=\"Modis\", collection=\"MODIS/061/MOD11A1\", start=\"2001-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"07-01\", \"08-31\"], metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2600}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "references": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    17,
+    18,
+    19,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "LST",
+     "title": "LST: Land Surface Temperature",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lst-land-surface-temperature",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lst-temperatura-de-la-superficie"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Amplitud del verdor de la temporada del pasto (EVI2 de MCD12Q2, 2001-2024)",
+   "caption": "Diferencia entre el EVI2 máximo y el mínimo de la temporada (mediana espacial del pasto supraforestal; MonitorEO 0.3.96, igual en 0.3.100). Sube en Aigüestortes (p 0,001) y en Ordesa (p 0,023) (Mann-Kendall simple). Con ella se calcula la velocidad del reverdecimiento, que no tiene tendencia en ningún parque.",
+   "tool": "time_series",
+   "csv": "data/MCD12Q2_EVI_Amplitude_1_annual_mean_2001-01-01_2024-12-31.csv",
+   "png": "files/MCD12Q2_EVI_Amplitude_1_annual_mean_2001-01-01_2024-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "collection": "MODIS/061/MCD12Q2",
+     "band": "EVI_Amplitude_1",
+     "band_scale": 0.0001,
+     "unit": "1",
+     "start": "2001-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, collection=\"MODIS/061/MCD12Q2\", band=\"EVI_Amplitude_1\", band_scale=0.0001, unit=\"1\", start=\"2001-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "references": [
+    3,
+    5,
+    10,
+    12,
+    13,
+    15,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "comparison",
+   "title": "Verdor de cada periodo de 16 días en 2013-2024 frente a 2001-2012 (NDVI de MODIS)",
+   "caption": "Media de cada periodo de 16 días del NDVI de MOD13Q1 del pasto supraforestal en los dos periodos y su diferencia (elige el parque; MonitorEO 0.3.96). El pasto está más verde de finales de verano a otoño en 2013-2024: rehecho con la serie de 0.3.100, de +0,027 a +0,047 en Aigüestortes y de +0,008 a +0,029 en Sierra Nevada de finales de julio a octubre.",
+   "tool": "compare_series",
+   "csv": "data/comparison_NDVI_Modis_2001-01-01_2012-12-31_2013-01-01_2024-12-31.csv",
+   "png": "files/comparison_NDVI_Modis_2001-01-01_2012-12-31_2013-01-01_2024-12-31.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "compare_series",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "NDVI",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD13Q1",
+     "start": "2001-01-01",
+     "end": "2012-12-31",
+     "other_start": "2013-01-01",
+     "other_end": "2024-12-31",
+     "step": "16-day",
+     "metric": "mean",
+     "stat": "median",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.compare_series(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"NDVI\", sensor=\"Modis\", collection=\"MODIS/061/MOD13Q1\", start=\"2001-01-01\", end=\"2012-12-31\", other_start=\"2013-01-01\", other_end=\"2024-12-31\", step=\"16-day\", metric=\"mean\", stat=\"median\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "names": [
+    "2001-2012",
+    "2013-2024"
+   ],
+   "references": [
+    1,
+    3,
+    5,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Tendencias del calendario y del verdor del pasto por parque",
+   "caption": "Media, pendiente de Sen por año, τ y p-valor de Mann-Kendall simple de las métricas de MCD12Q2 (2001-2024) y de la serie de 16 días del NDVI (2001-2025). El NDVI de 13 de agosto a 30 de septiembre sube +0,0024 por año en Aigüestortes (p < 0,001) y +0,0015 en Sierra Nevada (p 0,001). El pico y su fecha del NDVI de 16 días son métricas ruidosas.",
+   "tool": null,
+   "csv": "data/tendencias_verdor_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    13
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Anomalías del verdor de primavera de cada año (NDVI de MODIS de abril a 15 de julio, z frente a 2001-2020)",
+   "caption": "z del NDVI medio del 1 de abril al 15 de julio de cada año frente a 2001-2020 (MonitorEO marca los episodios con |z| ≥ 1,5). Las primaveras más pobres: Aigüestortes 2013 (z −3,1) y Sierra Nevada 2005 (z −2,2); Sierra Nevada 2022 también baja (z −1,6). Junto con el deshielo, es el indicador de julio propuesto.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_NDVI_Modis_annual_2001-01-01_2025-07-31.csv",
+   "png": "files/anomalies_NDVI_Modis_annual_2001-01-01_2025-07-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "wdpa_id": [
+       389011,
+       71213,
+       893,
+       196014
+      ]
+     },
+     "variable": "NDVI",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MOD13Q1",
+     "start": "2001-01-01",
+     "end": "2025-07-31",
+     "step": "annual",
+     "season": [
+      "04-01",
+      "07-15"
+     ],
+     "metric": "mean",
+     "stat": "median",
+     "reference": [
+      "2001-01-01",
+      "2020-12-31"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      },
+      {
+       "variable": "TREE_COVER",
+       "sensor": "Hansen",
+       "max": 10
+      }
+     ]
+    },
+    "python": "mo.anomalies(region={\"wdpa_id\": [389011, 71213, 893, 196014]}, variable=\"NDVI\", sensor=\"Modis\", collection=\"MODIS/061/MOD13Q1\", start=\"2001-01-01\", end=\"2025-07-31\", step=\"annual\", season=[\"04-01\", \"07-15\"], metric=\"mean\", stat=\"median\", reference=[\"2001-01-01\", \"2020-12-31\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}, {\"variable\": \"TREE_COVER\", \"sensor\": \"Hansen\", \"max\": 10}])"
+   },
+   "references": [
+    1,
+    3,
+    5,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    },
+    {
+     "variable": "TREE_COVER",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Indicador de julio, años extremos de cada parque",
+   "caption": "z de cada año (frente a 2001-2020) del día del deshielo, del NDVI de abril a 15 de julio, del 50 % del reverdecimiento y de la LST de julio-agosto de Terra, y si fue una primavera pobre (z del NDVI ≤ −1) o un verano de superficie cálida (z de la LST ≥ 1). 2022 sale como año malo en Sierra Nevada y en Ordesa, y 2005 en Sierra Nevada. Las z de la LST de 2022-2025 están sesgadas a la baja por la hora de paso.",
+   "tool": null,
+   "csv": "data/indicador_julio_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    13
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Cabra montés de Sierra Nevada, cabritos por hembra frente a las variables de satélite",
+   "caption": "Correlación de Spearman entre los cabritos por hembra de cada año (transectos públicos del parque en GBIF, 2001-2018, años con 50 hembras o más) y cada variable de satélite del mismo año, con todos los censos (16 años) y solo con los de septiembre a diciembre (12 años). Ninguna es significativa; la más alta, el NDVI de primavera con los censos de otoño (+0,48, p 0,11).",
+   "tool": null,
+   "csv": "data/reclutamiento_cabra_montes_0_3_100.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    13
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/SMOD_Modis_annual_melt_2001-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Día del deshielo de cada año en el pasto de alta montaña (SMOD de MODIS, 2001-2025)",
+   "type": "CSV",
+   "bytes": 9343
+  },
+  {
+   "path": "files/SMOD_Modis_annual_melt_2001-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Día del deshielo de cada año en el pasto de alta montaña (SMOD de MODIS, 2001-2025)",
+   "type": "PNG",
+   "bytes": 179959
+  },
+  {
+   "path": "data/inicio_reverdecimiento_dia_del_ano.csv",
+   "title": "Table (CSV): Inicio del reverdecimiento del pasto de cada año (MCD12Q2, 2001-2024)",
+   "type": "CSV",
+   "bytes": 3741
+  },
+  {
+   "path": "data/correlaciones_0_3_100.csv",
+   "title": "Table (CSV): ¿Va el pasto al ritmo de la nieve? Correlaciones entre años de cada parque",
+   "type": "CSV",
+   "bytes": 5242
+  },
+  {
+   "path": "data/SCD_Modis_annual_days_2001-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Días con nieve de cada año en el pasto de alta montaña (SCD de MODIS, 2001-2025)",
+   "type": "CSV",
+   "bytes": 10157
+  },
+  {
+   "path": "files/SCD_Modis_annual_days_2001-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Días con nieve de cada año en el pasto de alta montaña (SCD de MODIS, 2001-2025)",
+   "type": "PNG",
+   "bytes": 58835
+  },
+  {
+   "path": "data/SCD_Modis_annual_days_2001-01-01_2025-12-31-2.csv",
+   "title": "Table (CSV): Días con nieve de cada año entre 2.200 y 2.600 m (SCD de MODIS, 2001-2025)",
+   "type": "CSV",
+   "bytes": 10086
+  },
+  {
+   "path": "files/SCD_Modis_annual_days_2001-01-01_2025-12-31-2.png",
+   "title": "Chart (PNG): Días con nieve de cada año entre 2.200 y 2.600 m (SCD de MODIS, 2001-2025)",
+   "type": "PNG",
+   "bytes": 58819
+  },
+  {
+   "path": "data/tendencias_nieve_lst_0_3_100.csv",
+   "title": "Table (CSV): Tendencias de la nieve y de la temperatura de la superficie por parque, banda de altitud, satélite y periodo",
+   "type": "CSV",
+   "bytes": 6663
+  },
+  {
+   "path": "data/LST_Modis_annual_mean_2001-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie del pasto en julio y agosto (MODIS Terra, 2001-2025)",
+   "type": "CSV",
+   "bytes": 10232
+  },
+  {
+   "path": "files/LST_Modis_annual_mean_2001-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie del pasto en julio y agosto (MODIS Terra, 2001-2025)",
+   "type": "PNG",
+   "bytes": 128472
+  },
+  {
+   "path": "data/MOD11A1_Day_view_time_annual_mean_2001-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Hora solar de paso de MODIS Terra sobre el pasto en julio y agosto (2001-2025)",
+   "type": "CSV",
+   "bytes": 13364
+  },
+  {
+   "path": "files/MOD11A1_Day_view_time_annual_mean_2001-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Hora solar de paso de MODIS Terra sobre el pasto en julio y agosto (2001-2025)",
+   "type": "PNG",
+   "bytes": 108242
+  },
+  {
+   "path": "data/MYD11A1_Day_view_time_annual_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Hora solar de paso de MODIS Aqua sobre el pasto en julio y agosto (2003-2025)",
+   "type": "CSV",
+   "bytes": 12286
+  },
+  {
+   "path": "files/MYD11A1_Day_view_time_annual_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Hora solar de paso de MODIS Aqua sobre el pasto en julio y agosto (2003-2025)",
+   "type": "PNG",
+   "bytes": 113377
+  },
+  {
+   "path": "data/LST_Modis_annual_mean_2003-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Temperatura de la superficie del pasto en julio y agosto (MODIS Aqua, 2003-2025)",
+   "type": "CSV",
+   "bytes": 9409
+  },
+  {
+   "path": "files/LST_Modis_annual_mean_2003-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Temperatura de la superficie del pasto en julio y agosto (MODIS Aqua, 2003-2025)",
+   "type": "PNG",
+   "bytes": 126251
+  },
+  {
+   "path": "data/LST_Modis_annual_mean_2001-01-01_2025-12-31-2.csv",
+   "title": "Table (CSV): Temperatura de la superficie en julio y agosto por encima de 2.600 m (MODIS Terra, 2001-2025)",
+   "type": "CSV",
+   "bytes": 9693
+  },
+  {
+   "path": "files/LST_Modis_annual_mean_2001-01-01_2025-12-31-2.png",
+   "title": "Chart (PNG): Temperatura de la superficie en julio y agosto por encima de 2.600 m (MODIS Terra, 2001-2025)",
+   "type": "PNG",
+   "bytes": 111188
+  },
+  {
+   "path": "data/MCD12Q2_EVI_Amplitude_1_annual_mean_2001-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Amplitud del verdor de la temporada del pasto (EVI2 de MCD12Q2, 2001-2024)",
+   "type": "CSV",
+   "bytes": 13103
+  },
+  {
+   "path": "files/MCD12Q2_EVI_Amplitude_1_annual_mean_2001-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Amplitud del verdor de la temporada del pasto (EVI2 de MCD12Q2, 2001-2024)",
+   "type": "PNG",
+   "bytes": 135381
+  },
+  {
+   "path": "data/comparison_NDVI_Modis_2001-01-01_2012-12-31_2013-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Verdor de cada periodo de 16 días en 2013-2024 frente a 2001-2012 (NDVI de MODIS)",
+   "type": "CSV",
+   "bytes": 17079
+  },
+  {
+   "path": "files/comparison_NDVI_Modis_2001-01-01_2012-12-31_2013-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Verdor de cada periodo de 16 días en 2013-2024 frente a 2001-2012 (NDVI de MODIS)",
+   "type": "PNG",
+   "bytes": 194975
+  },
+  {
+   "path": "data/tendencias_verdor_0_3_100.csv",
+   "title": "Table (CSV): Tendencias del calendario y del verdor del pasto por parque",
+   "type": "CSV",
+   "bytes": 3803
+  },
+  {
+   "path": "data/anomalies_NDVI_Modis_annual_2001-01-01_2025-07-31.csv",
+   "title": "Table (CSV): Anomalías del verdor de primavera de cada año (NDVI de MODIS de abril a 15 de julio, z frente a 2001-2020)",
+   "type": "CSV",
+   "bytes": 18374
+  },
+  {
+   "path": "files/anomalies_NDVI_Modis_annual_2001-01-01_2025-07-31.png",
+   "title": "Chart (PNG): Anomalías del verdor de primavera de cada año (NDVI de MODIS de abril a 15 de julio, z frente a 2001-2020)",
+   "type": "PNG",
+   "bytes": 66589
+  },
+  {
+   "path": "data/indicador_julio_0_3_100.csv",
+   "title": "Table (CSV): Indicador de julio, años extremos de cada parque",
+   "type": "CSV",
+   "bytes": 4809
+  },
+  {
+   "path": "data/reclutamiento_cabra_montes_0_3_100.csv",
+   "title": "Table (CSV): Cabra montés de Sierra Nevada, cabritos por hembra frente a las variables de satélite",
+   "type": "CSV",
+   "bytes": 1586
+  },
+  {
+   "path": "files/anual_por_parque.csv",
+   "title": "Todas las variables de cada parque y año, 2001-2025 (MonitorEO 0.3.100; CSV)",
+   "type": "CSV",
+   "bytes": 33343
+  },
+  {
+   "path": "files/comparacion_antes_despues.csv",
+   "title": "Comparación cifra a cifra entre MonitorEO 0.3.96 y 0.3.100 (CSV)",
+   "type": "CSV",
+   "bytes": 33873
+  },
+  {
+   "path": "files/lst_sensibilidad_2025.csv",
+   "title": "Tendencias de la LST de Terra con y sin los años de deriva de la hora de paso (CSV)",
+   "type": "CSV",
+   "bytes": 1066
+  },
+  {
+   "path": "files/lst_ndvi_robustez.csv",
+   "title": "Correlación entre la LST de julio-agosto y el verdor de agosto-septiembre según el periodo y el satélite (CSV)",
+   "type": "CSV",
+   "bytes": 1124
+  },
+  {
+   "path": "files/ndvi_compare_local.csv",
+   "title": "Verdor de cada periodo de 16 días en 2013-2024 frente a 2001-2012, rehecho con la serie de 0.3.100 (CSV)",
+   "type": "CSV",
+   "bytes": 7261
+  },
+  {
+   "path": "files/reclutamiento_sierra_nevada.csv",
+   "title": "Cabritos, hembras y machos contados cada año en los transectos de cabra montés de Sierra Nevada (GBIF; CSV)",
+   "type": "CSV",
+   "bytes": 1074
+  },
+  {
+   "path": "files/MCD12Q2_Greenup_1_annual_mean_2001-01-01_2024-12-31.csv",
+   "title": "Inicio del reverdecimiento de MCD12Q2 tal como lo da MonitorEO, en días desde 1970 (CSV)",
+   "type": "CSV",
+   "bytes": 11812
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Didan, K. (2021). MODIS/Terra Vegetation Indices 16-Day L3 Global 250m SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD13Q1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD13Q1.061"
+  },
+  {
+   "citation": "Dietz, A. J., Wohner, C., & Kuenzer, C. (2012). European snow cover characteristics between 2000 and 2011 derived from improved MODIS daily snow cover products. Remote Sensing, 4(8), 2432–2454.",
+   "doi": "10.3390/rs4082432",
+   "url": "https://doi.org/10.3390/rs4082432"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Gascoin, S., Hagolle, O., Huc, M., Jarlan, L., Dejoux, J.-F., Szczypta, C., Marti, R., & Sánchez, R. (2015). A snow cover climatology for the Pyrenees from MODIS snow products. Hydrology and Earth System Sciences, 19(5), 2337–2351.",
+   "doi": "10.5194/hess-19-2337-2015",
+   "url": "https://doi.org/10.5194/hess-19-2337-2015"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Aqua Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Hammond, J. C., Saavedra, F. A., & Kampf, S. K. (2018). Global snow zone maps and trends in snow persistence 2001–2016. International Journal of Climatology, 38(12), 4369–4383.",
+   "doi": "10.1002/joc.5674",
+   "url": "https://doi.org/10.1002/joc.5674"
+  },
+  {
+   "citation": "Hansen, M. C., Potapov, P. V., Moore, R., Hancher, M., Turubanova, S. A., Tyukavina, A., Thau, D., Stehman, S. V., Goetz, S. J., Loveland, T. R., Kommareddy, A., Egorov, A., Chini, L., Justice, C. O., & Townshend, J. R. G. (2013). High-resolution global maps of 21st-century forest cover change. Science, 342(6160), 850–853.",
+   "doi": "10.1126/science.1244693",
+   "url": "https://doi.org/10.1126/science.1244693"
+  },
+  {
+   "citation": "Huete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213.",
+   "doi": "10.1016/S0034-4257(02)00096-2",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00096-2"
+  },
+  {
+   "citation": "NASA LP DAAC at the USGS EROS Center. MCD12Q2.006 Land Cover Dynamics Yearly Global 500m [Dataset]. Earth Engine data catalog, MODIS/061/MCD12Q2.",
+   "doi": "10.5067/MODIS/MCD12Q2.061",
+   "url": "https://doi.org/10.5067/MODIS/MCD12Q2.061"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Riggs, G. A., Hall, D. K., & Román, M. O. (2017). Overview of NASA's MODIS and Visible Infrared Imaging Radiometer Suite (VIIRS) snow-cover Earth System Data Records. Earth System Science Data, 9(2), 765–777.",
+   "doi": "10.5194/essd-9-765-2017",
+   "url": "https://doi.org/10.5194/essd-9-765-2017"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Wan, Z. (2014). New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product. Remote Sensing of Environment, 140, 36–45.",
+   "doi": "10.1016/j.rse.2013.08.027",
+   "url": "https://doi.org/10.1016/j.rse.2013.08.027"
+  },
+  {
+   "citation": "Wan, Z., & Dozier, J. (1996). A generalized split-window algorithm for retrieving land-surface temperature from space. IEEE Transactions on Geoscience and Remote Sensing, 34(4), 892–905.",
+   "doi": "10.1109/36.508406",
+   "url": "https://doi.org/10.1109/36.508406"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Aqua Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD11A1.061"
+  },
+  {
+   "citation": "Wan, Z., Hook, S., & Hulley, G. (2021). MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V061 [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD11A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD11A1.061"
+  }
+ ],
+ "credits": [
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Hansen/UMD/Google/USGS/NASA Global Forest Change v1.13 (2000-2025), licence CC BY 4.0",
+  "MCD12Q2.006 Land Cover Dynamics Yearly Global 500m (MODIS/061/MCD12Q2): terms of use in https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD12Q2#terms-of-use"
+ ]
+}

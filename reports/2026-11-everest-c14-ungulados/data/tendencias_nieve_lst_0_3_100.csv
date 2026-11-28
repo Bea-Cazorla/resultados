@@ -1,0 +1,93 @@
+variable,banda,satelite,periodo,parque,n,pendiente_sen_por_ano,tau,p_hamed_rao,significativa
+SMOD,todo el pasto,Terra,2001-2025,Aigüestortes,25,-0.531,-0.18,0.207,no
+SMOD,todo el pasto,Terra,2001-2025,Ordesa,25,0.000,0.03,0.423,no
+SMOD,todo el pasto,Terra,2001-2025,Picos de Europa,25,-1.111,-0.30,0.034,sí
+SMOD,todo el pasto,Terra,2001-2025,Sierra Nevada,25,-0.608,-0.20,0.161,no
+SCD,todo el pasto,Terra,2001-2025,Aigüestortes,25,-1.141,-0.23,0.112,no
+SCD,todo el pasto,Terra,2001-2025,Ordesa,25,-0.766,-0.16,0.262,no
+SCD,todo el pasto,Terra,2001-2025,Picos de Europa,25,-1.652,-0.31,0.028,sí
+SCD,todo el pasto,Terra,2001-2025,Sierra Nevada,25,-2.777,-0.40,0.005,sí
+SCD,1.800-2.200 m,Terra,2001-2025,Aigüestortes,25,-0.983,-0.19,0.191,no
+SCD,1.800-2.200 m,Terra,2001-2025,Ordesa,25,-1.455,-0.17,0.085,no
+SCD,1.800-2.200 m,Terra,2001-2025,Picos de Europa,25,-1.979,-0.32,0.025,sí
+SCD,1.800-2.200 m,Terra,2001-2025,Sierra Nevada,25,-1.548,-0.33,0.020,sí
+SCD,2.200-2.600 m,Terra,2001-2025,Aigüestortes,25,-1.157,-0.26,0.069,no
+SCD,2.200-2.600 m,Terra,2001-2025,Ordesa,25,-0.705,-0.19,0.191,no
+SCD,2.200-2.600 m,Terra,2001-2025,Picos de Europa,25,-1.306,-0.25,0.076,no
+SCD,2.200-2.600 m,Terra,2001-2025,Sierra Nevada,25,-2.751,-0.41,0.004,sí
+SCD,≥ 2.600 m,Terra,2001-2025,Aigüestortes,25,-0.994,-0.21,0.135,no
+SCD,≥ 2.600 m,Terra,2001-2025,Ordesa,25,-0.626,-0.15,0.283,no
+SCD,≥ 2.600 m,Terra,2001-2025,Picos de Europa,0,,,,no
+SCD,≥ 2.600 m,Terra,2001-2025,Sierra Nevada,25,-1.526,-0.29,0.040,sí
+LST,todo el pasto,Terra,2001-2025,Aigüestortes,25,0.049,0.19,0.191,no
+LST,todo el pasto,Terra,2001-2025,Ordesa,25,0.050,0.21,0.148,no
+LST,todo el pasto,Terra,2001-2025,Picos de Europa,25,0.064,0.25,0.084,no
+LST,todo el pasto,Terra,2001-2025,Sierra Nevada,25,0.032,0.14,0.327,no
+LST,todo el pasto,Terra,2001-2024,Aigüestortes,24,0.064,0.28,0.053,no
+LST,todo el pasto,Terra,2001-2024,Ordesa,24,0.071,0.30,0.037,sí
+LST,todo el pasto,Terra,2001-2024,Picos de Europa,24,0.080,0.29,0.047,sí
+LST,todo el pasto,Terra,2001-2024,Sierra Nevada,24,0.054,0.24,0.102,no
+LST,todo el pasto,Terra,2001-2021,Aigüestortes,21,0.058,0.21,0.184,no
+LST,todo el pasto,Terra,2001-2021,Ordesa,21,0.059,0.25,0.116,no
+LST,todo el pasto,Terra,2001-2021,Picos de Europa,21,0.068,0.23,0.147,no
+LST,todo el pasto,Terra,2001-2021,Sierra Nevada,21,0.071,0.28,0.080,no
+LST,todo el pasto,Terra,2003-2021,Aigüestortes,19,0.087,0.30,0.074,no
+LST,todo el pasto,Terra,2003-2021,Ordesa,19,0.039,0.19,0.248,no
+LST,todo el pasto,Terra,2003-2021,Picos de Europa,19,0.034,0.08,0.649,no
+LST,todo el pasto,Terra,2003-2021,Sierra Nevada,19,0.057,0.18,0.278,no
+LST,2.200-2.600 m,Terra,2001-2025,Aigüestortes,25,0.046,0.19,0.191,no
+LST,2.200-2.600 m,Terra,2001-2025,Ordesa,25,0.065,0.29,0.000,sí
+LST,2.200-2.600 m,Terra,2001-2025,Picos de Europa,25,0.080,0.33,0.020,sí
+LST,2.200-2.600 m,Terra,2001-2025,Sierra Nevada,25,0.023,0.11,0.455,no
+LST,2.200-2.600 m,Terra,2001-2021,Aigüestortes,21,0.052,0.20,0.205,no
+LST,2.200-2.600 m,Terra,2001-2021,Ordesa,21,0.073,0.31,0.046,sí
+LST,2.200-2.600 m,Terra,2001-2021,Picos de Europa,21,0.079,0.28,0.080,no
+LST,2.200-2.600 m,Terra,2001-2021,Sierra Nevada,21,0.064,0.26,0.103,no
+LST,2.200-2.600 m,Terra,2003-2021,Aigüestortes,19,0.085,0.29,0.086,no
+LST,2.200-2.600 m,Terra,2003-2021,Ordesa,19,0.075,0.27,0.100,no
+LST,2.200-2.600 m,Terra,2003-2021,Picos de Europa,19,0.065,0.18,0.278,no
+LST,2.200-2.600 m,Terra,2003-2021,Sierra Nevada,19,0.050,0.16,0.345,no
+LST,≥ 2.600 m,Terra,2001-2025,Aigüestortes,25,0.058,0.23,0.112,no
+LST,≥ 2.600 m,Terra,2001-2025,Ordesa,25,0.083,0.27,0.031,sí
+LST,≥ 2.600 m,Terra,2001-2025,Picos de Europa,0,,,,no
+LST,≥ 2.600 m,Terra,2001-2025,Sierra Nevada,25,0.052,0.17,0.225,no
+LST,≥ 2.600 m,Terra,2001-2021,Aigüestortes,21,0.068,0.26,0.103,no
+LST,≥ 2.600 m,Terra,2001-2021,Ordesa,21,0.084,0.22,0.165,no
+LST,≥ 2.600 m,Terra,2001-2021,Picos de Europa,0,,,,no
+LST,≥ 2.600 m,Terra,2001-2021,Sierra Nevada,21,0.076,0.30,0.061,no
+LST,≥ 2.600 m,Terra,2003-2021,Aigüestortes,19,0.098,0.33,0.046,sí
+LST,≥ 2.600 m,Terra,2003-2021,Ordesa,19,0.079,0.16,0.345,no
+LST,≥ 2.600 m,Terra,2003-2021,Picos de Europa,0,,,,no
+LST,≥ 2.600 m,Terra,2003-2021,Sierra Nevada,19,0.067,0.24,0.151,no
+LST,todo el pasto,Aqua,2003-2025,Aigüestortes,23,0.088,0.23,0.132,no
+LST,todo el pasto,Aqua,2003-2025,Ordesa,23,0.123,0.38,0.010,sí
+LST,todo el pasto,Aqua,2003-2025,Picos de Europa,23,0.093,0.35,0.019,sí
+LST,todo el pasto,Aqua,2003-2025,Sierra Nevada,23,0.048,0.25,0.096,no
+LST,todo el pasto,Aqua,2003-2021,Aigüestortes,19,0.074,0.17,0.310,no
+LST,todo el pasto,Aqua,2003-2021,Ordesa,19,0.121,0.35,0.039,sí
+LST,todo el pasto,Aqua,2003-2021,Picos de Europa,19,0.046,0.18,0.278,no
+LST,todo el pasto,Aqua,2003-2021,Sierra Nevada,19,0.036,0.20,0.221,no
+LST,2.200-2.600 m,Aqua,2003-2025,Aigüestortes,23,0.081,0.25,0.096,no
+LST,2.200-2.600 m,Aqua,2003-2025,Ordesa,23,0.103,0.38,0.010,sí
+LST,2.200-2.600 m,Aqua,2003-2025,Picos de Europa,23,0.132,0.38,0.010,sí
+LST,2.200-2.600 m,Aqua,2003-2025,Sierra Nevada,23,0.050,0.21,0.162,no
+LST,2.200-2.600 m,Aqua,2003-2021,Aigüestortes,19,0.069,0.19,0.248,no
+LST,2.200-2.600 m,Aqua,2003-2021,Ordesa,19,0.099,0.29,0.086,no
+LST,2.200-2.600 m,Aqua,2003-2021,Picos de Europa,19,0.075,0.19,0.248,no
+LST,2.200-2.600 m,Aqua,2003-2021,Sierra Nevada,19,0.031,0.18,0.278,no
+LST,≥ 2.600 m,Aqua,2003-2025,Aigüestortes,23,0.097,0.26,0.077,no
+LST,≥ 2.600 m,Aqua,2003-2025,Ordesa,23,0.140,0.43,0.004,sí
+LST,≥ 2.600 m,Aqua,2003-2025,Picos de Europa,0,,,,no
+LST,≥ 2.600 m,Aqua,2003-2025,Sierra Nevada,23,0.092,0.38,0.010,sí
+LST,≥ 2.600 m,Aqua,2003-2021,Aigüestortes,19,0.076,0.19,0.248,no
+LST,≥ 2.600 m,Aqua,2003-2021,Ordesa,19,0.122,0.30,0.074,no
+LST,≥ 2.600 m,Aqua,2003-2021,Picos de Europa,0,,,,no
+LST,≥ 2.600 m,Aqua,2003-2021,Sierra Nevada,19,0.079,0.36,0.033,sí
+LST sin filtro de nieve,todo el pasto,Terra,2001-2025,Aigüestortes,25,0.048,0.19,0.191,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2025,Ordesa,25,0.049,0.21,0.148,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2025,Picos de Europa,25,0.064,0.25,0.084,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2025,Sierra Nevada,25,0.032,0.14,0.327,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2021,Aigüestortes,21,0.058,0.21,0.184,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2021,Ordesa,21,0.061,0.24,0.131,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2021,Picos de Europa,21,0.066,0.23,0.147,no
+LST sin filtro de nieve,todo el pasto,Terra,2001-2021,Sierra Nevada,21,0.070,0.28,0.080,no

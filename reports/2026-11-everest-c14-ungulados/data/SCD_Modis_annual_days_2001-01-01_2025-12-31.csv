@@ -1,0 +1,101 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Aigüestortes i Estany de Sant Maurici,2001-01-01,198.48758806640626,588,348,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2002-01-01,191.46477264165878,588,356,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2003-01-01,211.510132486236,588,358,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2004-01-01,229.5018996524602,588,366,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2005-01-01,181.52900233151186,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2006-01-01,161.49694247449412,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2007-01-01,175.5289913724057,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2008-01-01,218.24090929664428,588,364,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2009-01-01,200.43954536689185,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2010-01-01,219.55773392213553,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2011-01-01,182.4734853254374,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2012-01-01,183.46638295161893,588,366,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2013-01-01,214.5080003487537,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2014-01-01,209.39063264673402,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2015-01-01,168.4318062206911,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2016-01-01,207.16528058075136,588,357,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2017-01-01,187.3330891192348,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2018-01-01,213.5265109200062,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2019-01-01,209.42191766791436,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2020-01-01,184.38385578336363,588,366,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2021-01-01,159.56604675083227,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2022-01-01,168.4472786552285,588,353,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2023-01-01,149.54412085609098,588,365,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2024-01-01,174.58925219372912,588,366,SCD,Modis,annual,days,median,day,500.0
+Aigüestortes i Estany de Sant Maurici,2025-01-01,188.43623068335515,588,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2001-01-01,197.5905975341797,517,348,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2002-01-01,170.52240753173828,517,356,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2003-01-01,203.72111747228266,517,358,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2004-01-01,212.57794189453125,517,366,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2005-01-01,125.46423149108887,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2006-01-01,153.47283935546875,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2007-01-01,164.3616689046224,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2008-01-01,218.130364031567,517,364,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2009-01-01,183.45271955217635,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2010-01-01,214.5963249206543,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2011-01-01,169.46491241455078,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2012-01-01,122.09828186035156,517,366,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2013-01-01,195.18230551395692,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2014-01-01,197.85027313232422,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2015-01-01,139.9298553466797,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2016-01-01,200.4967894973755,517,357,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2017-01-01,151.26765950520834,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2018-01-01,210.40113611544595,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2019-01-01,181,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2020-01-01,166.82595341168292,517,366,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2021-01-01,158.49999999999997,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2022-01-01,160.81012573242188,517,353,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2023-01-01,140.57142639160156,517,365,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2024-01-01,159.77294158935547,517,366,SCD,Modis,annual,days,median,day,500.0
+Ordesa y Monte Perdido,2025-01-01,192.5618896484375,517,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2001-01-01,151.67150497436523,476,348,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2002-01-01,158.46655491420202,476,356,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2003-01-01,172.37071990966797,476,358,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2004-01-01,200.58745002746582,476,366,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2005-01-01,186.64069620768228,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2006-01-01,144.5795440673828,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2007-01-01,136.54374186197916,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2008-01-01,121.61169624328613,476,364,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2009-01-01,170.60889689127603,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2010-01-01,181.61133030482702,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2011-01-01,129.58021036783853,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2012-01-01,166.38940620422363,476,366,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2013-01-01,198.3886973063151,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2014-01-01,161.49187578473772,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2015-01-01,139.57423182896204,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2016-01-01,174.76097106933594,476,357,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2017-01-01,138.46837546608666,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2018-01-01,179.62710910373264,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2019-01-01,155.47837264449507,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2020-01-01,126.3797607421875,476,366,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2021-01-01,157.39963022867838,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2022-01-01,150.3709350456259,476,353,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2023-01-01,98.40540949503581,476,365,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2024-01-01,80.45851071675618,476,366,SCD,Modis,annual,days,median,day,500.0
+Picos de Europa,2025-01-01,127.61336517333984,476,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2001-01-01,133.07474554802926,1829,348,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2002-01-01,102.58029654890835,1829,356,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2003-01-01,154.89496555666423,1829,358,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2004-01-01,161.0553995768229,1829,366,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2005-01-01,112.48599853515626,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2006-01-01,110.39830834524972,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2007-01-01,64.65240265473214,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2008-01-01,111.16700887680054,1829,364,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2009-01-01,138.56961495535714,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2010-01-01,152.7116463860872,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2011-01-01,151.01408017914872,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2012-01-01,109.16540924320375,1829,366,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2013-01-01,117.03346870059059,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2014-01-01,116.95737965901692,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2015-01-01,88.44056752522786,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2016-01-01,75.10999519676778,1829,357,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2017-01-01,98.59861061789773,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2018-01-01,155.04061453683036,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2019-01-01,68.91017780498584,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2020-01-01,62.76088050096485,1829,366,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2021-01-01,79.44036526150174,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2022-01-01,75.46338314480252,1829,353,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2023-01-01,31.395543456077576,1829,365,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2024-01-01,71.01102345784506,1829,366,SCD,Modis,annual,days,median,day,500.0
+Sierra Nevada,2025-01-01,109.4609503647942,1829,365,SCD,Modis,annual,days,median,day,500.0

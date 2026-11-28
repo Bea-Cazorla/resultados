@@ -1,0 +1,93 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Aigüestortes i Estany de Sant Maurici,2003-07-01,25.766536628644083,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2004-07-01,22.208196286354124,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2005-07-01,24.54944024053413,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2006-07-01,22.988887786865234,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2007-07-01,24.646522521972656,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2008-07-01,24.3514218142059,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2009-07-01,24.985218048095703,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2010-07-01,24.409886251522014,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2011-07-01,22.987147796682937,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2012-07-01,25.799739976099744,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2013-07-01,23.97038699752853,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2014-07-01,21.2900321144086,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2015-07-01,25.511818540377877,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2016-07-01,25.180435180664062,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2017-07-01,24.327578828304627,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2018-07-01,24.132776896158855,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2019-07-01,25.58313334994846,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2020-07-01,26.57765483856201,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2021-07-01,24.945239067077637,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2022-07-01,26.926774953541003,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2023-07-01,26.140764991273276,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2024-07-01,25.762106731403673,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Aigüestortes i Estany de Sant Maurici,2025-07-01,22.878681786771185,157,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2003-07-01,27.15541648864746,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2004-07-01,24.375,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2005-07-01,27.49054718017578,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2006-07-01,24.14270489291673,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2007-07-01,26.479999542236328,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2008-07-01,26.39875030517578,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2009-07-01,26.359111150105793,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2010-07-01,25.17066478729248,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2011-07-01,25.788149902897494,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2012-07-01,28.723125457763672,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2013-07-01,25.26650047302246,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2014-07-01,24.20142936706543,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2015-07-01,28.218889236450195,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2016-07-01,27.867218017578125,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2017-07-01,27.806330680847168,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2018-07-01,27.60714340209961,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2019-07-01,27.969927552531708,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2020-07-01,27.991648991902668,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2021-07-01,28.081249237060547,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2022-07-01,28.915783564249676,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2023-07-01,26.956666946411133,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2024-07-01,28.72545945535677,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Ordesa y Monte Perdido,2025-07-01,27.516000747680664,135,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2003-07-01,25.903352737426758,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2004-07-01,24.215416590372723,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2005-07-01,25.840218544006348,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2006-07-01,23.33168888092041,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2007-07-01,24.038570404052734,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2008-07-01,23.70053005218506,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2009-07-01,23.642807642618816,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2010-07-01,25.104814529418945,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2011-07-01,22.46730947494507,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2012-07-01,25.054210662841797,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2013-07-01,25.390182495117188,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2014-07-01,23.505556106567383,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2015-07-01,26.283228556315105,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2016-07-01,26.34249973297119,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2017-07-01,25.669840812683105,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2018-07-01,24.472665786743164,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2019-07-01,23.770000457763672,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2020-07-01,26.481666564941406,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2021-07-01,25.594658851623535,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2022-07-01,27.520106315612793,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2023-07-01,26.606402079264324,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2024-07-01,26.08156394958496,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Picos de Europa,2025-07-01,25.950000762939453,120,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2003-07-01,35.84204185134142,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2004-07-01,33.90402101288157,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2005-07-01,37.2186861038208,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2006-07-01,35.15690970745346,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2007-07-01,35.78562364483824,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2008-07-01,35.717183113098145,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2009-07-01,36.02640771865845,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2010-07-01,35.28656863492285,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2011-07-01,35.16049736542119,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2012-07-01,36.15446390525002,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2013-07-01,35.781736498293675,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2014-07-01,36.52370639589264,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2015-07-01,36.6637077331543,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2016-07-01,36.60423889160156,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2017-07-01,37.15399360242996,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2018-07-01,35.5375067392985,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2019-07-01,36.15826579502651,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2020-07-01,36.03391825011623,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2021-07-01,35.52566753421158,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2022-07-01,37.34931564331055,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2023-07-01,36.67178153991699,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2024-07-01,37.09687532697405,418,62,LST,Modis,annual,mean,median,degC,1000.0
+Sierra Nevada,2025-07-01,33.96549020811569,418,62,LST,Modis,annual,mean,median,degC,1000.0

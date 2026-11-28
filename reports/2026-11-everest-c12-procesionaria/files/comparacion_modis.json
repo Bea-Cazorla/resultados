@@ -1,0 +1,250 @@
+{
+ "antes_0_3_98": {
+  "n": 2386,
+  "spearman_anom": [
+   -0.177,
+   2.5e-18
+  ],
+  "auc_grado3": {
+   "auc": 0.659,
+   "p": 3.7e-18,
+   "p_bilateral": 7.4e-18,
+   "n_grado3": 285
+  },
+  "auc_grado4": 0.685,
+  "auc_por_parque": {
+   "sierra_de_las_nieves": {
+    "auc": 0.58,
+    "p": 0.12,
+    "p_bilateral": 0.25,
+    "n_grado3": 19
+   },
+   "sierra_nevada": {
+    "auc": 0.669,
+    "p": 7.5e-19,
+    "p_bilateral": 1.5e-18,
+    "n_grado3": 266
+   }
+  },
+  "auc_sin_2012": {
+   "auc": 0.637,
+   "p": 9.6e-11,
+   "p_bilateral": 1.9e-10,
+   "n_grado3": 200
+  },
+  "auc_sin_2011_2012": {
+   "auc": 0.593,
+   "p": 5.2e-05,
+   "p_bilateral": 0.0001,
+   "n_grado3": 160
+  },
+  "auc_px_ge35": {
+   "auc": 0.696,
+   "p": 9.5e-18,
+   "p_bilateral": 1.9e-17,
+   "n_grado3": 190
+  },
+  "auc_px_lt35": {
+   "auc": 0.602,
+   "p": 0.00056,
+   "p_bilateral": 0.0011,
+   "n_grado3": 95
+  },
+  "auc_px_lt20": {
+   "auc": 0.551,
+   "p": 0.16,
+   "p_bilateral": 0.32,
+   "n_grado3": 34
+  },
+  "auc_px_nuevo_ge35": {
+   "auc": 0.683,
+   "p": 1.1e-17,
+   "p_bilateral": 2.2e-17,
+   "n_grado3": 215
+  },
+  "auc_px_nuevo_lt20": {
+   "auc": 0.554,
+   "p": 0.16,
+   "p_bilateral": 0.33,
+   "n_grado3": 30
+  },
+  "anom_mediana_por_grado": {
+   "0": 0.016,
+   "1": -0.065,
+   "2": -0.391,
+   "3": -0.597,
+   "4": -0.736,
+   "5": -1.609
+  },
+  "umbrales": {
+   "-0.25": {
+    "sens": 0.642,
+    "espec": 0.607,
+    "vpp": 0.173
+   },
+   "-1": {
+    "sens": 0.379,
+    "espec": 0.822,
+    "vpp": 0.213
+   },
+   "-1.5": {
+    "sens": 0.242,
+    "espec": 0.902,
+    "vpp": 0.24
+   },
+   "-2": {
+    "sens": 0.105,
+    "espec": 0.947,
+    "vpp": 0.199
+   }
+  },
+  "prevalencia_grado3": 0.119,
+  "spearman_por_invierno_sn": {
+   "2001": -0.21,
+   "2002": -0.13,
+   "2003": -0.24,
+   "2004": 0.01,
+   "2005": -0.09,
+   "2006": 0.06,
+   "2007": 0.14,
+   "2008": -0.13,
+   "2009": -0.25,
+   "2010": 0.16,
+   "2011": -0.28,
+   "2012": -0.39,
+   "2013": 0.19,
+   "2014": -0.01,
+   "2015": -0.18
+  },
+  "spearman_recup": [
+   -0.013,
+   0.51
+  ]
+ },
+ "despues_0_3_100": {
+  "n": 2392,
+  "spearman_anom": [
+   -0.181,
+   4.1e-19
+  ],
+  "auc_grado3": {
+   "auc": 0.665,
+   "p": 1.3e-19,
+   "p_bilateral": 2.5e-19,
+   "n_grado3": 286
+  },
+  "auc_grado4": 0.714,
+  "auc_por_parque": {
+   "sierra_de_las_nieves": {
+    "auc": 0.593,
+    "p": 0.089,
+    "p_bilateral": 0.18,
+    "n_grado3": 19
+   },
+   "sierra_nevada": {
+    "auc": 0.675,
+    "p": 3.4e-20,
+    "p_bilateral": 6.8e-20,
+    "n_grado3": 267
+   }
+  },
+  "auc_sin_2012": {
+   "auc": 0.647,
+   "p": 4.2e-12,
+   "p_bilateral": 8.4e-12,
+   "n_grado3": 201
+  },
+  "auc_sin_2011_2012": {
+   "auc": 0.606,
+   "p": 4.9e-06,
+   "p_bilateral": 9.7e-06,
+   "n_grado3": 161
+  },
+  "auc_px_ge35": {
+   "auc": 0.697,
+   "p": 5.7e-18,
+   "p_bilateral": 1.1e-17,
+   "n_grado3": 190
+  },
+  "auc_px_lt35": {
+   "auc": 0.62,
+   "p": 5.8e-05,
+   "p_bilateral": 0.00012,
+   "n_grado3": 96
+  },
+  "auc_px_lt20": {
+   "auc": 0.61,
+   "p": 0.016,
+   "p_bilateral": 0.031,
+   "n_grado3": 35
+  },
+  "auc_px_nuevo_ge35": {
+   "auc": 0.682,
+   "p": 1.6e-17,
+   "p_bilateral": 3.2e-17,
+   "n_grado3": 215
+  },
+  "auc_px_nuevo_lt20": {
+   "auc": 0.619,
+   "p": 0.014,
+   "p_bilateral": 0.028,
+   "n_grado3": 31
+  },
+  "anom_mediana_por_grado": {
+   "0": 0.013,
+   "1": -0.048,
+   "2": -0.352,
+   "3": -0.624,
+   "4": -0.707,
+   "5": -1.436
+  },
+  "umbrales": {
+   "-0.25": {
+    "sens": 0.654,
+    "espec": 0.606,
+    "vpp": 0.175
+   },
+   "-1": {
+    "sens": 0.367,
+    "espec": 0.815,
+    "vpp": 0.202
+   },
+   "-1.5": {
+    "sens": 0.22,
+    "espec": 0.898,
+    "vpp": 0.216
+   },
+   "-2": {
+    "sens": 0.112,
+    "espec": 0.945,
+    "vpp": 0.208
+   }
+  },
+  "prevalencia_grado3": 0.12,
+  "spearman_por_invierno_sn": {
+   "2001": -0.22,
+   "2002": -0.09,
+   "2003": -0.19,
+   "2004": -0.03,
+   "2005": -0.15,
+   "2006": 0.03,
+   "2007": 0.13,
+   "2008": -0.18,
+   "2009": -0.26,
+   "2010": 0.2,
+   "2011": -0.31,
+   "2012": -0.4,
+   "2013": 0.19,
+   "2014": -0.01,
+   "2015": -0.23
+  },
+  "spearman_recup": [
+   -0.014,
+   0.49
+  ]
+ },
+ "spearman_anom_antes_vs_despues": [
+  0.961,
+  4830
+ ]
+}

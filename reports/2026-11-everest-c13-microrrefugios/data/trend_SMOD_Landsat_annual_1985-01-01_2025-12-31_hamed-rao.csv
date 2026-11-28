@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Sierra Nevada,all,year,40,-0.24102564102564103,-2.544977553639433,0.010928476298695181,True,-0.6050493324506466,171.7830863224234,1985,2025,0.7407587105301137,,SMOD,Landsat,annual,melt,mean,hamed-rao,day,day year-1,30.0

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-28T20:11:19",
+ "updated": "2026-11-28T20:14:56",
  "software": {
   "monitoreo": "0.3.101"
  },
@@ -39,6 +39,106 @@
   "profile": "Seasonal profile"
  },
  "reports": [
+  {
+   "id": "2026-11-everest-c13-microrrefugios",
+   "title": "¿Qué rincones de las cumbres mantienen la nieve hasta tarde y se calientan menos desde 1985, y coinciden con la flora de cumbre y las mariposas de montaña que resisten?",
+   "question": null,
+   "summary": "Resultados principales. En las cumbres de los cuatro parques la nieve se va antes y las noches de verano son más cálidas que hace décadas. El día medio en que se va la nieve (Landsat, 1985-2025) se adelanta entre 0,4 y 0,8 días por año (unas 2 a 4 semanas en 40 años), de forma significativa en los cuatro. La temperatura nocturna de la superficie en julio-agosto (MODIS) sube entre 0,07 y 0,10 °C por año de 2000 a 2021, y MODIS Aqua da una subida parecida de 2003 a 2025 (0,07 a 0,10 °C por año); la cifra de 2000-2025 de MODIS Terra (0,11 a 0,13) está inflada porque su paso nocturno se ha adelantado desde 2022. Aun así quedan refugios: los píxeles de 30 m que hoy pierden la nieve tarde (el 25 % más tardío de su zona), cuyo deshielo no se ha adelantado de forma significativa y cuya superficie de verano se ha calentado menos que la mediana son entre el 4,8 % de la zona de cumbre (Guadarrama, 275 ha) y el 10,5 % (Ordesa, 153 ha); 430 ha en Sierra Nevada y 290 ha en Aigüestortes. Están sobre todo en las laderas norte y este y, salvo en Sierra Nevada, en las vaguadas. Muchos son roca o nieve casi permanente: con plantas (NDVI de verano de 0,1 o más) quedan 23 ha en Sierra Nevada, 39 en Ordesa, 141 en Aigüestortes y 274 en Guadarrama. El cruce con las especies es débil por falta de citas precisas en las cumbres; solo Plantago nivalis aparece en refugios con plantas más de lo esperado (3 de 28 celdas). Los refugios no están validados en campo. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) usar los mapas de refugio para poner los sensores de temperatura del suelo, las parcelas de flora de neveros y los transectos de mariposas y comprobar que son refugios reales; (2) proteger del pisoteo, del pastoreo intensivo y de nuevas pistas las manchas de refugio con plantas (umbrías y vaguadas altas) y recoger en ellas semilla de las especies de neveros para su conservación fuera del parque; y (3) usar el resultado para priorizar, no como delimitación: es relativo dentro de cada parque.",
+   "region": {
+    "name": "Cumbres de Sierra Nevada, Guadarrama, Ordesa y Aigüestortes",
+    "full_name": "Zonas de cumbre de los Parques Nacionales de Sierra Nevada (WDPA 389011, por encima de 2.800 m), Sierra de Guadarrama (WDPA 555546231, por encima de 2.000 m), Ordesa y Monte Perdido (WDPA 893, por encima de 2.500 m) y Aigüestortes i Estany de Sant Maurici (WDPA 196014, por encima de 2.500 m), España",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 1494.6,
+    "bounds": [
+     -4.143749,
+     36.898229,
+     1.071233,
+     42.705966
+    ]
+   },
+   "variables": [
+    {
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "name": "Snow melt-out day",
+     "unit": "day of year"
+    },
+    {
+     "variable": "MODIS/061/MOD11A1 Night_view_time",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": "h"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2000-01-01",
+     "2025-12-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "microrrefugios",
+    "nieve",
+    "día de deshielo",
+    "SMOD",
+    "temperatura de la superficie",
+    "LST",
+    "ECOSTRESS",
+    "MODIS",
+    "flora de cumbre",
+    "Plantago nivalis",
+    "mariposas",
+    "Parnassius apollo",
+    "Sierra Nevada",
+    "Sierra de Guadarrama",
+    "Ordesa y Monte Perdido",
+    "Aigüestortes",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c13-microrrefugios/report.json",
+   "thumbnail": "reports/2026-11-everest-c13-microrrefugios/thumbnail.png",
+   "maps": 9,
+   "charts": 8
+  },
   {
    "id": "2026-11-everest-c17-nieve-polvo-careo",
    "title": "¿Cómo han cambiado desde 2000 la nieve y el deshielo en las cabeceras de las acequias de careo de Sierra Nevada, y los adelanta el polvo sahariano?",
@@ -504,6 +604,157 @@
    "charts": 8
   },
   {
+   "id": "2026-11-everest-c14-ungulados",
+   "title": "¿Explican el deshielo, el reverdecimiento del pasto y el calor del verano los años buenos y malos de la cabra montés y el rebeco en cuatro parques nacionales de montaña?",
+   "question": null,
+   "summary": "Resultados principales (caso parcial). En los pastos de alta montaña el deshielo marca el calendario: el año en que la nieve se va tarde el pasto brota tarde (correlación de 0,53 en Sierra Nevada a 0,92 en Aigüestortes), así que el día del deshielo, conocido a principios del verano, sirve de aviso de «año tardío o temprano». Cada vez hay menos nieve: los días con nieve bajan 2,8 días por año en Sierra Nevada y 1,65 en Picos de Europa (2001-2025). El verdor de final de verano sube en Aigüestortes y Sierra Nevada. En la cabra montés de Sierra Nevada todavía no se ve el efecto: con los censos públicos de 2001-2018, los cabritos por hembra no se relacionan con ninguna variable de satélite, y del rebeco no hay datos abiertos. La temperatura de la superficie de MODIS desde 2022 no es fiable porque la hora de paso de los satélites Terra y Aqua ha cambiado.",
+   "region": {
+    "name": "Sierra Nevada, Picos de Europa, Ordesa y Aigüestortes",
+    "full_name": "Pastos por encima de 1.800 m y sin arbolado de los Parques Nacionales de Sierra Nevada (WDPA 389011), Picos de Europa (71213), Ordesa y Monte Perdido (893) y Aigüestortes i Estany de Sant Maurici (196014), España",
+    "designation": "Parque Nacional",
+    "area_km2": 1815.3,
+    "wdpa_id": [
+     389011,
+     71213,
+     893,
+     196014
+    ]
+   },
+   "variables": [
+    {
+     "variable": "SMOD",
+     "sensor": "MODIS",
+     "name": "Snow melt-out day",
+     "unit": "day of year"
+    },
+    {
+     "variable": "SCD",
+     "sensor": "MODIS",
+     "name": "Snow cover days",
+     "unit": "days"
+    },
+    {
+     "variable": "LST",
+     "sensor": "MODIS",
+     "name": "Land Surface Temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "MODIS/061/MOD11A1 Day_view_time",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": "h"
+    },
+    {
+     "variable": "MODIS/061/MYD11A1 Day_view_time",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": "h"
+    },
+    {
+     "variable": "MODIS/061/MCD12Q2 EVI_Amplitude_1",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    }
+   ],
+   "periods": [
+    [
+     "2001-01-01",
+     "2012-12-31"
+    ],
+    [
+     "2001-01-01",
+     "2024-12-31"
+    ],
+    [
+     "2001-01-01",
+     "2025-07-31"
+    ],
+    [
+     "2001-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2003-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2013-01-01",
+     "2024-12-31"
+    ]
+   ],
+   "years": [
+    2001,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "ungulados",
+    "cabra montés",
+    "Capra pyrenaica",
+    "rebeco",
+    "Rupicapra",
+    "pastos de alta montaña",
+    "reclutamiento",
+    "deshielo",
+    "SMOD",
+    "días de nieve",
+    "SCD",
+    "fenología",
+    "MCD12Q2",
+    "NDVI",
+    "temperatura de la superficie",
+    "LST",
+    "MODIS",
+    "caza",
+    "sarna",
+    "Sierra Nevada",
+    "Picos de Europa",
+    "Ordesa y Monte Perdido",
+    "Aigüestortes"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c14-ungulados/report.json",
+   "thumbnail": "reports/2026-11-everest-c14-ungulados/thumbnail.png",
+   "maps": 0,
+   "charts": 17
+  },
+  {
    "id": "2026-11-everest-c11-pinares-claras-sequia",
    "title": "¿Resisten mejor la sequía los pinares de repoblación aclarados, y dónde hay frondosas bajo el pinar que justifiquen aclarar o enriquecer?",
    "question": null,
@@ -629,6 +880,138 @@
    "thumbnail": "reports/2026-11-everest-c11-pinares-claras-sequia/thumbnail.png",
    "maps": 2,
    "charts": 9
+  },
+  {
+   "id": "2026-11-everest-c12-procesionaria",
+   "title": "¿Se puede cartografiar cada invierno la defoliación de los pinares por la procesionaria con satélite, separándola de la sequía, para decidir qué rodales tratar?",
+   "question": null,
+   "summary": "Resultados principales (caso parcial). El satélite sí ve la defoliación por procesionaria, pero la señal es débil para decidir rodal a rodal. En los 195 rodales de pinar del seguimiento de la Junta de Andalucía (COPLAS) de los dos parques, la caída del verdor de otoño a final de invierno (NDVI de MODIS, comparada con la historia de cada rodal) es mayor cuanto mayor es el grado de infestación de 2001-2015: de una anomalía mediana de +0,01 en los rodales sin daño a −0,71 en el grado 4 y −1,44 en el grado 5. Pero solo separa los rodales con daño (grado 3 o más) de los sanos en el 66 % de los pares (AUC 0,665; 0,714 para el grado 4 o más). Funciona en los brotes grandes: en el de 2011-2012 de Sierra Nevada, con la mitad de los rodales en grado 3 o más, el mapa de caída invernal coincide con el de daños y la zona más dañada bajó 6,2 desviaciones (MAD) respecto a un pinar sano y volvió a su referencia en 1,4 años; en otros años con daños (2004, 2005) el satélite no los separa. Con el umbral práctico (anomalía de −1,5 o menos), 1 de cada 4-5 avisos acierta (22 %, frente al 12 % de rodales dañados de base) y se marca como sospechoso al 10 % de los rodales sanos. La sequía de verano se separa (la caída de verano no crece con el grado y la de invierno se recupera en primavera igual en todos los grados), pero los inviernos fríos bajan todo el pinar de Sierra Nevada a la vez. Landsat no mejora a MODIS y Sentinel-2, que da mapas a 10-20 m, no se ha podido calibrar: no hay datos de campo COPLAS abiertos posteriores a 2015. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) pedir a la Consejería los grados COPLAS de 2016-2026 y los rodales tratados (Btk, trampas) y con cajas nido, para calibrar Sentinel-2 y medir si los tratamientos funcionan (comparación tratado frente a no tratado antes y después); (2) mientras tanto, usar la tabla anual de anomalías por rodal de MODIS como lista de rodales a revisar en campo cada marzo; y (3) no usar el mapa de Sentinel-2 como único criterio para tratar.",
+   "region": {
+    "name": "Sierra Nevada y Sierra de las Nieves",
+    "full_name": "Parques Nacionales de Sierra Nevada (WDPA 389011) y de la Sierra de las Nieves (WDPA 555700945), España; sus 195 rodales de pinar del seguimiento COPLAS de la procesionaria",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 1088.6,
+    "bounds": [
+     -3.548697,
+     36.94959,
+     -2.663116,
+     37.190223
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "MODIS",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "TMIN",
+     "sensor": "ERA5-Land",
+     "name": "Minimum air temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    }
+   ],
+   "periods": [
+    [
+     "2000-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2000-01-01",
+     "2026-06-30"
+    ],
+    [
+     "2002-01-01",
+     "2016-12-31"
+    ],
+    [
+     "2017-10-01",
+     "2026-06-30"
+    ],
+    [
+     "2025-10-01",
+     "2025-11-30"
+    ],
+    [
+     "2026-02-01",
+     "2026-03-31"
+    ]
+   ],
+   "years": [
+    2000,
+    2026
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "procesionaria del pino",
+    "Thaumetopoea pityocampa",
+    "defoliación",
+    "pinar",
+    "COPLAS",
+    "NDVI",
+    "MODIS",
+    "Sentinel-2",
+    "Landsat",
+    "BACI",
+    "sequía",
+    "frío invernal",
+    "Sierra Nevada",
+    "Sierra de las Nieves",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c12-procesionaria/report.json",
+   "thumbnail": "reports/2026-11-everest-c12-procesionaria/thumbnail.png",
+   "maps": 1,
+   "charts": 7
   },
   {
    "id": "2026-11-everest-c05-retamar-teide",

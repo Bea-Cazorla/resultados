@@ -1,0 +1,97 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Aigüestortes i Estany de Sant Maurici,2001-01-01,11479,122,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2002-01-01,11834.000000000002,112,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2003-01-01,12191,230,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2004-01-01,12580,244,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2005-01-01,12921,218,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2006-01-01,13281.000000000002,188,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2007-01-01,13654,163,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2008-01-01,14031.999999999998,161,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2009-01-01,14391,177,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2010-01-01,14765,192,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2011-01-01,15090,187,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2012-01-01,15472.999999999998,157,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2013-01-01,15880,199,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2014-01-01,16226.000000000002,218,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2015-01-01,16568,210,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2016-01-01,16952,267,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2017-01-01,17298,234,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2018-01-01,17692,253,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2019-01-01,18037,197,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2020-01-01,18390,258,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2021-01-01,18755.000000000004,258,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2022-01-01,19120,206,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2023-01-01,19473,240,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Aigüestortes i Estany de Sant Maurici,2024-01-01,19865.000000000004,249,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2001-01-01,11468,201,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2002-01-01,11816,197,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2003-01-01,12165,265,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2004-01-01,12552,293,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2005-01-01,12901,266,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2006-01-01,13261.000000000002,280,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2007-01-01,13630.999999999998,274,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2008-01-01,14015.000000000004,230,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2009-01-01,14370,255,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2010-01-01,14745.999999999998,263,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2011-01-01,15077.999999999998,298,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2012-01-01,15462.000000000002,268,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2013-01-01,15858,298,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2014-01-01,16199,269,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2015-01-01,16542.000000000004,260,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2016-01-01,16932.19252691577,296,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2017-01-01,17283,290,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2018-01-01,17670.000000000004,288,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2019-01-01,18019,263,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2020-01-01,18370,302,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2021-01-01,18739,293,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2022-01-01,19107,252,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2023-01-01,19455,275,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Ordesa y Monte Perdido,2024-01-01,19852,285,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2001-01-01,11430.377792823288,100,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2002-01-01,11779,122,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2003-01-01,12166.67803030303,146,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2004-01-01,12552,185,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2005-01-01,12912,141,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2006-01-01,13267.000000000002,155,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2007-01-01,13650.666666666666,200,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2008-01-01,13968,187,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2009-01-01,14382.6,164,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2010-01-01,14717,234,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2011-01-01,15090.4,147,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2012-01-01,15468,198,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2013-01-01,15860.522540983608,92,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2014-01-01,16200,178,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2015-01-01,16559,108,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2016-01-01,16928.5,195,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2017-01-01,17277,170,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2018-01-01,17672.75920679887,196,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2019-01-01,18032,188,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2020-01-01,18350,236,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2021-01-01,18738.555555555555,252,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2022-01-01,19106.622457282345,158,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2023-01-01,19463,219,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Picos de Europa,2024-01-01,19824.555959302324,262,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2001-01-01,11405.999999999998,95,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2002-01-01,11775.999999999998,99,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2003-01-01,12148,365,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2004-01-01,12521,496,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2005-01-01,12872,46,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2006-01-01,13239,175,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2007-01-01,13603,187,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2008-01-01,13966,255,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2009-01-01,14354.999999999998,132,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2010-01-01,14714,288,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2011-01-01,15075,622,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2012-01-01,15432,90,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2013-01-01,15803,204,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2014-01-01,16159.000000000002,165,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2015-01-01,16525,223,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2016-01-01,16898,290,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2017-01-01,17254,176,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2018-01-01,17647,175,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2019-01-01,17973,144,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2020-01-01,18342,355,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2021-01-01,18718,472,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2022-01-01,19095,115,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2023-01-01,19433.000000000004,131,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656
+Sierra Nevada,2024-01-01,19814.333333333332,266,1,MODIS/061/MCD12Q2 Greenup_1,,annual,mean,median,day,463.31271652791656

@@ -1,0 +1,21 @@
+censos,variable_de_satelite,n_anos,rho_spearman,p
+todos los censos (2001-2018),"inicio del reverdecimiento (MCD12Q2, día)",16,-0.13,0.620
+todos los censos (2001-2018),"50 % del reverdecimiento (MCD12Q2, día)",16,-0.05,0.853
+todos los censos (2001-2018),velocidad del reverdecimiento (EVI2/día),16,-0.13,0.641
+todos los censos (2001-2018),amplitud del EVI2 (MCD12Q2),16,-0.16,0.557
+todos los censos (2001-2018),día del deshielo (SMOD),16,-0.17,0.527
+todos los censos (2001-2018),días de nieve (SCD),16,-0.02,0.940
+todos los censos (2001-2018),"LST jul-ago, Terra (°C)",16,-0.36,0.176
+todos los censos (2001-2018),"LST jul-ago, Aqua (°C)",14,-0.22,0.446
+todos los censos (2001-2018),NDVI 1 abr-15 jul,16,0.30,0.254
+todos los censos (2001-2018),NDVI 13 ago-30 sep,16,-0.13,0.625
+todos los censos (2001-2018),cruce del 50 % del NDVI de 16 días (día),16,-0.24,0.377
+todos los censos (2001-2018),pendiente máxima del NDVI,16,0.31,0.235
+censos de septiembre a diciembre,"inicio del reverdecimiento (MCD12Q2, día)",12,0.03,0.931
+censos de septiembre a diciembre,"50 % del reverdecimiento (MCD12Q2, día)",12,0.15,0.638
+censos de septiembre a diciembre,velocidad del reverdecimiento (EVI2/día),12,-0.14,0.665
+censos de septiembre a diciembre,día del deshielo (SMOD),12,-0.11,0.737
+censos de septiembre a diciembre,"LST jul-ago, Terra (°C)",12,-0.30,0.342
+censos de septiembre a diciembre,"LST jul-ago, Aqua (°C)",11,-0.25,0.467
+censos de septiembre a diciembre,NDVI 1 abr-15 jul,12,0.48,0.112
+censos de septiembre a diciembre,NDVI 13 ago-30 sep,12,0.00,1.000

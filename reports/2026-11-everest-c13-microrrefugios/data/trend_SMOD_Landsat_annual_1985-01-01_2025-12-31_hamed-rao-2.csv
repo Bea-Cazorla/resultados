@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Sierra de Guadarrama,all,year,40,-0.2205128205128205,-2.0039779444419925,0.045072423080361905,True,-0.7825423804916936,143.01568114435372,1985,2025,1.0,,SMOD,Landsat,annual,melt,mean,hamed-rao,day,day year-1,30.0

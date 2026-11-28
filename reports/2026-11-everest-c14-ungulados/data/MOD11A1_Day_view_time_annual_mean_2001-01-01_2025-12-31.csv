@@ -1,0 +1,101 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+Aigüestortes i Estany de Sant Maurici,2001-07-01,11.08055591583252,167,60,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2002-07-01,10.912745598251574,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2003-07-01,10.978378295898438,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2004-07-01,10.997304437444074,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2005-07-01,10.949999809265137,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2006-07-01,11.00482714176178,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2007-07-01,11.041463851928713,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2008-07-01,11.019710730507736,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2009-07-01,11.033569971720377,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2010-07-01,10.984089160495335,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2011-07-01,10.945086121559145,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2012-07-01,11.065909385681152,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2013-07-01,11.016726538638942,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2014-07-01,11.04230785369873,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2015-07-01,11.024999618530273,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2016-07-01,11.025581359863281,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2017-07-01,11.03157901763916,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2018-07-01,10.984502711853425,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2019-07-01,11.042445518498509,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2020-07-01,11.029868506489786,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2021-07-01,10.91136360168457,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2022-07-01,10.79798588332008,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2023-07-01,10.584427702576452,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2024-07-01,10.248961242083308,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Aigüestortes i Estany de Sant Maurici,2025-07-01,9.858695983886719,167,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2001-07-01,11.126470565795897,134,60,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2002-07-01,10.939130783081055,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2003-07-01,10.997356951800805,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2004-07-01,11.100000381469728,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2005-07-01,10.983720779418945,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2006-07-01,10.942775011062622,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2007-07-01,10.997295622555715,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2008-07-01,10.990604162216187,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2009-07-01,11.007499694824219,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2010-07-01,11.009264648796012,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2011-07-01,10.948419956933883,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2012-07-01,11.063888549804688,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2013-07-01,10.983009418364494,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2014-07-01,11.050000190734863,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2015-07-01,11.041666984558105,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2016-07-01,11.008055426995089,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2017-07-01,10.98765116659197,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2018-07-01,11.007596015930176,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2019-07-01,11.068805292552103,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2020-07-01,11.050000190734863,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2021-07-01,10.973879417815764,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2022-07-01,10.824999809265138,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2023-07-01,10.62147641566492,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2024-07-01,10.237708330154419,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Ordesa y Monte Perdido,2025-07-01,9.773913383483887,134,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2001-07-01,11.12087106704712,113,60,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2002-07-01,10.98157819112142,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2003-07-01,11.043478012084961,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2004-07-01,11.010526657104492,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2005-07-01,11.076416969299316,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2006-07-01,10.964973068237304,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2007-07-01,11.027027130126953,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2008-07-01,11.042321014404298,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2009-07-01,11.069129824638367,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2010-07-01,11.040425300598145,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2011-07-01,11.085195859273275,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2012-07-01,11.026928424835205,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2013-07-01,11.012499809265137,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2014-07-01,11.108075363549597,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2015-07-01,11.052778244018555,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2016-07-01,11.074388980865479,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2017-07-01,11.089473724365234,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2018-07-01,10.945713996887207,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2019-07-01,10.953821659088135,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2020-07-01,11.065999984741211,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2021-07-01,10.869364356994629,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2022-07-01,10.803877917203037,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2023-07-01,10.589278856913248,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2024-07-01,10.244444847106934,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Picos de Europa,2025-07-01,9.854731241861979,113,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2001-07-01,11.063916032964533,424,60,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2002-07-01,10.947017963115986,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2003-07-01,10.922222137451172,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2004-07-01,10.954642739200512,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2005-07-01,10.915255010128021,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2006-07-01,10.871759954448247,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2007-07-01,10.925984025001526,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2008-07-01,10.919138812028114,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2009-07-01,10.927301679338727,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2010-07-01,10.955647892422146,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2011-07-01,10.946094079451127,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2012-07-01,10.89270479028875,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2013-07-01,10.926653099964424,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2014-07-01,10.911185990119803,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2015-07-01,10.91521755249371,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2016-07-01,10.942307472229004,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2017-07-01,10.948989313868333,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2018-07-01,10.965340750476308,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2019-07-01,10.920540625506108,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2020-07-01,10.91746997833252,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2021-07-01,10.927488192698789,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2022-07-01,10.69233267853177,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2023-07-01,10.498165340514845,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2024-07-01,10.128233037489714,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497
+Sierra Nevada,2025-07-01,9.77597588594261,424,62,MODIS/061/MOD11A1 Day_view_time,,annual,mean,median,h,926.6254331387497

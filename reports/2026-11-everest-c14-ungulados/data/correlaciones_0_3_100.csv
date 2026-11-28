@@ -1,0 +1,61 @@
+parque,x,y,n,rho_spearman,p
+Aigüestortes,día del deshielo (SMOD),"inicio del reverdecimiento (MCD12Q2, día)",24,0.92,0.000
+Aigüestortes,día del deshielo (SMOD),"50 % del reverdecimiento (MCD12Q2, día)",24,0.92,0.000
+Aigüestortes,día del deshielo (SMOD),cruce del 50 % del NDVI de 16 días (día),23,0.80,0.000
+Aigüestortes,día del deshielo (SMOD),velocidad del reverdecimiento (EVI2/día),24,0.73,0.000
+Aigüestortes,día del deshielo (SMOD),z del NDVI 1 abr-15 jul,25,0.05,0.807
+Aigüestortes,"LST jul-ago, Terra (°C)",NDVI ago-sep / pico,25,-0.48,0.015
+Aigüestortes,"LST jul-ago, Terra (°C)",NDVI 13 ago-30 sep,25,-0.12,0.555
+Aigüestortes,"inicio del reverdecimiento (MCD12Q2, día)",cruce del 50 % del NDVI de 16 días (día),23,0.81,0.000
+Aigüestortes,días de nieve (SCD),día del deshielo (SMOD),25,0.89,0.000
+Aigüestortes,"LST jul-ago, Terra (°C)",día del deshielo (SMOD),25,-0.29,0.154
+Aigüestortes,"LST jul-ago, Aqua (°C)",NDVI 13 ago-30 sep,23,-0.17,0.441
+Aigüestortes,"LST jul-ago, Aqua (°C)",NDVI ago-sep / pico,23,-0.37,0.084
+Aigüestortes,"LST jul-ago, Aqua (°C)",día del deshielo (SMOD),23,-0.34,0.114
+Aigüestortes,"LST jul-ago, Terra sin filtro de nieve (°C)",NDVI 13 ago-30 sep,25,-0.12,0.555
+Aigüestortes,"LST jul-ago, Terra sin filtro de nieve (°C)",día del deshielo (SMOD),25,-0.29,0.154
+Ordesa,día del deshielo (SMOD),"inicio del reverdecimiento (MCD12Q2, día)",24,0.63,0.001
+Ordesa,día del deshielo (SMOD),"50 % del reverdecimiento (MCD12Q2, día)",24,0.68,0.000
+Ordesa,día del deshielo (SMOD),cruce del 50 % del NDVI de 16 días (día),25,0.23,0.275
+Ordesa,día del deshielo (SMOD),velocidad del reverdecimiento (EVI2/día),24,0.42,0.041
+Ordesa,día del deshielo (SMOD),z del NDVI 1 abr-15 jul,25,0.38,0.057
+Ordesa,"LST jul-ago, Terra (°C)",NDVI ago-sep / pico,25,0.17,0.412
+Ordesa,"LST jul-ago, Terra (°C)",NDVI 13 ago-30 sep,25,0.07,0.753
+Ordesa,"inicio del reverdecimiento (MCD12Q2, día)",cruce del 50 % del NDVI de 16 días (día),24,0.46,0.023
+Ordesa,días de nieve (SCD),día del deshielo (SMOD),25,0.59,0.002
+Ordesa,"LST jul-ago, Terra (°C)",día del deshielo (SMOD),25,-0.40,0.046
+Ordesa,"LST jul-ago, Aqua (°C)",NDVI 13 ago-30 sep,23,0.07,0.761
+Ordesa,"LST jul-ago, Aqua (°C)",NDVI ago-sep / pico,23,0.21,0.333
+Ordesa,"LST jul-ago, Aqua (°C)",día del deshielo (SMOD),23,-0.31,0.149
+Ordesa,"LST jul-ago, Terra sin filtro de nieve (°C)",NDVI 13 ago-30 sep,25,0.06,0.790
+Ordesa,"LST jul-ago, Terra sin filtro de nieve (°C)",día del deshielo (SMOD),25,-0.42,0.035
+Picos de Europa,día del deshielo (SMOD),"inicio del reverdecimiento (MCD12Q2, día)",24,0.61,0.002
+Picos de Europa,día del deshielo (SMOD),"50 % del reverdecimiento (MCD12Q2, día)",24,0.63,0.001
+Picos de Europa,día del deshielo (SMOD),cruce del 50 % del NDVI de 16 días (día),24,0.58,0.003
+Picos de Europa,día del deshielo (SMOD),velocidad del reverdecimiento (EVI2/día),24,0.45,0.029
+Picos de Europa,día del deshielo (SMOD),z del NDVI 1 abr-15 jul,25,0.24,0.244
+Picos de Europa,"LST jul-ago, Terra (°C)",NDVI ago-sep / pico,25,-0.35,0.082
+Picos de Europa,"LST jul-ago, Terra (°C)",NDVI 13 ago-30 sep,25,-0.36,0.075
+Picos de Europa,"inicio del reverdecimiento (MCD12Q2, día)",cruce del 50 % del NDVI de 16 días (día),23,0.55,0.007
+Picos de Europa,días de nieve (SCD),día del deshielo (SMOD),25,0.83,0.000
+Picos de Europa,"LST jul-ago, Terra (°C)",día del deshielo (SMOD),25,0.01,0.949
+Picos de Europa,"LST jul-ago, Aqua (°C)",NDVI 13 ago-30 sep,23,-0.16,0.457
+Picos de Europa,"LST jul-ago, Aqua (°C)",NDVI ago-sep / pico,23,-0.10,0.654
+Picos de Europa,"LST jul-ago, Aqua (°C)",día del deshielo (SMOD),23,-0.15,0.494
+Picos de Europa,"LST jul-ago, Terra sin filtro de nieve (°C)",NDVI 13 ago-30 sep,25,-0.36,0.075
+Picos de Europa,"LST jul-ago, Terra sin filtro de nieve (°C)",día del deshielo (SMOD),25,0.01,0.949
+Sierra Nevada,día del deshielo (SMOD),"inicio del reverdecimiento (MCD12Q2, día)",24,0.53,0.008
+Sierra Nevada,día del deshielo (SMOD),"50 % del reverdecimiento (MCD12Q2, día)",24,0.62,0.001
+Sierra Nevada,día del deshielo (SMOD),cruce del 50 % del NDVI de 16 días (día),25,0.13,0.542
+Sierra Nevada,día del deshielo (SMOD),velocidad del reverdecimiento (EVI2/día),24,0.13,0.549
+Sierra Nevada,día del deshielo (SMOD),z del NDVI 1 abr-15 jul,25,0.01,0.961
+Sierra Nevada,"LST jul-ago, Terra (°C)",NDVI ago-sep / pico,25,0.47,0.019
+Sierra Nevada,"LST jul-ago, Terra (°C)",NDVI 13 ago-30 sep,25,-0.34,0.100
+Sierra Nevada,"inicio del reverdecimiento (MCD12Q2, día)",cruce del 50 % del NDVI de 16 días (día),24,-0.01,0.950
+Sierra Nevada,días de nieve (SCD),día del deshielo (SMOD),25,0.45,0.025
+Sierra Nevada,"LST jul-ago, Terra (°C)",día del deshielo (SMOD),25,-0.33,0.102
+Sierra Nevada,"LST jul-ago, Aqua (°C)",NDVI 13 ago-30 sep,23,-0.25,0.250
+Sierra Nevada,"LST jul-ago, Aqua (°C)",NDVI ago-sep / pico,23,0.40,0.056
+Sierra Nevada,"LST jul-ago, Aqua (°C)",día del deshielo (SMOD),23,-0.31,0.153
+Sierra Nevada,"LST jul-ago, Terra sin filtro de nieve (°C)",NDVI 13 ago-30 sep,25,-0.34,0.100
+Sierra Nevada,"LST jul-ago, Terra sin filtro de nieve (°C)",día del deshielo (SMOD),25,-0.33,0.102
