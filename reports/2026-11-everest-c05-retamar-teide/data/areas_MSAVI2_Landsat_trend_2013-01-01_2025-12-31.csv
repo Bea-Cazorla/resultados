@@ -1,0 +1,4 @@
+region,class,label,ha,percent,variable,sensor,scale_m,period
+retamar,-1,significant decrease,4063.8268715576983,46.998799169068434,MSAVI2,Landsat,30.0,2013-01-01/2025-12-31
+retamar,0,no significant trend,4462.682743271834,51.61163027742492,MSAVI2,Landsat,30.0,2013-01-01/2025-12-31
+retamar,1,significant increase,120.15145610320447,1.389570553506655,MSAVI2,Landsat,30.0,2013-01-01/2025-12-31

@@ -1,0 +1,17 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+affected,2018-03-01,132.34830807054738,35585,129,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2019-03-01,107.80062614551686,35590,135,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2020-03-01,110.46386117104448,35590,129,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2021-03-01,83.23467695624483,35590,127,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2022-03-01,119.97294596958707,35590,118,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2023-03-01,70.17940316485895,35590,124,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2024-03-01,112.76119335969096,35590,126,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+affected,2025-03-01,112.83912530033689,35590,191,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2018-03-01,141.77689824785585,274199,129,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2019-03-01,121.00205838941373,273864,135,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2020-03-01,127.43997182371874,274314,129,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2021-03-01,99.54057380783759,274374,127,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2022-03-01,130.79419247577877,273645,118,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2023-03-01,77.28974219886868,273622,124,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2024-03-01,124.84386399967845,273545,126,SMOD,Sentinel-2,annual,melt,mean,day,20.0
+control,2025-03-01,124.90844624129318,273607,191,SMOD,Sentinel-2,annual,melt,mean,day,20.0

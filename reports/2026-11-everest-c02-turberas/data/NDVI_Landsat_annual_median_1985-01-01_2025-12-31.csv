@@ -1,0 +1,114 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+affected,1985-02-01,0.5411174955970698,233,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1986-02-01,,0,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1987-02-01,0.459463441460211,73,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1988-02-01,0.5248372646117793,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1989-02-01,0.48363423944121003,5751,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1990-02-01,0.47767198298318275,5751,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1991-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1992-02-01,0.39404028099400185,5751,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1993-02-01,0.5086224889920092,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1994-02-01,0.5123718940922206,819,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1995-02-01,0.5230359473310587,5693,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1996-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1997-02-01,0.4178520791213612,5006,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1998-02-01,0.5105565554409598,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,1999-02-01,0.5310311791428336,5735,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2000-02-01,0.5036302338032415,5751,5,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2001-02-01,0.537393635605642,5751,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2002-02-01,0.4697284286109261,5751,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2003-02-01,,0,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2004-02-01,0.527192557460172,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2005-02-01,0.3357247750696449,1428,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2006-02-01,0.5097310505669129,5628,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2007-02-01,0.5246300087497596,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2008-02-01,0.5132222856809854,5750,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2009-02-01,,0,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2010-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2011-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2012-02-01,,0,0,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2013-02-01,,0,0,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2014-02-01,0.5817594000892163,5751,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2015-02-01,0.5944797580487424,5751,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2016-02-01,0.5879617108133177,5751,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2017-02-01,0.6619263341855492,2865,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2018-02-01,0.5301776182294813,16,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2019-02-01,0.6267638659397149,5751,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2020-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2021-02-01,0.556521479926468,4468,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2022-02-01,0.6751925497868286,4860,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2023-02-01,0.5979736295840663,5751,7,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2024-02-01,0.6409827223553312,5751,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected,2025-02-01,0.5655759739917992,5751,4,NDVI,Landsat,annual,median,mean,1,30.0
+control,1985-02-01,0.5048639097584486,4734,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,1986-02-01,0.27220009127507705,47,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,1987-02-01,0.49010404478710423,3315,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,1988-02-01,0.5014033714675368,35470,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,1989-02-01,0.4692203255225379,35467,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,1990-02-01,0.4590440292839314,35454,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,1991-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,1992-02-01,0.39471298769438823,35470,4,NDVI,Landsat,annual,median,mean,1,30.0
+control,1993-02-01,0.48600595222824633,35470,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,1994-02-01,0.5184435605086092,5531,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,1995-02-01,0.5338419607708945,35114,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,1996-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,1997-02-01,0.4063894039382369,30632,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,1998-02-01,0.52189426861009,35452,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,1999-02-01,0.5169501554555109,35172,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2000-02-01,0.5137452996731654,35468,5,NDVI,Landsat,annual,median,mean,1,30.0
+control,2001-02-01,0.5244415597631109,35458,6,NDVI,Landsat,annual,median,mean,1,30.0
+control,2002-02-01,0.47429976338521573,35470,6,NDVI,Landsat,annual,median,mean,1,30.0
+control,2003-02-01,0.39947429737332946,204,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2004-02-01,0.5191107226443041,35463,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2005-02-01,0.3564161427528889,8911,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,2006-02-01,0.5019351581087484,34527,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2007-02-01,0.5080794036101989,35470,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2008-02-01,0.49141005267576426,35447,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,2009-02-01,0.9930461645126343,1,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2010-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,2011-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,2012-02-01,,0,0,NDVI,Landsat,annual,median,mean,1,30.0
+control,2013-02-01,,0,0,NDVI,Landsat,annual,median,mean,1,30.0
+control,2014-02-01,0.5544336114210789,35455,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,2015-02-01,0.5670109612230275,35461,4,NDVI,Landsat,annual,median,mean,1,30.0
+control,2016-02-01,0.5561288958936066,35470,4,NDVI,Landsat,annual,median,mean,1,30.0
+control,2017-02-01,0.6313134067342533,21820,4,NDVI,Landsat,annual,median,mean,1,30.0
+control,2018-02-01,0.4811029778779928,127,2,NDVI,Landsat,annual,median,mean,1,30.0
+control,2019-02-01,0.5808288714679947,35443,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2020-02-01,,0,1,NDVI,Landsat,annual,median,mean,1,30.0
+control,2021-02-01,0.5237830580235159,27617,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2022-02-01,0.6125679707978339,21240,3,NDVI,Landsat,annual,median,mean,1,30.0
+control,2023-02-01,0.5498056952405594,35470,7,NDVI,Landsat,annual,median,mean,1,30.0
+control,2024-02-01,0.5974742869639711,35467,6,NDVI,Landsat,annual,median,mean,1,30.0
+control,2025-02-01,0.5790138499448012,35455,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1985-02-01,0.03625358583862115,,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1987-02-01,-0.030640603326893223,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1988-02-01,0.02343389314424249,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1989-02-01,0.014413913918672139,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1990-02-01,0.018627953699251354,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1992-02-01,-0.0006727067003863829,,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1993-02-01,0.022616536763762907,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1994-02-01,-0.006071666416388566,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1995-02-01,-0.010806013439835782,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1997-02-01,0.011462675183124271,,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1998-02-01,-0.011337713169130237,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,1999-02-01,0.014081023687322669,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2000-02-01,-0.010115065869923945,,5,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2001-02-01,0.012952075842531108,,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2002-02-01,-0.004571334774289615,,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2004-02-01,0.008081834815867883,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2005-02-01,-0.020691367683244033,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2006-02-01,0.007795892458164477,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2007-02-01,0.016550605139560748,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2008-02-01,0.021812233005221116,,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2014-02-01,0.027325788668137396,,1,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2015-02-01,0.027468796825714903,,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2016-02-01,0.03183281491971113,,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2017-02-01,0.030612927451295957,,4,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2018-02-01,0.04907464035148851,,2,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2019-02-01,0.045934994471720225,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2021-02-01,0.032738421902952175,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2022-02-01,0.06262457898899476,,3,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2023-02-01,0.04816793434350686,,7,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2024-02-01,0.04350843539136007,,6,NDVI,Landsat,annual,median,mean,1,30.0
+affected - control,2025-02-01,-0.013437875953002054,,4,NDVI,Landsat,annual,median,mean,1,30.0

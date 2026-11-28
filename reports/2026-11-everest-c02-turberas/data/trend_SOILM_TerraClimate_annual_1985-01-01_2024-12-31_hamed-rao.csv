@@ -1,0 +1,7 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+CL,all,year,40,-0.12564102564102564,-1.2100395512757072,0.22626371662335437,False,-0.2603164964179071,76.49067514111297,1985,2024,0.8903935404972237,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0
+GE,all,year,40,-0.046153846153846156,-0.5255675260590169,0.5991887246070133,False,-0.04801429932316133,47.84596307575703,1985,2024,0.6369083409924725,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0
+MO,all,year,40,-0.06153846153846154,-0.7054195738707725,0.48054916635785955,False,-0.06113759752303827,46.21698539370581,1985,2024,0.628516152554861,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0
+PE,all,year,0,,,,False,,,,,,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0
+PS,all,year,40,-0.12307692307692308,-1.1853711795937778,0.23587072159238337,False,-0.22713235446384905,69.7614719129744,1985,2024,0.8903540107711527,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0
+SN,all,year,40,-0.2551282051282051,-2.318555877581143,0.02041912985816563,True,-0.1041369148663113,26.50599727545466,1985,2024,1.0,,SOILM,TerraClimate,annual,mean,mean,hamed-rao,mm,mm year-1,4638.0

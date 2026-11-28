@@ -1,0 +1,1725 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c03-pinsapar",
+ "title": "¿Dónde pierde verdor o sufre estrés hídrico el pinsapar de la Sierra de las Nieves desde 1985, y qué rodales se mantienen estables?",
+ "question": null,
+ "summary": "El pinsapar no pierde verdor en conjunto: de 1985 a 2025 su NDVI de verano sube en todas las franjas, orientaciones y sustratos, como el quejigar de control, aunque por encima de 1.400 m sube bastante menos. En 2017-2025 (Sentinel-2, 9 veranos) solo destacan por encima del azar las umbrías de 1.000-1.400 m y los rodales más densos, con un 8-10 % de su superficie en declive o estrés; el 4,6 % del conjunto está en el nivel que daría el azar. 2023 fue el verano de más estrés hídrico relativo en 40 años, y el déficit hídrico y la temperatura máxima suben. Caso parcial: sin análisis por píxel de Landsat. Los candidatos a clara, semilla y plantación son hipótesis para revisar en el campo.",
+ "answer": "Resumen para la gestión. (1) El pinsapar del parque no pierde verdor en conjunto: lo gana. En los 40 veranos de 1985 a 2025 (Landsat) el NDVI sube de forma significativa en todas las franjas de altitud, orientaciones y sustratos, como en el quejigar vecino que se usó de control. Parte de esa subida es artificial (el cambio de Landsat 5/7 a 8/9), pero el contraste con el control se mantiene: el pinsapar por debajo de 1.200 m sube algo más que el quejigar, entre 1.200 y 1.400 m igual o algo menos, y por encima de 1.400 m, donde es más ralo, bastante menos. Dentro de cada era de satélite (1985-2011 y 2013-2025) el verdor también sube, así que no es solo el cambio de sensor. (2) El declive reciente (2017-2025, Sentinel-2) no se puede afirmar para el conjunto: en 9 veranos, píxel a píxel y con p < 0,05 sin corregir, un 4-4,5 % de los píxeles saldría en «declive o estrés» solo por azar, y el pinsapar tiene un 4,6 % (57,7 ha de las 1.244 ha cartografiadas). Lo que sí destaca por encima del azar son las umbrías de 1.000-1.400 m (8-10 % de su superficie, frente a 1-3,5 % en las solanas y por encima de 1.400 m) y los rodales más densos (cubierta arbórea de 85 % o más: 9,6 % en declive o estrés), aunque con los píxeles vecinos correlacionados esa diferencia es orientativa; coincide con lo que la dendroecología atribuye a la competencia en rodales densos (Linares et al., 2010). (3) El verano de 2023 fue el de más estrés hídrico relativo del pinsapar en 40 años (MSI sin tendencia, z = +2,76; quejigar +1,77), seguido de 1999 y 2005; en verdor, los peores veranos fueron 1998, 2017 y 2023. Aun así, dentro de cada era de satélite el verdor sube y el MSI baja: los episodios secos no han invertido la tendencia de conjunto. (4) Por encima de 1.400 m el pinsapar sigue ganando verdor y pierde estrés hídrico (el MSI baja en el 28 % de la superficie y sube solo en el 0,3 %). (5) El clima empuja hacia más estrés: el déficit hídrico climático (TerraClimate) sube 2,7 mm por año (p = 0,02) y la temperatura máxima de verano (ERA5-Land) 0,064 °C por año (p < 0,001) entre 1985 y 2024-2025; la precipitación no tiene tendencia significativa.\n\nQué hacer, como hipótesis para comprobar en el campo. (1) Las claras tienen más sentido en los rodales densos (cubierta de 70 % o más) por debajo de 1.200 m que ya muestran declive o estrés: 16,9 ha candidatas. (2) La recogida de semilla y la protección como refugio, en rodales estables, densos (70 % o más) y altos (dosel de 10 m o más): 94,2 ha. (3) La plantación asistida, en sitios estables por encima de 1.200 m con poca cubierta arbórea en 2000: 181,1 ha. El «refugio estable» (361,3 ha, el 29 %) exige una pendiente del NDVI de 0 o más y un CV del EVI por debajo de la mediana, así que cerca de un 25 % de los píxeles lo sería por construcción: es una selección relativa dentro del pinsapar, no una prueba de que haya refugios, y los candidatos heredan estas reservas. El sustrato no se puede comparar bien dentro del parque: solo 39 ha de pinsapar están sobre peridotitas (el pinsapar de peridotitas de Sierra Bermeja queda fuera).\n\nTendencia del verdor de 1985 a 2025 (Landsat, por estrato). Pendiente de Sen del NDVI de verano, todas significativas (p ≤ 0,0005, Hamed y Rao), frente a 0,00398 por año del quejigar. Por debajo de 1.000 m: 0,00468 en umbría, 0,00421 en solana y 0,00441 en este/oeste; de 1.000 a 1.200 m: 0,00423, 0,00451 y 0,00438; de 1.200 a 1.400 m: 0,00391, 0,00394 y 0,00364; por encima de 1.400 m: 0,00320, 0,00230 y 0,00252; peridotitas: 0,00508. El NDVI de partida (intercepto en 1985) es más bajo por encima de 1.400 m (0,25-0,33) que por debajo (0,35-0,43): son rodales más abiertos. Dentro de cada era de sensor, el NDVI del pinsapar sube +0,0026 por año (1985-2011) y +0,0022 (2013-2025), y el del quejigar +0,0031 y +0,0013; el MSI del pinsapar baja −0,0025 y −0,0047 por año, y el del quejigar −0,0028 y −0,0030.\n\nDinámica reciente de 2017 a 2025 (Sentinel-2, 124.443 píxeles de 10 m, 9 veranos). Pendiente mediana del NDVI +0,00083 por año; el NDVI baja de forma significativa en el 3,7 % y sube en el 10,1 %; el MSI sube (más estrés) en el 1,6 % y baja en el 16,6 %. Clases: declive o estrés 57,7 ha, intermedio 825,5 ha y refugio estable 361,3 ha. Por franja y orientación, el mayor % en declive o estrés está en las umbrías de 1.000-1.200 m (10,3 % de 81,1 ha) y de 1.200-1.400 m (8,3 % de 163,9 ha), y el mayor % de refugio en las solanas de 1.000-1.200 m (50,2 %) y de 1.200-1.400 m (48,8 %). Por densidad (cubierta arbórea de 2000, Hansen), el % en declive o estrés va del 2,1 % (cubierta por debajo del 50 %) al 4,5 %, el 5,9 % y el 9,6 % (85 % o más), y el refugio baja del 34,5 % al 18,3 %; por altura del dosel (ETH, 2020), del 1,6 % (menos de 5 m) al 7,3 % (15 m o más). La pendiente del NDVI se correlaciona (Spearman) −0,32 con la cubierta, −0,26 con la altura del dosel, +0,26 con la altitud y −0,52 con la pendiente del MSI. Apenas hay diferencia entre crestas (4,5 %) y vaguadas (4,1 %), ni entre calizas, dolomías y detríticas (4,6 %) y peridotitas (4,3 %). El CV entre años del EVI anual de 2018-2025 tiene una mediana del 4,6 % (del 3,0 % en las solanas de 1.000-1.400 m al 6,8 % en las umbrías por debajo de 1.000 m).\n\nSequías. Restando la recta de Sen de cada serie dentro de cada era de sensor, los veranos con menos verdor del pinsapar fueron 1998 (z = −2,08), 2017 (−1,48), 2023 (−1,28), 1988 (−1,21), 2004 (−1,18) y 2005 (−1,05); en 2017 y 2023 el pinsapar cae más que el quejigar (−1,07 y −0,62). En estrés hídrico (MSI), 2023 (+2,76; quejigar +1,77), 1999 (+2,03), 2005 (+1,37), 1995 (+1,20; quejigar +2,66) y 1998 (+1,09); en 2023 el estrés del pinsapar sube más que el del quejigar (z de la diferencia +1,26). La humedad del dosel (TCW) sube dentro de cada era en el pinsapar (+0,00048 por año en 1985-2011 y +0,00103 en 2013-2025) más que en el quejigar (+0,00044 y +0,00056); sus veranos más secos fueron 2015 (−2,29), 1985 (−2,23), 1999 (−1,96), 1997 (−1,40) y 2023 (−1,33). 1998-1999 y 2023 aparecen en los tres índices, 2005 en dos y 2017 solo en el verdor; 2012 no se puede evaluar (sin Landsat). El mapa z de Sentinel-2 del verano de 2023 frente a 2018-2021 muestra el descenso extendido por casi todo el pinsapar.\n\nClima del parque (contexto; píxeles de 4,6 y 11 km). Déficit hídrico climático (CWD) anual: +2,73 mm por año (p = 0,020, 1985-2024); precipitación anual: −1,36 mm por año (p = 0,44, 1985-2024), ambas de TerraClimate; temperatura máxima de junio-agosto: +0,064 °C por año (p = 0,0001, ERA5-Land, 1985-2025).\n\nEstado del caso: parcial (revisión de 2026-11-28). Los productos por píxel de Landsat fallaron por la memoria de Earth Engine y las tendencias del MSI y el TCW por estrato se cancelaron: el análisis por píxel es solo de Sentinel-2 (2017-2025). Es un borrador, aún no revisado por los gestores del parque ni contrastado en el campo.",
+ "method": "Región: no se pudo usar el mapa de pinsapares de la REDIAM ni el Mapa Forestal (MFE25, cuya descarga pide un captcha). Se usaron las 3.589 presencias de Abies pinsapo dentro del parque del conjunto de la REDIAM publicado en GBIF (que recopila VEGE10, MUCVA2007 e IFN3): un búfer de 50 m, su unión y las manchas de al menos 3 ha, 1.245,1 ha de pinsapar. Control: lo mismo con 1.311 presencias de Quercus faginea, sin lo que está a menos de 60 m del pinsapar: 198,9 ha de quejigar. El clima se calculó sobre el parque (WDPA 555700945).\n\nLitología: peridotitas (peridotitas, lherzolitas y serpentinitas) del Mapa Geológico 1:200.000 del IGME, que no cubre el norte del parque, y de las Litologías 1:1.000.000 del IGME; el resto, rocas carbonatadas y detríticas. Pinsapar sobre peridotitas: 39,3 ha; sobre calizas, dolomías y detríticas: 1.205,7 ha.\n\nEstratos (con la altitud y la orientación del Copernicus DEM, 30 m): franjas de menos de 1.000, 1.000-1.200, 1.200-1.400 y 1.400 m o más; umbría (315-45°), solana (135-225°) y este/oeste; las peridotitas en un solo estrato: 13 estratos de pinsapar más el quejigar. La altitud del pinsapar va de 640 a 1.762 m.\n\nImágenes (image_count, verano del 15 de junio al 15 de septiembre): Landsat con 3 a 19,8 observaciones válidas por píxel y verano en 1985-2025, salvo 2012, sin datos (hueco entre Landsat 5 y 8); Sentinel-2 con 21 a 50 en 2017-2025.\n\nTendencias largas por estrato: trend_table del NDVI de Landsat armonizado, 1985-2025, paso anual, mediana del verano, test de Hamed y Rao (autocorrelación), media espacial por estrato.\n\nDinámica reciente por píxel (Sentinel-2, 10 m): download_trend del NDVI y del MSI, verano de 2017-2025, mediana anual, Mann-Kendall y Sen; download_image del EVI con la media anual (integral aproximada) y su CV entre años (estabilidad), y del CV dentro del año (estacionalidad) y su CV entre años, 2018-2025. Con ellos y las capas fijas (altitud, orientación, TWI de MERIT Hydro, cubierta arbórea de 2000 de Hansen y altura del dosel de 2020 de ETH) se clasificó cada píxel del pinsapar fuera de MonitorEO: declive o estrés = el NDVI con una tendencia negativa significativa (p < 0,05) o el MSI con una tendencia positiva significativa; refugio estable = ni lo uno ni lo otro, la pendiente del NDVI de 0 o más y el CV entre años del EVI por debajo de la mediana del pinsapar (4,62 %); intermedio = el resto. Candidatos: clara = declive o estrés, por debajo de 1.200 m y cubierta de 70 % o más; semilla y refugio = refugio, cubierta de 70 % o más y dosel de 10 m o más; plantación asistida = refugio, cubierta por debajo del 50 % y 1.200 m o más.\n\nSequías y anomalías: anomalies (z de cada verano frente a todos los veranos de 1985-2025, umbral |z| ≥ 1,5) del NDVI, el MSI y el TCW de Landsat en el pinsapar y en el quejigar; anomalías sin tendencia calculadas fuera de MonitorEO (se resta la recta de Sen de cada serie dentro de cada era de sensor y se estandarizan los residuos); compare_map con z de Sentinel-2 del verano de 2023 frente a 2018-2021. Clima: trend_table del CWD y la precipitación anuales de TerraClimate (1985-2024) y de la temperatura máxima de junio-agosto de ERA5-Land (1985-2025), con el test de Hamed y Rao.\n\nLlamadas: 24 con respuesta válida a MonitorEO 0.3.96-0.3.98 y 13 que fallaron por la memoria de Earth Engine (5 más no se lanzaron), el 2026-11-28.",
+ "sections": [
+  {
+   "title": "Limitaciones y lo que no se pudo hacer",
+   "text": "No hay mapa oficial de pinsapares: la región se reconstruyó con las presencias de la REDIAM en GBIF; incluye píxeles mezclados con quejigo, pino, matorral y roca, y no distingue la densidad del rodal. Las hectáreas son de esa reconstrucción, no del inventario.\n\nNo se pudo calcular Landsat por píxel: todas las descargas de tendencia, CV y z por píxel de Landsat (1985-2025, 1985-2011 y 2013-2025; con y sin armonizado; Mann-Kendall o Hamed y Rao; media o mediana; región entera o partida en dos) superaron la memoria de Earth Engine. También fallaron dos estadísticas por estrato de Sentinel-2 (CV y media del EVI), que se resumieron localmente desde los GeoTIFF. Por eso el análisis por píxel es solo de Sentinel-2 (2017-2025, 9 veranos: tendencias cortas, sensibles a los años extremos) y el largo es por estratos. Tampoco salieron las tendencias del TCW y del MSI de Landsat por estrato (se cancelaron: cada una tardaba unos 48 minutos con la cuota compartida); el MSI y el TCW largos solo están en las anomalías del pinsapar y el control.\n\nClases por píxel con 9 veranos: Mann-Kendall por píxel con n = 9 y p < 0,05 da un 2,3 % de falsos descensos del NDVI y otro tanto de falsos aumentos del MSI (simulación de la revisión); el «declive o estrés» del conjunto (4,6 %) está en ese nivel y el «refugio» (29 %) está cerca del 25 % que da su propia definición. Sirven para ordenar rodales dentro del pinsapar, no para afirmar declive ni estabilidad; los extremos de la serie (2017, seco, al principio; 2023 y 2025 al final) pesan mucho en tendencias tan cortas.\n\nEl salto de Landsat 5/7 a 8/9 infla las tendencias largas; se interpreta la diferencia con el quejigar, que también es un bosque (caducifolio) y responde a la sequía a su manera: no es un control perfecto. 2012 no tiene Landsat (de 2012-05-05 a 2013-03-18): su sequía no se ve, y Sentinel-2 empieza en 2017.\n\nDensidad: la cubierta arbórea de Hansen es de 2000 y la altura del dosel de ETH de 2020, ambas de satélite; la densidad real necesita el IFN o el LiDAR del PNOA. Los candidatos a clara, semilla y plantación son hipótesis para revisar en el campo, no prescripciones.\n\nLitología: no se pudo descargar el MAGNA 50 / GEODE 50; se usaron el 1:200.000 (que no cubre el norte del parque) y el 1:1.000.000. Dentro del parque solo hay 39 ha de pinsapar sobre peridotitas; comparar calizas y peridotitas necesitaría el pinsapar de Sierra Bermeja (fuera del parque).\n\nNo se usó el SPEI, que sí está en MonitorEO (SPEIbase, 0,5°, hasta 2024), sino el CWD, la precipitación y la temperatura máxima; no se calcularon tipos funcionales de ecosistema por píxel. No se ha validado en el campo: no se usaron parcelas de mortalidad, la Red SEDA, el historial de claras ni series dendrocronológicas (no se encontraron en abierto)."
+  },
+  {
+   "title": "Qué se ha comprobado y qué no",
+   "text": "Comprobado: cada cifra sale de una respuesta de MonitorEO, de sus ficheros, de las zonas o del análisis local del caso; las superficies de las zonas se recalcularon en EPSG:25830, y se comprobó el número de imágenes por verano. Una revisión independiente recalculó las tendencias por estrato y su diferencia con el control, las tablas por franja, orientación, cubierta, dosel, litología y TWI, los candidatos, las anomalías sin tendencia, el CV del EVI por estrato, el número de imágenes y el clima, y coinciden. Los DOI de la literatura se verificaron con scite (verify_papers).\n\nNo comprobado: que las presencias de GBIF delimiten bien el pinsapar (no hay un mapa oficial con que contrastarlo); las clases y los candidatos en el campo; la sensibilidad de las clases a los umbrales (p < 0,05 y la mediana del CV).\n\nCorrecciones de la revisión de 2026-11-28: el caso pasa de completado a parcial; el declive de 2017-2025 (4,6 %) se presentaba como una señal y está en el nivel esperable por azar, y el refugio estable es en torno a un 25 % por construcción; una primera versión decía que el SPEI no está en MonitorEO, y lo está."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "La dendroecología del pinsapar relaciona el decaimiento y la mortalidad recientes con la interacción entre el clima y el aumento de la cubierta forestal (Linares et al., 2009) y muestra que la competencia en los rodales densos reduce su capacidad de adaptarse al estrés climático (Linares et al., 2010), como sugiere aquí el mayor % en declive o estrés de los rodales más densos y altos. Lechuga et al. (2019) estudian con claras experimentales la limitación de carbono y la sensibilidad a la sequía del pinsapar a distintas altitudes y niveles de competencia. Ariza Salamanca et al. (2024) cartografían las tipologías de los pinsapares con imágenes multiespectrales y LiDAR aéreo, el tipo de mapa que falta aquí. Cabello et al. (2012) proponen la dimensión funcional de los ecosistemas, medida desde el satélite (como la estabilidad del EVI), para la conservación. El MSI es de Hunt y Rock (1989), el TCW de Crist (1985), el test de tendencia de Hamed y Rao (1998) y la pendiente de Sen (1968).\n\nAriza Salamanca, A. J., González-Moreno, P., López-Quintanilla, J. B., et al. (2024). Large-scale mapping of complex forest typologies using multispectral imagery and low-density airborne LiDAR: a case study in pinsapo fir forests. Remote Sensing. https://doi.org/10.3390/rs16173182\n\nCabello, J., et al. (2012). The ecosystem functioning dimension in conservation: insights from remote sensing. Biodiversity and Conservation. https://doi.org/10.1007/s10531-012-0370-7\n\nCrist, E. P. (1985). A TM Tasseled Cap equivalent transformation for reflectance factor data. Remote Sensing of Environment, 17, 301–306. https://doi.org/10.1016/0034-4257(85)90102-6\n\nHamed, K. H., y Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204, 182–196. https://doi.org/10.1016/S0022-1694(97)00125-X\n\nHunt, E. R., Jr., y Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30, 43–54. https://doi.org/10.1016/0034-4257(89)90046-1\n\nLechuga, V., Carraro, V., Viñegla, B., et al. (2019). Carbon limitation and drought sensitivity at contrasting elevation and competition of Abies pinsapo forests. Does experimental thinning enhance water supply and carbohydrates? Forests. https://doi.org/10.3390/f10121132\n\nLinares, J. C., Camarero, J. J., y Carreira, J. A. (2009). Interacting effects of changes in climate and forest cover on mortality and growth of the southernmost European fir forests. Global Ecology and Biogeography. https://doi.org/10.1111/j.1466-8238.2009.00465.x\n\nLinares, J. C., Camarero, J. J., y Carreira, J. A. (2010). Competition modulates the adaptation capacity of forests to climatic stress: insights from recent growth decline and death in relict stands of the Mediterranean fir Abies pinsapo. Journal of Ecology. https://doi.org/10.1111/j.1365-2745.2010.01645.x\n\nSen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63, 1379–1389. https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "title": "Fuentes y datos externos",
+   "text": "Presencias de Abies pinsapo y de Quercus faginea en GBIF: GBIF.org, Localización de táxones botánicos de interés para la identificación de hábitats de la REDIAM, https://doi.org/10.15470/zatyqi (CC BY 4.0; 4,3 y 2,1 MB): la región del pinsapar y el control.\n\nIGME, Mapa Geológico de España 1:200.000 (litologías; https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Geologico_200/MapServer/9) y Litologías 1:1.000.000 (https://mapas.igme.es/gis/rest/services/Cartografia_Geologica/IGME_Litologias_1M/MapServer/0).\n\nNo usados: la corología de Abies pinsapo de Caudullo et al. (2018; https://doi.org/10.6084/m9.figshare.5100664.v4), demasiado gruesa, y el MFE25 de Andalucía (MITECO, 885 MB), no descargado porque pide un captcha. Límite del parque en las figuras: © OpenStreetMap contributors (ODbL).\n\nCálculos con MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de cada variable, conjunto de datos y método, y los créditos de los datos, son los que devolvió MonitorEO y se listan al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Sierra de las Nieves",
+  "full_name": "Pinsapar del Parque Nacional de la Sierra de las Nieves (Málaga, España)",
+  "designation": "Parque Nacional",
+  "wdpa_id": 555700945,
+  "area_km2": 229.8,
+  "bounds": [
+   -5.057575,
+   36.635732,
+   -4.917989,
+   36.749732
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NDVI",
+   "sensor": "Sentinel-2",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "MSI",
+   "sensor": "Sentinel-2",
+   "name": "Moisture Stress Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Landsat",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "MSI",
+   "sensor": "Landsat",
+   "name": "Moisture Stress Index",
+   "unit": ""
+  },
+  {
+   "variable": "TCW",
+   "sensor": "Landsat",
+   "name": "Tasseled Cap wetness",
+   "unit": ""
+  },
+  {
+   "variable": "EVI",
+   "sensor": "Sentinel-2",
+   "name": "Enhanced Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "CWD",
+   "sensor": "TerraClimate",
+   "name": "Climatic water deficit",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "TMAX",
+   "sensor": "ERA5-Land",
+   "name": "Maximum air temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "PRECIP",
+   "sensor": "TerraClimate",
+   "name": "Precipitation",
+   "unit": "mm/month"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2024-12-31"
+  ],
+  [
+   "1985-01-01",
+   "2025-09-30"
+  ],
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2018-01-01",
+   "2021-12-31"
+  ],
+  [
+   "2018-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2023-01-01",
+   "2023-12-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "pinsapar",
+  "Abies pinsapo",
+  "quejigar",
+  "verdor",
+  "NDVI",
+  "MSI",
+  "TCW",
+  "estrés hídrico",
+  "sequía",
+  "refugios",
+  "claras",
+  "regeneración",
+  "Sierra de las Nieves"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "Clases del pinsapar en 2017-2025 y candidatos para la gestión",
+   "caption": "Izquierda: cada píxel de 10 m del pinsapar en declive o estrés hídrico (rojo), intermedio (gris) o refugio estable (verde), según las tendencias del NDVI y el MSI de Sentinel-2 de 2017-2025 y la estabilidad del EVI. Derecha: candidatos a clara (naranja; declive, por debajo de 1.200 m y cubierta de 70 % o más), a semilla y refugio (verde) y a plantación asistida (morado). Con 9 veranos, el 4,6 % en declive o estrés del conjunto está en el nivel del azar y el refugio es en torno a un 25 % por construcción: es una ordenación relativa para revisar en el campo.",
+   "tool": null,
+   "image": "files/mapa_clases_candidatos.png",
+   "file": "files/mapa_clases_candidatos.png",
+   "call": null,
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "map",
+   "title": "Mapa de las clases del pinsapar (Sentinel-2, 2017-2025)",
+   "caption": "Declive o estrés (57,7 ha), intermedio (825,5 ha) y refugio estable (361,3 ha), píxel a píxel (10 m). Ordenación relativa con 9 veranos, no prueba de declive ni de estabilidad.",
+   "tool": null,
+   "cog": "maps/clases_pinsapar.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "1 declive o estrés, 2 intermedio, 3 refugio estable",
+     "label": "1 declive o estrés, 2 intermedio, 3 refugio estable",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       1.5,
+       2.5
+      ],
+      "classes": [
+       {
+        "label": "Declive o estrés",
+        "color": "#c0392b"
+       },
+       {
+        "label": "Intermedio",
+        "color": "#bdbdbd"
+       },
+       {
+        "label": "Refugio estable",
+        "color": "#1a9850"
+       }
+      ]
+     },
+     "stats": {
+      "min": 1.0,
+      "max": 3.0,
+      "p_low": 1.0,
+      "p_high": 3.0,
+      "mean": 2.2439590816679122,
+      "count": 124443
+     }
+    }
+   ],
+   "band": "1 declive o estrés, 2 intermedio, 3 refugio estable",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    316310.0,
+    4056430.0,
+    328530.0,
+    4068830.0
+   ],
+   "bounds": [
+    -5.057575,
+    36.635732,
+    -4.917989,
+    36.749732
+   ],
+   "size": [
+    1222,
+    1240
+   ],
+   "resolution": 10.0,
+   "basemap": "pnoa",
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "map",
+   "title": "Mapa de los candidatos para la gestión, hipótesis para revisar en el campo",
+   "caption": "Clara: 16,9 ha (declive o estrés, por debajo de 1.200 m y cubierta de 70 % o más). Semilla y refugio: 94,2 ha (refugio, cubierta de 70 % o más y dosel de 10 m o más). Plantación asistida: 181,1 ha (refugio, cubierta por debajo del 50 % y 1.200 m o más).",
+   "tool": null,
+   "cog": "maps/candidatos_gestion.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "1 clara, 2 semilla y refugio, 4 plantación asistida",
+     "label": "1 clara, 2 semilla y refugio, 4 plantación asistida",
+     "unit": "",
+     "legend": {
+      "type": "breaks",
+      "breaks": [
+       1.5,
+       3.0
+      ],
+      "classes": [
+       {
+        "label": "Clara",
+        "color": "#f28e2b"
+       },
+       {
+        "label": "Semilla y refugio",
+        "color": "#1a9850"
+       },
+       {
+        "label": "Plantación asistida",
+        "color": "#6a3d9a"
+       }
+      ]
+     },
+     "stats": {
+      "min": 1.0,
+      "max": 4.0,
+      "p_low": 1.0,
+      "p_high": 4.0,
+      "mean": 3.181606598897902,
+      "count": 29217
+     }
+    }
+   ],
+   "band": "1 clara, 2 semilla y refugio, 4 plantación asistida",
+   "significance": null,
+   "images": null,
+   "call": null,
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    316310.0,
+    4056430.0,
+    328530.0,
+    4068830.0
+   ],
+   "bounds": [
+    -5.057575,
+    36.635732,
+    -4.917989,
+    36.749732
+   ],
+   "size": [
+    1222,
+    1240
+   ],
+   "resolution": 10.0,
+   "basemap": "pnoa",
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "figure",
+   "title": "Declive o estrés y refugio por franja de altitud, densidad y orientación",
+   "caption": "% de la superficie de cada franja de altitud, clase de cubierta arbórea de 2000 (Hansen) y orientación en declive o estrés (rojo) y en refugio estable (verde). El declive o estrés sube con la densidad (del 2,1 % al 9,6 %) y es mayor en las umbrías; el refugio, al revés.",
+   "tool": null,
+   "image": "files/barras_clases.png",
+   "file": "files/barras_clases.png",
+   "call": null,
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Clases y tendencias de 2017-2025 por franja de altitud y orientación",
+   "caption": "Por franja y orientación: hectáreas, pendiente mediana del NDVI y del MSI por año, % con el NDVI a la baja o al alza y con el MSI al alza o a la baja de forma significativa, mediana del CV entre años del EVI (%) y % en declive o estrés y en refugio. Las umbrías de 1.000-1.200 m (10,3 %) y de 1.200-1.400 m (8,3 %) son las que más destacan.",
+   "tool": null,
+   "csv": "data/resumen_por_franja_x_orientacion.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "map",
+   "title": "Tendencia del verdor de verano de cada píxel del pinsapar (NDVI de Sentinel-2, 2017-2025)",
+   "caption": "Pendiente de Sen de la mediana del NDVI del 15 de junio al 15 de septiembre, con el p-valor de Mann-Kendall (en gris lo no significativo). Mediana de +0,00083 por año; baja de forma significativa en el 3,7 % y sube en el 10,1 %. Con 9 veranos, alrededor del 2,3 % de los píxeles saldría a la baja por azar.",
+   "tool": "download_trend",
+   "cog": "maps/trend_NDVI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "per year",
+     "legend": {
+      "type": "continuous",
+      "min": -0.011453891173005104,
+      "max": 0.011453891173005104,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -0.04434777796268463,
+      "max": 0.026015006005764008,
+      "p_low": -0.01107379556633532,
+      "p_high": 0.01145389110781251,
+      "mean": 0.000690751177482478,
+      "count": 139174
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -1.0,
+      "max": 1.0,
+      "p_low": -0.6666666865348816,
+      "p_high": 0.7777777910232544,
+      "mean": 0.07547097058398035,
+      "count": 139174
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -2.9192018508911133,
+      "max": 2.9192018508911133,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -3.7532594203948975,
+      "max": 3.7532594203948975,
+      "p_low": -2.5021729469299316,
+      "p_high": 2.9192018508911133,
+      "mean": 0.28326212657141736,
+      "count": 139174
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 0.0001745500194374472,
+      "max": 1.0,
+      "p_low": 0.0017617018893361092,
+      "p_high": 1.0,
+      "mean": 0.40090641899611457,
+      "count": 139174
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.14308629155158997,
+      "max": 0.8346744507551191,
+      "palette": [
+       "#0000ff",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.031022464856505394,
+      "max": 0.9161308407783508,
+      "p_low": 0.14308629155158997,
+      "p_high": 0.8346744507551191,
+      "mean": 0.47662046840847094,
+      "count": 139174
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 8.5,
+      "max": 9.5,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 9.0,
+      "max": 9.0,
+      "p_low": 9.0,
+      "p_high": 9.0,
+      "mean": 9.0,
+      "count": 139174
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "file": "pinsapar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "step": "annual",
+     "metric": "median",
+     "test": "mk",
+     "crs": "EPSG:25830",
+     "resolution": 10
+    },
+    "python": "mo.download_trend(region={\"file\": \"pinsapar.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2017-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], step=\"annual\", metric=\"median\", test=\"mk\", crs=\"EPSG:25830\", resolution=10)"
+   },
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    316310.0,
+    4056430.0,
+    328530.0,
+    4068830.0
+   ],
+   "bounds": [
+    -5.057575,
+    36.635732,
+    -4.917989,
+    36.749732
+   ],
+   "size": [
+    1222,
+    1240
+   ],
+   "resolution": 10.0,
+   "basemap": "pnoa",
+   "references": [
+    6,
+    8,
+    12,
+    13,
+    14,
+    17,
+    18,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "map",
+   "title": "Tendencia del estrés hídrico de verano de cada píxel del pinsapar (MSI de Sentinel-2, 2017-2025)",
+   "caption": "El MSI sube cuando la hoja tiene menos agua: sube de forma significativa en el 1,6 % del pinsapar y baja en el 16,6 %; por encima de 1.400 m baja en el 28 % y sube solo en el 0,3 %.",
+   "tool": "download_trend",
+   "cog": "maps/trend_MSI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "slope",
+     "label": "Sen's slope",
+     "unit": "per year",
+     "legend": {
+      "type": "continuous",
+      "min": -0.017196517437696457,
+      "max": 0.017196517437696457,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the slope in the file"
+     },
+     "stats": {
+      "min": -0.08366749435663223,
+      "max": 0.07281962037086487,
+      "p_low": -0.017196517791599034,
+      "p_high": 0.012231531841680394,
+      "mean": -0.0030144396993142305,
+      "count": 139174
+     }
+    },
+    {
+     "name": "tau",
+     "label": "Kendall's τ",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": -1.0,
+      "max": 1.0,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ]
+     },
+     "stats": {
+      "min": -1.0,
+      "max": 0.9444444179534912,
+      "p_low": -0.8333333134651184,
+      "p_high": 0.6111111044883728,
+      "mean": -0.18965488181451468,
+      "count": 139174
+     }
+    },
+    {
+     "name": "z",
+     "label": "Standardized anomaly (z): other minus reference, in standard deviations of the reference years",
+     "unit": "1",
+     "legend": {
+      "type": "continuous",
+      "min": -3.127716302871704,
+      "max": 3.127716302871704,
+      "palette": [
+       "#a50026",
+       "#d73027",
+       "#f46d43",
+       "#fdae61",
+       "#fee08b",
+       "#ffffbf",
+       "#d9ef8b",
+       "#a6d96a",
+       "#66bd63",
+       "#1a9850",
+       "#006837"
+      ],
+      "how": "symmetric around 0, up to the largest in absolute value of the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": -3.7532594203948975,
+      "max": 3.5447449684143066,
+      "p_low": -3.127716302871704,
+      "p_high": 2.293658494949341,
+      "mean": -0.7118239584219032,
+      "count": 139174
+     }
+    },
+    {
+     "name": "p_value",
+     "label": "Mann-Kendall p-value",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 0.1,
+      "palette": [
+       "#0571b0",
+       "#92c5de",
+       "#f7f7f7"
+      ]
+     },
+     "stats": {
+      "min": 0.0001745500194374472,
+      "max": 1.0,
+      "p_low": 0.0017617018893361092,
+      "p_high": 1.0,
+      "mean": 0.3725487885195395,
+      "count": 139174
+     }
+    },
+    {
+     "name": "intercept",
+     "label": "Value of the Sen line in the first year",
+     "unit": "",
+     "legend": {
+      "type": "continuous",
+      "min": 0.4116800132393837,
+      "max": 1.4036817264556847,
+      "palette": [
+       "#011301",
+       "#011d01",
+       "#012e01",
+       "#023b01",
+       "#004c00",
+       "#056201",
+       "#207401",
+       "#3e8601",
+       "#529400",
+       "#66a000",
+       "#74a901",
+       "#99b718",
+       "#fcd163",
+       "#f1b555",
+       "#df923d",
+       "#ce7e45",
+       "#ffffff"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the band"
+     },
+     "stats": {
+      "min": 0.28602397441864014,
+      "max": 3.6828789710998535,
+      "p_low": 0.4116800132393837,
+      "p_high": 1.4036817264556847,
+      "mean": 0.8968794202075472,
+      "count": 139174
+     }
+    },
+    {
+     "name": "n",
+     "label": "Years with data",
+     "unit": "years",
+     "legend": {
+      "type": "continuous",
+      "min": 8.5,
+      "max": 9.5,
+      "palette": [
+       "#fde725",
+       "#5ec962",
+       "#21918c",
+       "#3b528b",
+       "#440154"
+      ]
+     },
+     "stats": {
+      "min": 9.0,
+      "max": 9.0,
+      "p_low": 9.0,
+      "p_high": 9.0,
+      "mean": 9.0,
+      "count": 139174
+     }
+    }
+   ],
+   "band": "slope",
+   "significance": {
+    "band": "p_value",
+    "alpha": 0.05
+   },
+   "images": null,
+   "call": {
+    "tool": "download_trend",
+    "args": {
+     "region": {
+      "file": "pinsapar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "MSI",
+     "sensor": "Sentinel-2",
+     "start": "2017-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "step": "annual",
+     "metric": "median",
+     "test": "mk",
+     "crs": "EPSG:25830",
+     "resolution": 10
+    },
+    "python": "mo.download_trend(region={\"file\": \"pinsapar.gpkg\", \"name_field\": \"region\"}, variable=\"MSI\", sensor=\"Sentinel-2\", start=\"2017-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], step=\"annual\", metric=\"median\", test=\"mk\", crs=\"EPSG:25830\", resolution=10)"
+   },
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    316310.0,
+    4056430.0,
+    328530.0,
+    4068830.0
+   ],
+   "bounds": [
+    -5.057575,
+    36.635732,
+    -4.917989,
+    36.749732
+   ],
+   "size": [
+    1222,
+    1240
+   ],
+   "resolution": 10.0,
+   "basemap": "pnoa",
+   "references": [
+    6,
+    8,
+    11,
+    12,
+    13,
+    14,
+    17,
+    18,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "MSI",
+     "title": "MSI: Moisture Stress Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msi-moisture-stress-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msi-índice-de-estrés-hídrico"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
+   "caption": "Pendiente de Sen del NDVI del 15 de junio al 15 de septiembre de los 13 estratos (franja de altitud × orientación, y las peridotitas) y del quejigar de control (0,00398 por año), todas significativas (p ≤ 0,0005, Hamed y Rao). Por encima de 1.400 m sube bastante menos (0,00230-0,00320) que el quejigar; por debajo de 1.200 m, algo más.",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "png": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "estratos.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "step": "annual",
+     "metric": "median",
+     "test": "hamed-rao",
+     "scale": 30,
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     }
+    },
+    "python": "mo.trend_table(region={\"file\": \"estratos.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", step=\"annual\", metric=\"median\", test=\"hamed-rao\", scale=30, sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], quality={\"harmonize\": True})"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    12,
+    14,
+    17,
+    20,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
+   "caption": "Mediana del NDVI de verano y su anomalía z frente a los 40 veranos con datos (en la tabla). La z está dominada por la tendencia: los veranos de 1985-1998 salen negativos y los de 2014-2025 positivos, en el pinsapar y en el control por igual. Sin la tendencia, los peores veranos del pinsapar fueron 1998, 2017 y 2023.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "png": "files/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "pinsapar_y_quejigar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "step": "annual",
+     "metric": "median",
+     "threshold": 1.5,
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     }
+    },
+    "python": "mo.anomalies(region={\"file\": \"pinsapar_y_quejigar.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", step=\"annual\", metric=\"median\", threshold=1.5, sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], quality={\"harmonize\": True})"
+   },
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    17,
+    20,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
+   "caption": "Mediana del MSI de verano (más alto, más estrés). Restando la tendencia de cada era de sensor, 2023 es el verano de más estrés relativo del pinsapar en 40 años (z = +2,76; quejigar +1,77), seguido de 1999 (+2,03) y 2005 (+1,37).",
+   "tool": "anomalies",
+   "csv": "data/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "png": "files/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "pinsapar_y_quejigar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "MSI",
+     "step": "annual",
+     "metric": "median",
+     "threshold": 1.5,
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     }
+    },
+    "python": "mo.anomalies(region={\"file\": \"pinsapar_y_quejigar.gpkg\", \"name_field\": \"region\"}, variable=\"MSI\", step=\"annual\", metric=\"median\", threshold=1.5, sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], quality={\"harmonize\": True})"
+   },
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    11,
+    17,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "MSI",
+     "title": "MSI: Moisture Stress Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msi-moisture-stress-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msi-índice-de-estrés-hídrico"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
+   "caption": "Mediana de la humedad del Tasseled Cap en verano. Sin la tendencia, los veranos más secos del pinsapar fueron 2015 (z = −2,29), 1985 (−2,23), 1999 (−1,96), 1997 (−1,40) y 2023 (−1,33).",
+   "tool": "anomalies",
+   "csv": "data/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "png": "files/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "pinsapar_y_quejigar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "TCW",
+     "step": "annual",
+     "metric": "median",
+     "threshold": 1.5,
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     }
+    },
+    "python": "mo.anomalies(region={\"file\": \"pinsapar_y_quejigar.gpkg\", \"name_field\": \"region\"}, variable=\"TCW\", step=\"annual\", metric=\"median\", threshold=1.5, sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", season=[\"06-15\", \"09-15\"], quality={\"harmonize\": True})"
+   },
+   "references": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    17,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "TCW",
+     "title": "TCB, TCG and TCW: Tasseled Cap of Landsat",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#tcb-tcg-and-tcw-tasseled-cap-of-landsat",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#tcb-tcg-y-tcw-tasseled-cap-de-landsat"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "figure",
+   "title": "Anomalía del verdor del verano seco de 2023 (z del NDVI de Sentinel-2 frente a 2018-2021)",
+   "caption": "z del NDVI de verano de 2023 frente a 2018-2021 en el pinsapar: en rojo, menos verde que lo normal; en verde, más (de −5,2 a +5,2). El descenso se extiende por casi todo el pinsapar. Imagen de Earth Engine (vista previa, sin leyenda ni cifras por píxel).",
+   "tool": "compare_map",
+   "image": "files/anomaly_NDVI_Sentinel-2_median.png",
+   "file": "files/anomaly_NDVI_Sentinel-2_median.png",
+   "call": {
+    "tool": "compare_map",
+    "args": {
+     "region": {
+      "file": "pinsapar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2018-01-01",
+     "end": "2021-12-31",
+     "other_start": "2023-01-01",
+     "other_end": "2023-12-31",
+     "season": [
+      "06-15",
+      "09-15"
+     ],
+     "metric": "median",
+     "z": true
+    },
+    "python": "mo.compare_map(region={\"file\": \"pinsapar.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2018-01-01\", end=\"2021-12-31\", other_start=\"2023-01-01\", other_end=\"2023-12-31\", season=[\"06-15\", \"09-15\"], metric=\"median\", z=True)"
+   },
+   "references": [
+    6,
+    8,
+    13,
+    17,
+    18,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "map",
+   "title": "Estabilidad del verdor de cada píxel del pinsapar (CV entre años del EVI anual de Sentinel-2, 2018-2025)",
+   "caption": "Coeficiente de variación entre años de la media anual del EVI: más bajo, más estable. Mediana del 4,6 % (del 3,0 % en las solanas de 1.000-1.400 m al 6,8 % en las umbrías por debajo de 1.000 m); los píxeles por debajo de la mediana y sin tendencias de declive o estrés son el «refugio estable».",
+   "tool": "download_image",
+   "cog": "maps/EVI_Sentinel-2_mean_2018-01-01_2025-12-31.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "value",
+     "label": "Enhanced Vegetation Index",
+     "unit": "%",
+     "legend": {
+      "type": "continuous",
+      "min": 1.4387980699539185,
+      "max": 17.57978057861328,
+      "palette": [
+       "#0000ff",
+       "#df923d",
+       "#f1b555",
+       "#fcd163",
+       "#99b718",
+       "#74a901",
+       "#66a000",
+       "#529400",
+       "#3e8601",
+       "#207401",
+       "#056201",
+       "#004c00",
+       "#023b01",
+       "#012e01",
+       "#011d01",
+       "#011301"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+     },
+     "stats": {
+      "min": -42042.35546875,
+      "max": 8406.380859375,
+      "p_low": 1.4387981176376343,
+      "p_high": 17.579780941009314,
+      "mean": 5.202200975891523,
+      "count": 139174
+     }
+    }
+   ],
+   "band": "value",
+   "significance": null,
+   "images": 1239,
+   "call": {
+    "tool": "download_image",
+    "args": {
+     "region": {
+      "file": "pinsapar.gpkg",
+      "name_field": "region"
+     },
+     "variable": "EVI",
+     "temporal": "annual",
+     "metric": "mean",
+     "interannual": "cv",
+     "crs": "EPSG:25830",
+     "resolution": 10,
+     "sensor": "Sentinel-2",
+     "start": "2018-01-01",
+     "end": "2025-12-31"
+    },
+    "python": "mo.download_image(region={\"file\": \"pinsapar.gpkg\", \"name_field\": \"region\"}, variable=\"EVI\", temporal=\"annual\", metric=\"mean\", interannual=\"cv\", crs=\"EPSG:25830\", resolution=10, sensor=\"Sentinel-2\", start=\"2018-01-01\", end=\"2025-12-31\")"
+   },
+   "crs": "EPSG:25830",
+   "proj4": "+proj=utm +zone=30 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+   "extent": [
+    316310.0,
+    4056430.0,
+    328530.0,
+    4068830.0
+   ],
+   "bounds": [
+    -5.057575,
+    36.635732,
+    -4.917989,
+    36.749732
+   ],
+   "size": [
+    1222,
+    1240
+   ],
+   "resolution": 10.0,
+   "basemap": "pnoa",
+   "references": [
+    6,
+    8,
+    10,
+    13,
+    17,
+    18,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "EVI",
+     "title": "EVI: Enhanced Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#evi-enhanced-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#evi-índice-de-vegetación-mejorado"
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "caption": "+2,73 mm por año (p = 0,020, Hamed y Rao). Píxeles de 4,6 km, mayores que muchos rodales: solo contexto.",
+   "tool": "trend_table",
+   "csv": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "png": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555700945
+     },
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "start": "1985-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555700945}, variable=\"CWD\", sensor=\"TerraClimate\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\", test=\"hamed-rao\")"
+   },
+   "slope_unit": "mm/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    8,
+    9,
+    12,
+    14,
+    17,
+    21,
+    23
+   ],
+   "manual": [
+    {
+     "variable": "CWD",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "caption": "+0,064 °C por año (p = 0,0001, Hamed y Rao). Píxeles de unos 11 km: solo contexto.",
+   "tool": "trend_table",
+   "csv": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
+   "png": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555700945
+     },
+     "variable": "TMAX",
+     "sensor": "ERA5-Land",
+     "start": "1985-01-01",
+     "end": "2025-09-30",
+     "step": "annual",
+     "season": [
+      "06-01",
+      "08-31"
+     ],
+     "metric": "mean",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555700945}, variable=\"TMAX\", sensor=\"ERA5-Land\", start=\"1985-01-01\", end=\"2025-09-30\", step=\"annual\", season=[\"06-01\", \"08-31\"], metric=\"mean\", test=\"hamed-rao\")"
+   },
+   "slope_unit": "°C/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    8,
+    9,
+    12,
+    14,
+    15,
+    16,
+    17,
+    21,
+    23
+   ],
+   "manual": [
+    {
+     "variable": "TMAX",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Precipitación anual en el parque (TerraClimate, 1985-2024)",
+   "caption": "−1,36 mm por año (p = 0,44): sin tendencia significativa.",
+   "tool": "trend_table",
+   "csv": "data/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "png": "files/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555700945
+     },
+     "variable": "PRECIP",
+     "sensor": "TerraClimate",
+     "start": "1985-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555700945}, variable=\"PRECIP\", sensor=\"TerraClimate\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\", test=\"hamed-rao\")"
+   },
+   "slope_unit": "mm/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    8,
+    9,
+    12,
+    14,
+    17,
+    21,
+    23
+   ],
+   "manual": [
+    {
+     "variable": "PRECIP",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/mapa_clases_candidatos.png",
+   "title": "Figure (PNG): Clases del pinsapar en 2017-2025 y candidatos para la gestión",
+   "type": "PNG",
+   "bytes": 265582
+  },
+  {
+   "path": "maps/clases_pinsapar.tif",
+   "title": "Map (GeoTIFF): Mapa de las clases del pinsapar (Sentinel-2, 2017-2025)",
+   "type": "GeoTIFF",
+   "bytes": 69684
+  },
+  {
+   "path": "maps/candidatos_gestion.tif",
+   "title": "Map (GeoTIFF): Mapa de los candidatos para la gestión, hipótesis para revisar en el campo",
+   "type": "GeoTIFF",
+   "bytes": 40646
+  },
+  {
+   "path": "files/barras_clases.png",
+   "title": "Figure (PNG): Declive o estrés y refugio por franja de altitud, densidad y orientación",
+   "type": "PNG",
+   "bytes": 62245
+  },
+  {
+   "path": "data/resumen_por_franja_x_orientacion.csv",
+   "title": "Table (CSV): Clases y tendencias de 2017-2025 por franja de altitud y orientación",
+   "type": "CSV",
+   "bytes": 1354
+  },
+  {
+   "path": "maps/trend_NDVI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
+   "title": "Map (GeoTIFF): Tendencia del verdor de verano de cada píxel del pinsapar (NDVI de Sentinel-2, 2017-2025)",
+   "type": "GeoTIFF",
+   "bytes": 3698787
+  },
+  {
+   "path": "maps/trend_MSI_Sentinel-2_annual_2017-01-01_2025-12-31.tif",
+   "title": "Map (GeoTIFF): Tendencia del estrés hídrico de verano de cada píxel del pinsapar (MSI de Sentinel-2, 2017-2025)",
+   "type": "GeoTIFF",
+   "bytes": 3607855
+  },
+  {
+   "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "CSV",
+   "bytes": 3591
+  },
+  {
+   "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del verdor de verano de cada estrato del pinsapar y del quejigar (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "PNG",
+   "bytes": 164263
+  },
+  {
+   "path": "data/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 14359
+  },
+  {
+   "path": "files/anomalies_NDVI_Landsat_annual_1985-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Verdor de cada verano del pinsapar y del quejigar (NDVI de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 48086
+  },
+  {
+   "path": "data/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 14120
+  },
+  {
+   "path": "files/anomalies_MSI_Landsat_annual_1985-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Estrés hídrico de cada verano del pinsapar y del quejigar (MSI de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 46792
+  },
+  {
+   "path": "data/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 14489
+  },
+  {
+   "path": "files/anomalies_TCW_Landsat_annual_1985-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Humedad del dosel de cada verano del pinsapar y del quejigar (TCW de Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 49968
+  },
+  {
+   "path": "files/anomaly_NDVI_Sentinel-2_median.png",
+   "title": "Figure (PNG): Anomalía del verdor del verano seco de 2023 (z del NDVI de Sentinel-2 frente a 2018-2021)",
+   "type": "PNG",
+   "bytes": 79757
+  },
+  {
+   "path": "maps/EVI_Sentinel-2_mean_2018-01-01_2025-12-31.tif",
+   "title": "Map (GeoTIFF): Estabilidad del verdor de cada píxel del pinsapar (CV entre años del EVI anual de Sentinel-2, 2018-2025)",
+   "type": "GeoTIFF",
+   "bytes": 820809
+  },
+  {
+   "path": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "type": "CSV",
+   "bytes": 367
+  },
+  {
+   "path": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "type": "PNG",
+   "bytes": 35660
+  },
+  {
+   "path": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
+   "title": "Table (CSV): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "type": "CSV",
+   "bytes": 375
+  },
+  {
+   "path": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
+   "title": "Chart (PNG): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "type": "PNG",
+   "bytes": 36784
+  },
+  {
+   "path": "data/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Precipitación anual en el parque (TerraClimate, 1985-2024)",
+   "type": "CSV",
+   "bytes": 391
+  },
+  {
+   "path": "files/trend_PRECIP_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Precipitación anual en el parque (TerraClimate, 1985-2024)",
+   "type": "PNG",
+   "bytes": 31932
+  },
+  {
+   "path": "files/anomalias_sin_tendencia_ndvi.csv",
+   "title": "Anomalías del NDVI de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "type": "CSV",
+   "bytes": 6320
+  },
+  {
+   "path": "files/anomalias_sin_tendencia_msi.csv",
+   "title": "Anomalías del MSI de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "type": "CSV",
+   "bytes": 6223
+  },
+  {
+   "path": "files/anomalias_sin_tendencia_tcw.csv",
+   "title": "Anomalías del TCW de verano sin tendencia, pinsapar y quejigar (CSV)",
+   "type": "CSV",
+   "bytes": 6318
+  },
+  {
+   "path": "files/resumen_por_cubierta_2000.csv",
+   "title": "Clases y tendencias de 2017-2025 por cubierta arbórea de 2000 (CSV)",
+   "type": "CSV",
+   "bytes": 524
+  },
+  {
+   "path": "files/resumen_por_altura_dosel.csv",
+   "title": "Clases y tendencias de 2017-2025 por altura del dosel (CSV)",
+   "type": "CSV",
+   "bytes": 521
+  },
+  {
+   "path": "files/resumen_por_litologia.csv",
+   "title": "Clases y tendencias de 2017-2025 por litología (CSV)",
+   "type": "CSV",
+   "bytes": 378
+  },
+  {
+   "path": "files/resumen_pixeles.json",
+   "title": "Resumen del análisis por píxel (JSON)",
+   "type": "JSON",
+   "bytes": 13329
+  },
+  {
+   "path": "files/pinsapar_y_quejigar.gpkg",
+   "title": "El pinsapar reconstruido y el quejigar de control (GeoPackage)",
+   "type": "GPKG",
+   "bytes": 1204224
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., & Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958–2015. Scientific Data, 5, 170191.",
+   "doi": "10.1038/sdata.2017.191",
+   "url": "https://doi.org/10.1038/sdata.2017.191"
+  },
+  {
+   "citation": "Crist, E. P. (1985). A TM Tasseled Cap equivalent transformation for reflectance factor data. Remote Sensing of Environment, 17(3), 301–306.",
+   "doi": "10.1016/0034-4257(85)90102-6",
+   "url": "https://doi.org/10.1016/0034-4257(85)90102-6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196.",
+   "doi": "10.1016/S0022-1694(97)00125-X",
+   "url": "https://doi.org/10.1016/S0022-1694(97)00125-X"
+  },
+  {
+   "citation": "Huete, A., Didan, K., Miura, T., Rodriguez, E. P., Gao, X., & Ferreira, L. G. (2002). Overview of the radiometric and biophysical performance of the MODIS vegetation indices. Remote Sensing of Environment, 83(1–2), 195–213.",
+   "doi": "10.1016/S0034-4257(02)00096-2",
+   "url": "https://doi.org/10.1016/S0034-4257(02)00096-2"
+  },
+  {
+   "citation": "Hunt, E. R., Jr., & Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30(1), 43–54.",
+   "doi": "10.1016/0034-4257(89)90046-1",
+   "url": "https://doi.org/10.1016/0034-4257(89)90046-1"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Muñoz Sabater, J. (2019). ERA5-Land monthly averaged data from 1950 to present [Data set]. Copernicus Climate Change Service (C3S) Climate Data Store (CDS).",
+   "doi": "10.24381/cds.68d2bb30",
+   "url": "https://doi.org/10.24381/cds.68d2bb30"
+  },
+  {
+   "citation": "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., Boussetta, S., Choulga, M., Harrigan, S., Hersbach, H., Martens, B., Miralles, D. G., Piles, M., Rodríguez-Fernández, N. J., Zsoter, E., Buontempo, C., & Thépaut, J.-N. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, 13(9), 4349–4383.",
+   "doi": "10.5194/essd-13-4349-2021",
+   "url": "https://doi.org/10.5194/essd-13-4349-2021"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Pearson, K. (1896). Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Philosophical Transactions of the Royal Society of London. Series A, 187, 253–318.",
+   "doi": "10.1098/rsta.1896.0007",
+   "url": "https://doi.org/10.1098/rsta.1896.0007"
+  },
+  {
+   "citation": "Roy, D. P., Kovalskyy, V., Zhang, H. K., Vermote, E. F., Yan, L., Kumar, S. S., & Egorov, A. (2016). Characterization of Landsat-7 to Landsat-8 reflective wavelength and normalized difference vegetation index continuity. Remote Sensing of Environment, 185, 57–70.",
+   "doi": "10.1016/j.rse.2015.12.024",
+   "url": "https://doi.org/10.1016/j.rse.2015.12.024"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  }
+ ],
+ "credits": [
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2018-2023",
+  "Contains modified Copernicus Sentinel data 2018-2025",
+  "Contains modified Copernicus Climate Change Service information 1985-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

@@ -1,0 +1,1121 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c05-retamar-teide",
+ "title": "¿Pesa más la sequía o los herbívoros en la pérdida de verdor del retamar de cumbre del Teide, y dónde convendría vallar?",
+ "question": null,
+ "summary": "Resultados principales (caso parcial). No se ha podido comparar el retamar dentro y fuera de los vallados ni antes y después de las campañas de caza de conejo y muflón: no hay polígonos ni fechas públicos de los vallados, y los grandes son de 2023 a 2026. Sí se ha medido la sequía. En el matorral de Las Cañadas (2.000 a 2.700 m, sin lo quemado en 2023), el verdor de primavera (MSAVI2 de Landsat 8/9) baja 0,0012 al año de 2013 a 2025 (p = 0,005): de 0,083 de media en 2013-2016 a 0,067 en 2024-2025. Baja de forma significativa en 4.064 ha (47 %), sube en 120 ha (1,4 %) y no cambia de forma significativa en 4.463 ha. La sequía de 2024-2025 es la mayor caída de la serie de Sentinel-2 (2024 fue el año de mayor déficit hídrico desde 1990), y en 2026 el verdor ha vuelto a sus valores de referencia. El clima explica parte de los altibajos entre años, pero no se sabe cuánto de la tendencia: el SPEI12 de mayo también baja, y sin los dos últimos años secos la bajada deja de ser significativa. Medidas propuestas para los gestores (deducidas de estos resultados y de la literatura, sin evaluar su coste): (1) pedir al parque o al Cabildo los polígonos de los vallados con su fecha de cierre y las zonas y fechas de caza de control, para hacer la comparación dentro y fuera (el cálculo está preparado y tendrá sentido hacia 2028); (2) mientras tanto, usar el mapa de la tendencia para elegir candidatos a vallado o a refuerzo en las zonas que más pierden (borde norte, arco de las paredes de Las Cañadas y sector sur); (3) considerar las cotas bajas (2.000-2.400 m), con el verdor más estable entre años, como posibles refugios para los reforzamientos; y (4) sustituir el «Matorral» del Mapa Forestal por una cartografía de retamares.",
+ "answer": "1. Lo que no se ha podido hacer: vallados y caza. La pregunta del caso era si las zonas valladas o con control de conejo y muflón tienen más verdor, cobertura y estabilidad que el retamar abierto. No hay polígonos ni fechas públicos de los vallados ni de las zonas de caza. Los vallados grandes (El Cerrillar, Majúa, Cañada del Cedro; La Fortaleza, Los Tomillos, Chiqueros) son de 2023 a 2026, con pocos años de datos después del cierre y plantas jóvenes que el satélite apenas ve, y las parcelas de exclusión de 400 m² de Cubas et al. (2018) ocupan unos 4 píxeles de Sentinel-2. No se trazaron vallados aproximados desde topónimos: un error de unos cientos de metros invalida la comparación en parcelas de pocas hectáreas. El cálculo (un anillo de control emparejado por altitud alrededor de cada vallado y la comparación antes y después del cierre, con las métricas de Marcos et al. 2023) está preparado para cuando lleguen esas capas.\n\n2. El retamar pierde verdor desde 2013. En el matorral de Las Cañadas entre 2.000 y 2.700 m (unas 9.160 ha), el MSAVI2 medio de primavera (15 de abril a 30 de junio) de Landsat 8/9 pasa de 0,0826 en 2013-2016 a 0,0669 en 2024-2025. Su tendencia de 2013 a 2025 es de −0,00119 al año (pendiente de Sen; τ = −0,59, p = 0,005 con Mann-Kendall corregido por la autocorrelación de Hamed y Rao). Píxel a píxel, baja de forma significativa en 4.063,8 ha (47,0 %), no tiene tendencia significativa en 4.462,7 ha (51,6 %) y sube en 120,2 ha (1,4 %). La pérdida es mayor en el borde norte (Llano de Ucanca, Cañada de los Guancheros), en el arco de las paredes de Las Cañadas y en el sector sur, y hay un pequeño foco de aumento al oeste (lectura visual del mapa, sin cifras por sector). Pero la tendencia depende de los dos últimos años: con 2013-2023, sin la sequía final, la pendiente es de −0,00092 al año y deja de ser significativa (τ = −0,42, p = 0,087, Mann-Kendall simple), y el 47 % de superficie con descenso también está influido por ese final seco.\n\n3. La sequía de 2024-2025, la mayor caída de la serie. Las anomalías mensuales del MSAVI2 de Sentinel-2 (frente a abril de 2017-julio de 2023) son negativas en tres episodios seguidos: de mayo a agosto de 2024 (z de −3,4 a −5,1, con el mínimo en julio), de octubre de 2024 a enero de 2025 y de marzo de 2025 a enero de 2026 (de −2,1 a −4,2 de mayo a agosto de 2025). La media anual baja de 0,059-0,062 en 2017-2022 y 0,0635 en 2023 a 0,0544 en 2024 y 0,0520 en 2025, y en 2026 (hasta octubre) vuelve a 0,0592, en los valores de referencia; el NDVI da lo mismo (de 0,124-0,133 en 2017-2022 a 0,115, 0,110 y 0,117). Con Landsat, el verdor de primavera tiene z = −1,84 en 2024 y −1,91 en 2025, un episodio de dos años. En el parque, 2024 fue el año de mayor déficit hídrico desde 1990 (CWD de TerraClimate: 1.488 mm, frente a 1.259 ± 98 mm en 1991-2020) y el tercero más seco de ERA5-Land desde 1990 (188 mm, frente a 302 ± 90 mm; solo 1994, con 132 mm, y 1992, con 175 mm, fueron más secos); el SPEI12 de diciembre de 2024 es de −2,62.\n\n4. El clima explica parte de los altibajos; no se sabe cuánto de la tendencia. El verdor de primavera de cada año va con el SPEI12 de mayo (r = 0,69, p = 0,013, n = 12), con la precipitación del año anterior (r = 0,65) y en sentido contrario al déficit hídrico del año (r = −0,66, p = 0,021). La anomalía mensual de Sentinel-2 va con el SPEI3 de tres meses antes (r = 0,42, p < 0,001, n = 96). Al quitar la tendencia de las dos series, la relación se debilita: con el SPEI12, r = 0,27 (no significativa); con la precipitación del año anterior, r = 0,56 (p = 0,046); con el déficit hídrico, r = −0,43 (p = 0,16), aunque con Spearman ρ = −0,62 (p = 0,033). Como el SPEI12 de mayo también baja (negativo todos los años de 2017 a 2024), una tendencia compartida es compatible tanto con un secado progresivo como con otras causas (herbivoría, mortalidad acumulada): con estos datos no se puede repartir entre ellas.\n\n5. Estabilidad por altitud. La variación entre años del MSAVI2 de Sentinel-2 (coeficiente de variación de 2017-04 a 2023-03, antes de la sequía) es menor por debajo de 2.400 m (7,0 % entre 2.000 y 2.200 m y 7,4 % entre 2.200 y 2.400 m) que por encima (10,2 % entre 2.400 y 2.600 m y 10,3 % por encima de 2.600 m); con el NDVI, 7,5 %, 7,6 %, 9,5 % y 9,2 %.\n\n6. Qué implica para la gestión. El retamar responde a la sequía de forma inmediata y bastante general, y se recupera cuando vuelve la lluvia. La pérdida acumulada desde 2013 está repartida por todo el matorral, con más peso en unas zonas que en otras: esas zonas son candidatas a vallado o refuerzo cuando se pueda separar el efecto de los herbívoros con los vallados reales.",
+ "method": "Zona: los polígonos «Matorral» del Mapa Forestal de España 1:50.000 de Santa Cruz de Tenerife (MITECO; no distingue las especies del matorral) en una caja de Las Cañadas y las cumbres (UTM 28N, 330-352 km E y 3.115-3.133 km N; 15.557 ha), sin la envolvente del incendio de agosto de 2023 con un margen de 60 m (quedan 14.938 ha), dentro del límite de la WDPA del parque (389013) y solo con los píxeles entre 2.000 y 2.700 m del Copernicus DEM (unos 101.800 píxeles de Landsat, unas 9.160 ha). image_count y la mediana del NDVI por cotas no usan el filtro de altitud.\n\nÍndices: MSAVI2 (Qi et al. 1994), porque el retamar es ralo y el suelo volcánico oscuro (el NDVI de Sentinel-2 del retamar tiene una mediana de 0,12-0,14 según la cota); el NDVI de Sentinel-2, como comprobación.\n\nImágenes: Landsat no tiene imágenes de primavera en 21 de los 41 años de 1985 a 2025 (faltan 1985-1993, 1996-1999, 2004-2006 y 2008-2012), y tampoco el año completo da una serie continua antes de 2013; por eso las tendencias solo usan Landsat 8/9 (2013-2025). Sentinel-2 tiene datos todos los meses de 2017-04 a 2026-10 (cobertura mínima de 0,81, en febrero de 2018, por la nieve).\n\nHerramientas de MonitorEO (0.3.96): time_series y anomalies del MSAVI2 (Landsat anual de primavera con harmonize y referencia 2013-2022; Sentinel-2 mensual con referencia 2017-04/2023-07 y umbral |z| ≥ 1,5); trend_table (Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen), trend_map (pendiente de Sen) y area_by_class con trend (p < 0,05) del MSAVI2 de primavera de Landsat de 2013 a 2025; region_stats con temporal annual e interannual cv por franjas de altitud; time_series del SPEI3 y SPEI12 de SPEIbase (píxel de 55 km), del déficit hídrico (CWD) y la precipitación de TerraClimate (4,6 km) y de la precipitación de ERA5-Land (11 km). Las 20 llamadas terminaron sin error y sin avisos (warnings).\n\nRelación verdor-sequía (fuera de MonitorEO, con scipy): correlaciones de Pearson y Spearman del MSAVI2 de primavera de 2013-2025 con el clima del mismo año y del anterior, también tras quitar la tendencia lineal de las dos series, y de la z mensual de Sentinel-2 con el SPEI con desfases de 0 a 6 meses; la tendencia de 2013-2023 se recalculó con Mann-Kendall simple sobre las medias anuales del CSV de Landsat (revisión del 2026-11-28).",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Estado: parcial. La parte de sequía está hecha; la de vallados y caza de control (comparación dentro y fuera, antes y después) no se ha hecho por falta de polígonos, fechas de cierre y zonas de caza. Además, los vallados grandes son de 2023-2026 y sus plantaciones son plantas jóvenes que el satélite apenas ve: esa comparación tendrá sentido hacia 2028.\n\nEl retamar es una aproximación: la zona es el «Matorral» del Mapa Forestal, que incluye codesar (Adenocarpus), rosalillo (Pterocephalus) y otras especies además de retama. Ibarrola-Ulzurrun et al. (2019) vieron que Pterocephalus gana cobertura mientras la retama la pierde, así que el MSAVI2 del matorral puede mezclar las dos tendencias. No se ha comprobado qué parte del «Matorral» es retama.\n\nSin serie larga continua: antes de 2013, Landsat 5/7 no tiene imágenes de primavera en muchos años sobre Tenerife. Los valores de 1994-2007 (0,089-0,104) son más altos que los de 2013-2025, pero no se interpretan como tendencia por la falta de continuidad y el cambio de sensor, así que aquí no se puede ver el decaimiento por las sequías de 2012 y antes (Olano et al. 2017).\n\nCorrelación no es causa, y hay pocos años (12-13), con las tendencias del clima y del verdor en el mismo sentido. Sin tendencia, solo la precipitación del año anterior (Pearson, p = 0,046) y el déficit hídrico del año (solo con Spearman, p = 0,033) siguen siendo significativos, y por poco. La tendencia de 2013-2025 depende de la sequía de 2024-2025 al final de la serie (sin esos dos años, p = 0,087).\n\nAlgunas z mensuales están infladas: noviembre tiene una desviación típica de referencia muy pequeña (0,00096), y por eso salen z de −10,4 (2024-11) y −11,6 (2025-11); la anomalía es real, pero su tamaño está exagerado (sin los meses con |z| > 6 las correlaciones apenas cambian). El clima es de resolución gruesa (SPEIbase de 55 km, con 2 píxeles en el parque; ERA5-Land de 11 km; TerraClimate de 4,6 km): es contexto regional, no el de cada ladera, y SPEIbase y TerraClimate acaban en 2024. Los percentiles 25, 50 y 75 del coeficiente de variación por cota salen iguales en casi todas las franjas (parece un efecto del reductor de percentiles; sin comprobar) y solo se usa la media. En los meses con nieve (febrero-marzo de 2018) hay menos píxeles válidos, y puede quedar algún residuo de nieve. Los sectores del mapa de la tendencia son una lectura visual.\n\nLo que haría falta: los polígonos de los vallados con su fecha de cierre (Parque Nacional del Teide o Cabildo de Tenerife), las zonas y fechas de caza de control de conejo y muflón, la cartografía de retamares (GRAFCAN o el parque), y en MonitorEO la comparación por lotes de vallados, un índice de floración y la superficie por clase de tendencia por zonas de altitud."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "Las sequías llevan al decaimiento de la retama del Teide (Spartocytisus supranubius), la especie clave del matorral de cumbre (Olano et al. 2017). El conejo introducido tiene efectos distintos sobre cada planta endémica y cambia la vegetación de la alta montaña de Tenerife (Cubas et al. 2018), y un experimento de exclusión de 11 años en un ecosistema insular de alta montaña estudió el efecto de los herbívoros introducidos sobre la riqueza de arbustos, el reclutamiento de plántulas y la dinámica de sus poblaciones (Irl et al. 2012), como los vallados que se querían evaluar aquí. Con imágenes de satélite de varias fuentes, Ibarrola-Ulzurrun et al. (2019) vieron en el parque que la retama pierde cobertura mientras Pterocephalus la gana. Aquí la caída del verdor del matorral es coherente con ese decaimiento, pero no permite separar la sequía de los herbívoros.\n\nCubas, J., et al. (2018; en línea en 2017). Contrasting effects of invasive rabbits on endemic plants driving vegetation change in a subtropical alpine insular environment. Biological Invasions. https://doi.org/10.1007/s10530-017-1576-0\n\nIbarrola-Ulzurrun, E., Marcello, J., Gonzalo-Martín, C., & Martín-Esquivel, J. L. (2019). Temporal dynamic analysis of a mountain ecosystem based on multi-source and multi-scale remote sensing data. Ecosphere, 10(6). https://doi.org/10.1002/ecs2.2708\n\nIrl, S. D. H., et al. (2012). An 11-yr exclosure experiment in a high-elevation island ecosystem: introduced herbivore impact on shrub species richness, seedling recruitment and population dynamics. Journal of Vegetation Science. https://doi.org/10.1111/j.1654-1103.2012.01425.x\n\nMarcos, B., et al. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment. https://doi.org/10.1016/j.rse.2022.113441 (método de la comparación de los vallados, pendiente)\n\nOlano, J. M., et al. (2017). Thirsty peaks: drought events drive keystone shrub decline in an oceanic island mountain. Biological Conservation. https://doi.org/10.1016/j.biocon.2017.09.008"
+  },
+  {
+   "title": "Fuentes y referencias del texto",
+   "text": "Mapa Forestal de España 1:50.000, provincia 38 (MITECO): https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/MFE50_38_tcm30-200077.zip (10,1 MB, descargado el 2026-11-28). Envolvente del incendio de agosto de 2023 del caso del Teide de EVEREST (Sentinel-2).\n\nNoticias sobre los vallados, que no dan su geometría: Diario de Avisos, 18/01/2023, https://diariodeavisos.elespanol.com/2023/01/retamas-del-teide/ ; Gobierno de Canarias, 26/06/2026, https://www3.gobiernodecanarias.org/noticias/transicion-impulsa-la-recuperacion-del-retamar-de-cumbre-del-teide-con-una-inversion-superior-a-12-millones/\n\nDatos y cálculo: Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), Copernicus Sentinel-2 (2017-2026), Copernicus DEM GLO-30, SPEIbase v2.10 (DIGITAL.CSIC, CC BY 4.0), TerraClimate y ERA5-Land (Copernicus Climate Change Service), con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Teide",
+  "full_name": "Parque Nacional del Teide (Tenerife, Canarias, España); matorral de Las Cañadas y las cumbres entre 2.000 y 2.700 m",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389013,
+  "area_km2": 188.2
+ },
+ "variables": [
+  {
+   "variable": "MSAVI2",
+   "sensor": "Landsat",
+   "name": "Modified Soil Adjusted Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "MSAVI2",
+   "sensor": "Sentinel-2",
+   "name": "Modified Soil Adjusted Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "SPEI12",
+   "sensor": "SPEIbase",
+   "name": "SPEI of 12 months",
+   "unit": ""
+  },
+  {
+   "variable": "CWD",
+   "sensor": "TerraClimate",
+   "name": "Climatic water deficit",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "PRECIP",
+   "sensor": "ERA5-Land",
+   "name": "Precipitation",
+   "unit": "mm/month"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "areas",
+   "name": "Area by class"
+  },
+  {
+   "id": "gradients",
+   "name": "Gradients"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "1990-01-01",
+   "2024-12-31"
+  ],
+  [
+   "1990-01-01",
+   "2025-12-31"
+  ],
+  [
+   "1994-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2013-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-04-01",
+   "2023-03-31"
+  ],
+  [
+   "2017-04-01",
+   "2026-10-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2026
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "retamar",
+  "Spartocytisus supranubius",
+  "sequía",
+  "herbívoros",
+  "conejo",
+  "muflón",
+  "vallados",
+  "MSAVI2",
+  "SPEI",
+  "déficit hídrico",
+  "Teide",
+  "Tenerife",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
+   "caption": "MSAVI2 medio del 15 de abril al 30 de junio en el matorral de Las Cañadas entre 2.000 y 2.700 m, sin lo quemado en 2023. Antes de 2013 faltan muchos años sin imágenes de primavera y cambia el sensor: los valores de 1994-2007 (0,089-0,104) no se interpretan como tendencia. De 2013 a 2025 baja de 0,0826 (media de 2013-2016) a 0,0669 (media de 2024-2025).",
+   "tool": "time_series",
+   "csv": "data/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.csv",
+   "png": "files/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "start": "1994-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "04-15",
+      "06-30"
+     ],
+     "quality": {
+      "harmonize": true
+     },
+     "scale": 30,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Landsat\", start=\"1994-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"04-15\", \"06-30\"], quality={\"harmonize\": True}, scale=30, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "references": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    17,
+    20,
+    21,
+    22,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
+   "caption": "Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen de las medias de primavera: −0,00119 al año (τ = −0,59, p = 0,005). Sin 2024 y 2025 (2013-2023) la pendiente es de −0,00092 al año y no es significativa (p = 0,087, Mann-Kendall simple): la tendencia depende de la sequía final.",
+   "tool": "trend_table",
+   "csv": "data/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.csv",
+   "png": "files/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "04-15",
+      "06-30"
+     ],
+     "test": "hamed-rao",
+     "scale": 30,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"04-15\", \"06-30\"], test=\"hamed-rao\", scale=30, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    17,
+    20,
+    21,
+    23,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "figure",
+   "title": "Dónde pierde verdor el retamar (pendiente de Sen del MSAVI2 de primavera, 2013-2025)",
+   "caption": "Pendiente de Sen de cada píxel de 30 m de Landsat 8/9: en rojo, lo que más pierde; en verde, lo que gana. La pérdida es mayor en el borde norte (Llano de Ucanca, Cañada de los Guancheros), en el arco de las paredes de Las Cañadas y en el sector sur; hay un pequeño foco de aumento al oeste (lectura visual, sin cifras por sector). Estas zonas son candidatas a vallado o refuerzo cuando se pueda separar el efecto de los herbívoros.",
+   "tool": null,
+   "image": "files/trend_MSAVI2_Landsat_annual_slope.png",
+   "file": "files/trend_MSAVI2_Landsat_annual_slope.png",
+   "call": null,
+   "references": [
+    17
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "areas",
+   "title": "Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
+   "caption": "Hectáreas con tendencia significativa del MSAVI2 de primavera (Mann-Kendall, p < 0,05): baja en 4.063,8 ha (47,0 %), no cambia de forma significativa en 4.462,7 ha (51,6 %) y sube en 120,2 ha (1,4 %). La sequía de 2024-2025, al final de la serie, influye en ese 47 %.",
+   "tool": "area_by_class",
+   "csv": "data/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.csv",
+   "png": "files/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "area_by_class",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "04-15",
+      "06-30"
+     ],
+     "trend": true,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.area_by_class(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"04-15\", \"06-30\"], trend=True, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "classes": [
+    {
+     "class": -1,
+     "label": "Disminuye",
+     "colour": "d7191c"
+    },
+    {
+     "class": 0,
+     "label": "Sin tendencia significativa",
+     "colour": "bdbdbd"
+    },
+    {
+     "class": 1,
+     "label": "Aumenta",
+     "colour": "1a9641"
+    }
+   ],
+   "references": [
+    5,
+    8,
+    9,
+    10,
+    12,
+    14,
+    17,
+    20,
+    21,
+    23,
+    24,
+    26
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
+   "caption": "MSAVI2 medio de cada mes a 20 m; la tabla da también su z frente al mismo mes de abril de 2017-julio de 2023, y el gráfico PNG de la herramienta marca las anomalías. La media anual pasa de 0,059-0,062 en 2017-2022 a 0,0544 en 2024 y 0,0520 en 2025, y vuelve a 0,0592 en 2026 (hasta octubre). La sequía da tres episodios negativos seguidos: mayo-agosto de 2024 (z de −3,4 a −5,1), octubre de 2024-enero de 2025 y marzo de 2025-enero de 2026. Las z de noviembre (−10,4 y −11,6) están infladas porque su desviación de referencia es muy pequeña.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.csv",
+   "png": "files/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Sentinel-2",
+     "start": "2017-04-01",
+     "end": "2026-10-31",
+     "step": "monthly",
+     "reference": [
+      "2017-04-01",
+      "2023-07-31"
+     ],
+     "threshold": 1.5,
+     "scale": 20,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.anomalies(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Sentinel-2\", start=\"2017-04-01\", end=\"2026-10-31\", step=\"monthly\", reference=[\"2017-04-01\", \"2023-07-31\"], threshold=1.5, scale=20, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "references": [
+    7,
+    8,
+    10,
+    13,
+    17,
+    18,
+    20,
+    21,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
+   "caption": "MSAVI2 de cada primavera; la tabla da su z frente a 2013-2022: −1,84 en 2024 y −1,91 en 2025 (un episodio de dos años) y −1,44 en 2019.",
+   "tool": "anomalies",
+   "csv": "data/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.csv",
+   "png": "files/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "start": "2013-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "04-15",
+      "06-30"
+     ],
+     "reference": [
+      "2013-01-01",
+      "2022-12-31"
+     ],
+     "threshold": 1.5,
+     "scale": 30,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.anomalies(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Landsat\", start=\"2013-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"04-15\", \"06-30\"], reference=[\"2013-01-01\", \"2022-12-31\"], threshold=1.5, scale=30, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "references": [
+    5,
+    8,
+    9,
+    10,
+    17,
+    20,
+    21,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ],
+   "sen": [
+    {
+     "region": "retamar",
+     "trend": "r2",
+     "start": "2013-01-01",
+     "end": "2025-12-31",
+     "period": "2013-2025",
+     "origin": 2013,
+     "from": 2013,
+     "to": 2025,
+     "slope": -0.0011905007195447213,
+     "intercept": 0.08131060631669847,
+     "p_value": 0.005009708672240658,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
+   "caption": "SPEI de 12 meses de cada mes (píxel de 55 km: el clima regional). El SPEI12 de mayo es negativo todos los años de 2017 a 2024, y el de diciembre de 2024 llega a −2,62.",
+   "tool": "time_series",
+   "csv": "data/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.csv",
+   "png": "files/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": 389013
+     },
+     "variable": "SPEI12",
+     "sensor": "SPEIbase",
+     "start": "1990-01-01",
+     "end": "2024-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": 389013}, variable=\"SPEI12\", sensor=\"SPEIbase\", start=\"1990-01-01\", end=\"2024-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    2,
+    3,
+    10,
+    17,
+    24,
+    25
+   ],
+   "manual": [
+    {
+     "variable": "SPEI12",
+     "title": "PDSI and SPEI: drought indices",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#pdsi-and-spei-drought-indices",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#pdsi-y-spei-índices-de-sequía"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
+   "caption": "Suma anual del déficit hídrico climático (4,6 km). 2024 es el máximo desde 1990: 1.488 mm, frente a una media de 1.259 ± 98 mm en 1991-2020. El verdor de primavera va en sentido contrario (r = −0,66; sin tendencia, ρ = −0,62, p = 0,033).",
+   "tool": "time_series",
+   "csv": "data/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.csv",
+   "png": "files/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "start": "1990-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"CWD\", sensor=\"TerraClimate\", start=\"1990-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\")"
+   },
+   "references": [
+    1,
+    10,
+    17,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "CWD",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
+   "caption": "Suma anual de la precipitación (11 km). 2024 recibió 188 mm, frente a 302 ± 90 mm en 1991-2020: solo 1994 (132 mm) y 1992 (175 mm) fueron más secos. La precipitación del año anterior es la relación con el verdor que mejor resiste al quitar la tendencia (r = 0,56, p = 0,046).",
+   "tool": "time_series",
+   "csv": "data/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.csv",
+   "png": "files/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "start": "1990-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"PRECIP\", sensor=\"ERA5-Land\", start=\"1990-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"sum\")"
+   },
+   "references": [
+    10,
+    15,
+    16,
+    17,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "PRECIP",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
+   "caption": "Coeficiente de variación entre años de cada píxel, medio en cada franja (antes de la sequía de 2024): 7,0 % entre 2.000 y 2.200 m, 7,4 % entre 2.200 y 2.400 m, 10,2 % entre 2.400 y 2.600 m y 10,3 % por encima de 2.600 m. Sus percentiles salen iguales en casi todas las franjas y no se usan.",
+   "tool": "region_stats",
+   "csv": "data/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.csv",
+   "png": "files/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.png",
+   "unit": "%",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Sentinel-2",
+     "start": "2017-04-01",
+     "end": "2023-03-31",
+     "metric": "mean",
+     "temporal": "annual",
+     "interannual": "cv",
+     "scale": 20,
+     "stats": [
+      "mean",
+      "p25",
+      "p50",
+      "p75"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       2000,
+       2200,
+       2400,
+       2600
+      ]
+     },
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000,
+       "max": 2700
+      }
+     ]
+    },
+    "python": "mo.region_stats(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Sentinel-2\", start=\"2017-04-01\", end=\"2023-03-31\", metric=\"mean\", temporal=\"annual\", interannual=\"cv\", scale=20, stats=[\"mean\", \"p25\", \"p50\", \"p75\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [2000, 2200, 2400, 2600]}, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000, \"max\": 2700}])"
+   },
+   "ylabel": "Coefficient of variation [%]",
+   "stats": [
+    "mean",
+    "p25",
+    "p50",
+    "p75"
+   ],
+   "references": [
+    7,
+    8,
+    10,
+    13,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24,
+    26
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Imágenes de Landsat válidas en cada primavera (1985-2025)",
+   "caption": "Imágenes y observaciones válidas del 15 de abril al 30 de junio de cada año (sin el filtro de altitud): no hay ninguna en 21 de los 41 años (1985-1993, 1996-1999, 2004-2006 y 2008-2012). Por eso las tendencias solo usan Landsat 8/9 desde 2013.",
+   "tool": "image_count",
+   "csv": "data/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "png": "files/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "image_count",
+    "args": {
+     "region": {
+      "file": "retamar_mfe50.gpkg",
+      "name_field": "region",
+      "within": {
+       "wdpa_id": 389013
+      }
+     },
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "season": [
+      "04-15",
+      "06-30"
+     ],
+     "scale": 60,
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2000
+      }
+     ]
+    },
+    "python": "mo.image_count(region={\"file\": \"retamar_mfe50.gpkg\", \"name_field\": \"region\", \"within\": {\"wdpa_id\": 389013}}, variable=\"MSAVI2\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", season=[\"04-15\", \"06-30\"], scale=60, where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2000}])"
+   },
+   "references": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    17,
+    20,
+    21,
+    24
+   ],
+   "manual": [
+    {
+     "variable": "MSAVI2",
+     "title": "MSAVI2: Modified Soil Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msavi2-modified-soil-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msavi2-índice-de-vegetación-ajustado-al-suelo-modificado"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
+   "type": "CSV",
+   "bytes": 2619
+  },
+  {
+   "path": "files/MSAVI2_Landsat_annual_mean_1994-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Verdor de primavera del retamar cada año (MSAVI2 de Landsat, 1994-2025)",
+   "type": "PNG",
+   "bytes": 65167
+  },
+  {
+   "path": "data/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
+   "type": "CSV",
+   "bytes": 357
+  },
+  {
+   "path": "files/trend_MSAVI2_Landsat_annual_2013-01-01_2025-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del verdor de primavera de 2013 a 2025 (MSAVI2 de Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 41757
+  },
+  {
+   "path": "files/trend_MSAVI2_Landsat_annual_slope.png",
+   "title": "Figure (PNG): Dónde pierde verdor el retamar (pendiente de Sen del MSAVI2 de primavera, 2013-2025)",
+   "type": "PNG",
+   "bytes": 216800
+  },
+  {
+   "path": "data/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
+   "type": "CSV",
+   "bytes": 396
+  },
+  {
+   "path": "files/areas_MSAVI2_Landsat_trend_2013-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Superficie del retamar que pierde, gana o no cambia de verdor (2013-2025)",
+   "type": "PNG",
+   "bytes": 27846
+  },
+  {
+   "path": "data/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.csv",
+   "title": "Table (CSV): Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
+   "type": "CSV",
+   "bytes": 20202
+  },
+  {
+   "path": "files/anomalies_MSAVI2_Sentinel-2_monthly_2017-04-01_2026-10-31.png",
+   "title": "Chart (PNG): Verdor de cada mes y sus anomalías (MSAVI2 de Sentinel-2, 2017-2026)",
+   "type": "PNG",
+   "bytes": 41780
+  },
+  {
+   "path": "data/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
+   "type": "CSV",
+   "bytes": 2353
+  },
+  {
+   "path": "files/anomalies_MSAVI2_Landsat_annual_2013-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Anomalías del verdor de primavera de cada año (MSAVI2 de Landsat 8/9, 2013-2025)",
+   "type": "PNG",
+   "bytes": 35414
+  },
+  {
+   "path": "data/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
+   "type": "CSV",
+   "bytes": 37337
+  },
+  {
+   "path": "files/SPEI12_SPEIbase_monthly_mean_1990-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Sequía de 12 meses en el parque (SPEI12 de SPEIbase, 1990-2024)",
+   "type": "PNG",
+   "bytes": 108081
+  },
+  {
+   "path": "data/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
+   "type": "CSV",
+   "bytes": 3153
+  },
+  {
+   "path": "files/CWD_TerraClimate_annual_sum_1990-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Déficit hídrico de cada año en el retamar (CWD de TerraClimate, 1990-2024)",
+   "type": "PNG",
+   "bytes": 95365
+  },
+  {
+   "path": "data/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
+   "type": "CSV",
+   "bytes": 3236
+  },
+  {
+   "path": "files/PRECIP_ERA5-Land_annual_sum_1990-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Precipitación de cada año en el retamar (ERA5-Land, 1990-2025)",
+   "type": "PNG",
+   "bytes": 83462
+  },
+  {
+   "path": "data/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.csv",
+   "title": "Table (CSV): Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
+   "type": "CSV",
+   "bytes": 731
+  },
+  {
+   "path": "files/zones_MSAVI2_Sentinel-2_mean_2017-04-01_2023-03-31.png",
+   "title": "Chart (PNG): Variación del verdor entre años por franjas de altitud (MSAVI2 de Sentinel-2, 2017-2023)",
+   "type": "PNG",
+   "bytes": 66723
+  },
+  {
+   "path": "data/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.csv",
+   "title": "Table (CSV): Imágenes de Landsat válidas en cada primavera (1985-2025)",
+   "type": "CSV",
+   "bytes": 3069
+  },
+  {
+   "path": "files/image_count_MSAVI2_Landsat_annual_1985-01-01_2025-12-31.png",
+   "title": "Chart (PNG): Imágenes de Landsat válidas en cada primavera (1985-2025)",
+   "type": "PNG",
+   "bytes": 62731
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., & Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958–2015. Scientific Data, 5, 170191.",
+   "doi": "10.1038/sdata.2017.191",
+   "url": "https://doi.org/10.1038/sdata.2017.191"
+  },
+  {
+   "citation": "Beguería, S., Vicente Serrano, S. M., Reig-Gracia, F., & Latorre Garcés, B. (2024). SPEIbase v.2.10 [Data set]. DIGITAL.CSIC.",
+   "doi": "10.20350/digitalCSIC/16497",
+   "url": "https://doi.org/10.20350/digitalCSIC/16497"
+  },
+  {
+   "citation": "Beguería, S., Vicente-Serrano, S. M., Reig, F., & Latorre, B. (2014). Standardized precipitation evapotranspiration index (SPEI) revisited: Parameter fitting, evapotranspiration models, tools, datasets and drought monitoring. International Journal of Climatology, 34(10), 3001–3023.",
+   "doi": "10.1002/joc.3887",
+   "url": "https://doi.org/10.1002/joc.3887"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196.",
+   "doi": "10.1016/S0022-1694(97)00125-X",
+   "url": "https://doi.org/10.1016/S0022-1694(97)00125-X"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Muñoz Sabater, J. (2019). ERA5-Land monthly averaged data from 1950 to present [Data set]. Copernicus Climate Change Service (C3S) Climate Data Store (CDS).",
+   "doi": "10.24381/cds.68d2bb30",
+   "url": "https://doi.org/10.24381/cds.68d2bb30"
+  },
+  {
+   "citation": "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., Boussetta, S., Choulga, M., Harrigan, S., Hersbach, H., Martens, B., Miralles, D. G., Piles, M., Rodríguez-Fernández, N. J., Zsoter, E., Buontempo, C., & Thépaut, J.-N. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, 13(9), 4349–4383.",
+   "doi": "10.5194/essd-13-4349-2021",
+   "url": "https://doi.org/10.5194/essd-13-4349-2021"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Pearson, K. (1896). Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Philosophical Transactions of the Royal Society of London. Series A, 187, 253–318.",
+   "doi": "10.1098/rsta.1896.0007",
+   "url": "https://doi.org/10.1098/rsta.1896.0007"
+  },
+  {
+   "citation": "Qi, J., Chehbouni, A., Huete, A. R., Kerr, Y. H., & Sorooshian, S. (1994). A modified soil adjusted vegetation index. Remote Sensing of Environment, 48(2), 119–126.",
+   "doi": "10.1016/0034-4257(94)90134-1",
+   "url": "https://doi.org/10.1016/0034-4257(94)90134-1"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Roy, D. P., Kovalskyy, V., Zhang, H. K., Vermote, E. F., Yan, L., Kumar, S. S., & Egorov, A. (2016). Characterization of Landsat-7 to Landsat-8 reflective wavelength and normalized difference vegetation index continuity. Remote Sensing of Environment, 185, 57–70.",
+   "doi": "10.1016/j.rse.2015.12.024",
+   "url": "https://doi.org/10.1016/j.rse.2015.12.024"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Vicente-Serrano, S. M., Beguería, S., & López-Moreno, J. I. (2010). A multiscalar drought index sensitive to global warming: The Standardized Precipitation Evapotranspiration Index. Journal of Climate, 23(7), 1696–1718.",
+   "doi": "10.1175/2009JCLI2909.1",
+   "url": "https://doi.org/10.1175/2009JCLI2909.1"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Contains modified Copernicus Sentinel data 2017-2026",
+  "SPEIbase (Beguería, Vicente Serrano, Reig-Gracia & Latorre Garcés, DIGITAL.CSIC), licence CC BY 4.0",
+  "Contains modified Copernicus Climate Change Service information 1990-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains",
+  "Contains modified Copernicus Sentinel data 2017-2023"
+ ]
+}

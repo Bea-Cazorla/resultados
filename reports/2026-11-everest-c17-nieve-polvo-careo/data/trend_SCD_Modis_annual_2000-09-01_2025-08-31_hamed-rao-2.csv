@@ -1,0 +1,5 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Alhori,all,year,25,-0.37333333333333335,-2.6157564523827173,0.008903003580270043,True,-1.9277127720062848,180.85322302873334,2000,2024,1.0,,SCD,Modis,annual,days,mean,hamed-rao,day,day year-1,500.0
+Berchules,all,year,25,-0.42,-2.9427260089305567,0.0032533621459134325,True,-3.1422317798826613,159.648721900648,2000,2024,1.0,,SCD,Modis,annual,days,mean,hamed-rao,day,day year-1,500.0
+Poqueira,all,year,25,-0.38666666666666666,-2.7091763256820998,0.006745048245681857,True,-2.2058998505809804,182.8633985035143,2000,2024,1.0,,SCD,Modis,annual,days,mean,hamed-rao,day,day year-1,500.0
+Trevelez,all,year,25,-0.35333333333333333,-2.4756266424336433,0.013300258246191512,True,-2.1558266766922607,182.52646900229558,2000,2024,1.0,,SCD,Modis,annual,days,mean,hamed-rao,day,day year-1,500.0

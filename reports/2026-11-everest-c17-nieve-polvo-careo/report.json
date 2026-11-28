@@ -1,0 +1,1495 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c17-nieve-polvo-careo",
+ "title": "¿Cómo han cambiado desde 2000 la nieve y el deshielo en las cabeceras de las acequias de careo de Sierra Nevada, y los adelanta el polvo sahariano?",
+ "question": null,
+ "summary": "Resultados principales (caso parcial: no se ha medido la recarga). Hay cada vez menos días con nieve, pero la nieve de primavera se va más o menos en las mismas fechas. Desde el año hidrológico 2000-01 hasta el 2024-25, las cabeceras del Poqueira, el Trevélez, el Bérchules y el Alhorí pierden de 1,7 a 2,3 días de nieve al año (MODIS Terra; todas significativas, y lo confirman el satélite Aqua y la parte por encima de 2.500 m): si la tendencia fuera lineal, entre 41 y 56 días menos en 24 años, sobre una media de 69 a 112 días. La pérdida está en pleno invierno (diciembre, enero y febrero), no en primavera, y el día del deshielo no tiene tendencia significativa en ninguna cuenca. El deshielo de cada año se asocia sobre todo con la temperatura de marzo a junio, que sube de 0,05 a 0,07 °C al año. No se ha podido demostrar que el polvo sahariano adelante el deshielo ni que baje el albedo de la nieve más que en las semanas sin polvo, aunque la prueba es débil (solo cuatro primaveras con datos de polvo) y no significa que el polvo no influya. Guadarrama muestra el mismo patrón. Medidas propuestas para los gestores (una interpretación de los datos de nieve, no una medida de recarga, que hay que contrastar con aforos): (1) si el agua de la nieve llega cada vez más en invierno y en pulsos, las acequias que solo se abren en primavera captarán una parte menor: conviene estudiar su gestión invernal (abrirlas en los episodios de fusión de invierno) en las cuatro cabeceras; (2) con los datos de satélite, la prioridad de restauración serían el Bérchules y el Alhorí, las cabeceras más bajas, con menos nieve (69 y 73 días de media) y que más pierden en proporción (3,4 % y 2,3 % de su media al año, frente al 2,1 % del Poqueira y el 1,8 % de Trevélez); y (3) conseguir aforos de acequias y ríos y la cartografía de las acequias para medir la recarga.",
+ "answer": "1. Menos días con nieve. El número de días con nieve del año hidrológico (septiembre a agosto) de MODIS Terra baja de forma significativa en las cuatro cabeceras de 2000-01 a 2024-25 (Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen): −2,12 días al año en el Poqueira (media de 99,3 días; p = 0,006), −2,02 en Trevélez (111,5 días; p = 0,003), −2,33 en el Bérchules (68,5 días; p < 0,001) y −1,70 en el Alhorí (73,4 días; p = 0,005). Por encima de 2.500 m, de −1,93 a −3,14 días al año; con Aqua (2002-03 a 2024-25), de −1,79 a −3,05. La frecuencia de nieve del año baja de 0,42 a 0,56 puntos porcentuales al año. Por altitud, los días con nieve van de 13-25 por debajo de 2.000 m a 196-198 por encima de 3.000 m.\n\n2. La pérdida está en pleno invierno. La frecuencia de nieve baja de forma significativa en diciembre (las cuatro cuencas, de −1,29 a −1,74 puntos al año), enero (las cuatro, de −1,30 a −1,69) y febrero (Bérchules, Poqueira y Trevélez, de −1,17 a −1,89), y no en marzo, abril ni mayo. Esto sugiere un manto más intermitente en invierno, aunque no se han contado los episodios de fusión: es una interpretación.\n\n3. El deshielo no se adelanta. El día del deshielo (SMOD) medio va del día 91 del año en el Bérchules al 121 en Trevélez, y no tiene tendencia significativa en ninguna cuenca (Sen de −0,12 a −0,51 días al año, p de 0,18 a 0,78), ni por encima de 2.500 m ni con Aqua. Hubo deshielos tardíos en 2003 (Alhorí, z = 2,73), 2004, 2010 y 2018 (Trevélez, z = 2,92), y tempranos en 2021 (Alhorí −1,92; Bérchules −1,50) y 2023 (Poqueira −3,34; Bérchules −2,65; Trevélez −1,70). Sentinel-2 (2018-2025, 20 m) da un deshielo de 16 a 28 días antes que MODIS (500 m), con r = 0,74-0,97 entre años; los días con nieve de los dos sensores coinciden mejor (r = 0,88-0,96; 4-6 días menos con Sentinel-2).\n\n4. El deshielo se asocia con la temperatura de la primavera. La temperatura media de marzo a junio de ERA5-Land sube de 0,053 a 0,069 °C al año (p = 0,037 en el Alhorí; de 0,05 a 0,065 en las demás), y la precipitación del año hidrológico no tiene tendencia (620-664 mm de media; píxel de 11 km). En una regresión entre años del día del deshielo con la precipitación y la temperatura, en Trevélez cada desviación típica de más en la temperatura de marzo a junio va con un deshielo 8,9 días antes (p = 0,0007; R² = 0,63) y en el Poqueira 6,8 días antes (p = 0,03; R² = 0,39); en el Bérchules (R² = 0,24) y el Alhorí (R² = 0,17) ningún coeficiente es significativo.\n\n5. El polvo: sin prueba de que adelante el deshielo. Ni el aerosol de la primavera de MAIAC (2001-2025; p del aerosol de 0,32 a 0,88) ni el de CAMS (2017-2025, n = 9; p de 0,14 a 0,87) mejoran la explicación del deshielo. El aerosol de polvo de CAMS solo tiene datos desde finales de junio de 2021: cuatro primaveras (2022-2025), con 9, 2, 10 y 2 días de febrero a junio con un espesor óptico de polvo de 0,3 o más sobre el parque y máximos de 0,66 el 15 de marzo de 2022 y el 7 de abril de 2024. En los 10 episodios, el albedo de la nieve por encima de 2.500 m (MOD10A1) siete días después menos siete días antes bajó de media 0,032 (mediana −0,055; 19 de 26 casos negativos; Wilcoxon p = 0,14), y en las ventanas sin polvo de las mismas primaveras, 0,023 (mediana −0,038; n = 79): la diferencia no es significativa (Mann-Whitney p = 0,51). Hay episodios que coinciden con una caída del albedo: el 6-8 de abril de 2024 el albedo de la nieve cayó en las cuatro cuencas (de 0,42-0,59 a 0,28-0,48) a la vez que la cubierta de nieve, y con píxeles de 500 m parcialmente nevados no se puede separar el polvo de la fusión. Tras el de marzo de 2022 el albedo subió (de 0,60 a 0,85 en el Alhorí) porque nevó encima. El albedo de la nieve de marzo a junio no tiene tendencia en 2001-2025, salvo en junio en el Alhorí (+0,0023 al año, p = 0,03). Con nubes, píxeles de 500 m y solo cuatro primaveras con datos de polvo, la prueba es débil: no significa que el polvo no influya.\n\n6. Balance de agua (contexto). La evapotranspiración anual de MOD16A2 (2001-2024) es de 219 mm en el Poqueira, 221 mm en Trevélez, 255 mm en el Bérchules y 288 mm en el Alhorí, y la humedad del suelo de TerraClimate, de 62-72 mm de media mensual. No se ha hecho un balance de recarga.\n\n7. Guadarrama (contraste). Por encima de 1.800 m pierde 2,59 días de nieve al año (p < 0,001), al mismo ritmo, sin cambio en el deshielo (+0,31 días al año, p = 0,67), con un manto más fino y menos polvo (aerosol de polvo medio de 0,045 en 2022 frente a 0,091 en Sierra Nevada).",
+ "method": "Región: no hay una capa oficial de cuencas de cabecera a mano, así que se trazaron con la dirección de flujo D8 de MERIT Hydro (90 m; Yamazaki et al. 2019) desde un desagüe aproximado de cada río: Poqueira 83,7 km², Trevélez 84,8 km², Bérchules 57,0 km² y Alhorí 55,1 km². Comprobación de coherencia: el Veleta y Capileira caen en el Poqueira, el Mulhacén en la divisoria Poqueira-Trevélez, cada pueblo en su cuenca y no hay solapes. Todas las llamadas usan solo la parte de cada cuenca dentro del Parque Nacional (mediana de altitud de 2.100 m en el Alhorí a 2.588 m en Trevélez).\n\nNieve (MonitorEO 0.3.96): time_series y trend_table (Mann-Kendall con la corrección de Hamed y Rao, por la autocorrelación, y pendiente de Sen) de los días con nieve (SCD) y la frecuencia de nieve (SCF) del año hidrológico (1 de septiembre-31 de agosto, con el año de septiembre) y del día del deshielo (SMOD, del 1 de enero al 31 de agosto) de MOD10A1 (MODIS Terra) 2000-2025; las mismas tendencias por encima de 2.500 m; region_stats por bandas de altitud (2.000, 2.500 y 3.000 m); anomalies (z) del SMOD; tendencias mensuales de la SCF. Controles: MYD10A1 (Aqua, 2002-2025) y Sentinel-2 (2017-2025, 20 m).\n\nAlbedo de la nieve: la banda Snow_Albedo_Daily_Tile de MOD10A1 (escala 0,01; Earth Engine ya enmascara lo que no es nieve), por encima de 2.500 m, de marzo a junio: serie de 16 días (mediana), tendencias mensual y anual, y serie diaria de febrero a junio de 2016-2025. El ALBEDO de MonitorEO (MCD43A3) se calculó también, pero su filtro de nubes quita casi todos los píxeles con nieve.\n\nPolvo: espesor óptico de aerosoles total de MAIAC (ARSL, MCD19A2, diario, febrero-junio, 2001-2025) sobre el parque; total y de polvo de CAMS (ECMWF/CAMS/NRT, diario, febrero-junio) sobre el parque y sobre Guadarrama. Episodio de polvo: días seguidos con espesor óptico de polvo de 0,3 o más.\n\nContexto: precipitación del año hidrológico y temperatura media de marzo a junio de ERA5-Land, evapotranspiración anual de MOD16A2 y humedad del suelo mensual de TerraClimate (hasta 2024) por cuenca.\n\nAnálisis fuera de MonitorEO (Python, scipy): la tabla anual por cuenca; regresiones del SMOD con la precipitación, la temperatura y el aerosol de primavera (coeficientes por desviación típica); albedo y SCF siete días antes y después de cada episodio de polvo frente a ventanas de 7 + 7 días sin polvo (espesor óptico de polvo < 0,1), con pruebas de Wilcoxon y de Mann-Whitney; tendencias de Mann-Kendall y Sen del clima; comparación de MODIS con Sentinel-2.\n\nEn total, 37 llamadas a MonitorEO; 2 (image_count) fallaron porque la herramienta no acepta las variables de nieve, y el número de imágenes se tomó de la columna n_images de las series (348-366 imágenes de MODIS por año hidrológico). Ninguna de las demás trajo avisos (warnings).",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Estado: parcial. El satélite no mide la recarga. No se encontraron aforos de acequias ni de ríos (CHG, Junta de Andalucía) ni la cartografía de las acequias de careo: la relación con la recarga queda pendiente, y lo dicho sobre las acequias es una interpretación de los datos de nieve.\n\nCuencas aproximadas: trazadas con MERIT Hydro (90 m) desde desagües aproximados, no con la cartografía oficial, y solo la parte dentro del Parque Nacional; sus límites solo se han comprobado por coherencia.\n\nMODIS a 500 m mezcla nieve y suelo en cabeceras estrechas (en el Bérchules y el Alhorí, de 4 a 95 píxeles de 500 m por banda de altitud). Además (revisión del 2026-11-28), MonitorEO 0.3.96 muestreaba MODIS a 500 m en una malla UTM y no en su malla sinusoidal nativa, así que en las zonas pequeñas (bandas de altitud, albedo por encima de 2.500 m en el Bérchules y el Alhorí) cada valor mezcla píxeles vecinos. Las tendencias de los días con nieve por cuenca no parecen depender de ello: se repiten con Aqua y por encima de 2.500 m, y los de Sentinel-2 (20 m) siguen a los de MODIS entre años. Sentinel-2 da deshielos 16-28 días antes. MODIS Terra y Aqua están al final de su vida: la continuidad pasa por VIIRS y Sentinel-2 y 3.\n\nAlbedo: el ALBEDO de MonitorEO (MCD43A3) con su filtro de nubes deja casi solo píxeles sin nieve (valores de 0,11-0,13 en primavera) y no sirve para el albedo de la nieve. Se usó el albedo de la nieve de MOD10A1, que es del píxel de 500 m (con píxeles parcialmente nevados) y falta con nubes, justo cuando entra el polvo.\n\nPolvo: el aerosol de MAIAC es de toda la columna, no distingue polvo de humo y quita los píxeles con nieve. El de polvo de CAMS es un modelo de unos 44 km y solo desde 2021. Los episodios no se han contrastado con los avisos de AEMET ni con las listas oficiales (solo el de marzo de 2022, por la literatura). La precipitación y la temperatura de ERA5-Land son de 11 km (3 píxeles por cuenca): solo contexto.\n\nLo que haría falta: aforos de acequias y ríos (CHG, Junta), estaciones de nieve (OBSNEV, ERHIN), avisos de polvo (AEMET, MITECO, BSC) y la cartografía de las acequias de careo (UGR, IGME)."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "Las acequias de careo de Sierra Nevada son un sistema antiguo de recarga artificial de los acuíferos de las cabeceras, comparado con la recarga natural en una cuenca de alta montaña semiárida (artículo de 2022 en Science of the Total Environment), presentado, con las de los Andes peruanos, como solución basada en la naturaleza (artículo de 2022 en Water) y estudiado con la química y los isótopos del agua subterránea en la cuenca del Bérchules (Geogaceta, 2022).\n\nDi Mauro et al. (2019) estudian el papel de los episodios de polvo sahariano en la fusión de la nieve en los Alpes, y Réveillet et al. (2022), cómo el carbono negro y el polvo alteran la respuesta del manto de las montañas al cambio climático; en Sierra Nevada se ha medido el efecto del hollín, la ceniza, la arena y la calima sobre el albedo de la nieve (Atmosphere, 2022). El episodio de marzo de 2022 está documentado en la península (Chemosphere, 2025), y las intrusiones de polvo en la península tienen situaciones sinópticas típicas (Science of the Total Environment, 2020). López-Moreno et al. (2017) comparan la sensibilidad al calentamiento de los mantos de nieve de varias montañas de clima mediterráneo, y Gascoin et al. (2015) hicieron una climatología de la nieve de los Pirineos con los productos de nieve de MODIS, como aquí.\n\nArtificial recharge by means of careo channels versus natural aquifer recharge in a semi-arid, high-mountain watershed (Sierra Nevada, Spain) (2022). Science of the Total Environment. https://doi.org/10.1016/j.scitotenv.2022.153937\n\nCaracterización físico-química e isotópica del agua subterránea relacionada con acequias de careo. Cuenca del río Bérchules (Sierra Nevada, Sur de España) (2022). Geogaceta. https://doi.org/10.55407/geogaceta99830\n\nContribution of natural and anthropogenic radionuclides from saharan dust during the March 2022 event in the Iberian Peninsula (2025). Chemosphere. https://doi.org/10.1016/j.chemosphere.2025.144778\n\nDi Mauro, B., et al. (2019). Saharan dust events in the European Alps: role in snowmelt and geochemical characterization. The Cryosphere. https://doi.org/10.5194/tc-13-1147-2019\n\nGascoin, S., et al. (2015). A snow cover climatology for the Pyrenees from MODIS snow products. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-19-2337-2015\n\nImpacts of Soot, Ash, Sand, and Haze on Snow Albedo in Sierra Nevada, Spain (2022). Atmosphere. https://doi.org/10.3390/atmos13111903\n\nLópez-Moreno, J. I., et al. (2017). Different sensitivities of snowpacks to warming in Mediterranean climate mountain areas. Environmental Research Letters. https://doi.org/10.1088/1748-9326/aa70cb\n\nRéveillet, M., et al. (2022). Black carbon and dust alter the response of mountain snow cover under climate change. Nature Communications. https://doi.org/10.1038/s41467-022-32501-y\n\nSaharan dust intrusions in the Iberian Peninsula: Predominant synoptic conditions (2020). Science of the Total Environment. https://doi.org/10.1016/j.scitotenv.2020.137041\n\nThe Recharge Channels of the Sierra Nevada Range (Spain) and the Peruvian Andes as Ancient Nature-Based Solutions for the Ecological Transition (2022). Water. https://doi.org/10.3390/w14193130"
+  },
+  {
+   "title": "Fuentes y referencias del método",
+   "text": "Yamazaki, D., et al. (2019). MERIT Hydro: A High-Resolution Global Hydrography Map Based on Latest Topography Dataset. Water Resources Research. https://doi.org/10.1029/2019WR024873\n\nHamed, K. H., & Rao, A. R. (1998), el test de Mann-Kendall corregido por la autocorrelación: https://doi.org/10.1016/S0022-1694(97)00125-X ; Sen, P. K. (1968), la pendiente: https://doi.org/10.1080/01621459.1968.10480934\n\nDatos y cálculo: MODIS MOD10A1 y MYD10A1 (NSIDC), MCD19A2 (MAIAC), MCD43A3 y MOD16A2 (NASA), Copernicus Sentinel-2 (2017-2025), Copernicus DEM GLO-30, ERA5-Land y CAMS (Copernicus Climate Change Service y Copernicus Atmosphere Monitoring Service), TerraClimate y MERIT Hydro, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Parque Nacional de Sierra Nevada",
+  "full_name": "Cabeceras del Poqueira, el Trevélez, el Bérchules y el Alhorí (su parte dentro del Parque Nacional de Sierra Nevada, España), con la Sierra de Guadarrama como contraste",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389011,
+  "area_km2": 858.8
+ },
+ "variables": [
+  {
+   "variable": "SCD",
+   "sensor": "MODIS",
+   "name": "Snow cover days",
+   "unit": "days"
+  },
+  {
+   "variable": "SCF",
+   "sensor": "MODIS",
+   "name": "Snow cover frequency",
+   "unit": "%"
+  },
+  {
+   "variable": "SMOD",
+   "sensor": "MODIS",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "TMEAN",
+   "sensor": "ERA5-Land",
+   "name": "Mean air temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "PRECIP",
+   "sensor": "ERA5-Land",
+   "name": "Precipitation",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "ECMWF/CAMS/NRT dust_aerosol_optical_depth_at_550nm_surface",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": ""
+  },
+  {
+   "variable": "MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile",
+   "sensor": "",
+   "name": "Earth Engine image collection",
+   "unit": ""
+  }
+ ],
+ "analyses": [
+  {
+   "id": "series",
+   "name": "Time series"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "gradients",
+   "name": "Gradients"
+  },
+  {
+   "id": "map",
+   "name": "Map"
+  }
+ ],
+ "periods": [
+  [
+   "2000-09-01",
+   "2025-08-31"
+  ],
+  [
+   "2001-01-01",
+   "2025-08-31"
+  ],
+  [
+   "2001-03-01",
+   "2025-06-30"
+  ],
+  [
+   "2002-09-01",
+   "2025-08-31"
+  ],
+  [
+   "2016-06-22",
+   "2025-08-31"
+  ]
+ ],
+ "years": [
+  2000,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "nieve",
+  "días de nieve",
+  "SCD",
+  "SCF",
+  "deshielo",
+  "SMOD",
+  "albedo de la nieve",
+  "polvo sahariano",
+  "aerosoles",
+  "CAMS",
+  "acequias de careo",
+  "recarga",
+  "Poqueira",
+  "Trevélez",
+  "Bérchules",
+  "Alhorí",
+  "Sierra Nevada",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Días con nieve de cada año hidrológico en las cuatro cabeceras (MODIS Terra, 2000-01 a 2024-25)",
+   "caption": "Días con nieve de septiembre a agosto (con el año de septiembre) en la parte de cada cuenca dentro del Parque Nacional, a 500 m. Media de 99,3 días en el Poqueira, 111,5 en Trevélez, 68,5 en el Bérchules y 73,4 en el Alhorí.",
+   "tool": "time_series",
+   "csv": "data/SCD_Modis_annual_days_2000-09-01_2025-08-31.csv",
+   "png": "files/SCD_Modis_annual_days_2000-09-01_2025-08-31.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "days",
+     "season": [
+      "09-01",
+      "08-31"
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCD\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"annual\", metric=\"days\", season=[\"09-01\", \"08-31\"])"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "bars": true,
+   "references": [
+    4,
+    5,
+    7,
+    8,
+    10,
+    16,
+    18,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    }
+   ],
+   "sen": [
+    {
+     "region": "Alhori",
+     "trend": "r2",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "period": "1 Sep 2000 - 31 Aug 2025",
+     "origin": 2000,
+     "from": 2000,
+     "to": 2024,
+     "slope": -1.6973507931159943,
+     "intercept": 92.55766127613182,
+     "p_value": 0.005069309556701599,
+     "significant": true
+    },
+    {
+     "region": "Berchules",
+     "trend": "r2",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "period": "1 Sep 2000 - 31 Aug 2025",
+     "origin": 2000,
+     "from": 2000,
+     "to": 2024,
+     "slope": -2.329581682182301,
+     "intercept": 95.16764612493188,
+     "p_value": 2.575215819348641e-05,
+     "significant": true
+    },
+    {
+     "region": "Poqueira",
+     "trend": "r2",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "period": "1 Sep 2000 - 31 Aug 2025",
+     "origin": 2000,
+     "from": 2000,
+     "to": 2024,
+     "slope": -2.117704730887925,
+     "intercept": 125.5632599902286,
+     "p_value": 0.005853334690644354,
+     "significant": true
+    },
+    {
+     "region": "Trevelez",
+     "trend": "r2",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "period": "1 Sep 2000 - 31 Aug 2025",
+     "origin": 2000,
+     "from": 2000,
+     "to": 2024,
+     "slope": -2.022309948440836,
+     "intercept": 131.98867835088475,
+     "p_value": 0.0032533621459134325,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de los días con nieve en cada cabecera (MODIS Terra, 2000-01 a 2024-25)",
+   "caption": "Mann-Kendall con la corrección de Hamed y Rao y pendiente de Sen: −2,12 días al año en el Poqueira (p = 0,006), −2,02 en Trevélez (p = 0,003), −2,33 en el Bérchules (p < 0,001) y −1,70 en el Alhorí (p = 0,005). Si fuera lineal, entre 41 y 56 días menos en 24 años. En proporción a su media, el Bérchules y el Alhorí son los que más pierden (3,4 % y 2,3 % al año).",
+   "tool": "trend_table",
+   "csv": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "days",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCD\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"annual\", metric=\"days\", season=[\"09-01\", \"08-31\"], test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "slope_unit": "days/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de los días con nieve por encima de 2.500 m (MODIS Terra)",
+   "caption": "La misma tendencia solo con los píxeles por encima de 2.500 m: de −1,93 (Alhorí) a −3,14 (Bérchules) días al año, todas significativas.",
+   "tool": "trend_table",
+   "csv": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-2.csv",
+   "png": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-2.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "days",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCD\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"annual\", metric=\"days\", season=[\"09-01\", \"08-31\"], test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}])"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "slope_unit": "days/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de los días con nieve con el otro satélite, Aqua (MYD10A1, 2002-03 a 2024-25)",
+   "caption": "Control con MODIS Aqua: de −1,79 (Alhorí) a −3,05 (Bérchules) días al año, todas significativas. Confirma la pérdida de días con nieve de Terra.",
+   "tool": "trend_table",
+   "csv": "data/trend_SCD_Modis_annual_2002-09-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_SCD_Modis_annual_2002-09-01_2025-08-31_hamed-rao.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "collection": "MODIS/061/MYD10A1",
+     "start": "2002-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "days",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCD\", sensor=\"Modis\", collection=\"MODIS/061/MYD10A1\", start=\"2002-09-01\", end=\"2025-08-31\", step=\"annual\", metric=\"days\", season=[\"09-01\", \"08-31\"], test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "slope_unit": "days/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de la frecuencia de nieve de cada mes (MODIS Terra, 2001-2025)",
+   "caption": "En color, las tendencias significativas. La frecuencia de nieve baja en diciembre (las cuatro cuencas, de −1,29 a −1,74 puntos porcentuales al año), enero (las cuatro, de −1,30 a −1,69) y febrero (Bérchules, Poqueira y Trevélez, de −1,17 a −1,89), y no en marzo, abril ni mayo: la pérdida está en pleno invierno.",
+   "tool": "trend_table",
+   "csv": "data/trend_SCF_Modis_monthly_2000-09-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_SCF_Modis_monthly_2000-09-01_2025-08-31_hamed-rao.png",
+   "unit": "%",
+   "step": "monthly",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCF",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "monthly",
+     "metric": "mean",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCF\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"monthly\", metric=\"mean\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Cover Frequency (SCF) [%]",
+   "slope_unit": "%/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCF",
+     "title": "SCF: snow cover frequency",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scf-snow-cover-frequency",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scf-frecuencia-de-nieve"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "zones",
+   "title": "Días con nieve por franjas de altitud en cada cabecera (MODIS Terra, 2000-2025)",
+   "caption": "Días con nieve medios de cada franja: de 13-25 por debajo de 2.000 m a 196-198 por encima de 3.000 m. En el Bérchules y el Alhorí algunas franjas tienen muy pocos píxeles de 500 m, que además mezclan píxeles vecinos (malla UTM en MonitorEO 0.3.96).",
+   "tool": "region_stats",
+   "csv": "data/zones_SCD_Modis_days_2000-09-01_2025-08-31.csv",
+   "png": "files/zones_SCD_Modis_days_2000-09-01_2025-08-31.png",
+   "unit": "days",
+   "step": null,
+   "call": {
+    "tool": "region_stats",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "metric": "days",
+     "temporal": "annual",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "zones": {
+      "variable": "ELEVATION",
+      "sensor": "Copernicus",
+      "breaks": [
+       2000,
+       2500,
+       3000
+      ]
+     }
+    },
+    "python": "mo.region_stats(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SCD\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", metric=\"days\", temporal=\"annual\", season=[\"09-01\", \"08-31\"], zones={\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"breaks\": [2000, 2500, 3000]})"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "stats": [
+    "mean",
+    "std",
+    "cv",
+    "min",
+    "p5",
+    "p25",
+    "p50",
+    "p75",
+    "p95",
+    "max"
+   ],
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Día del deshielo de cada año y sus anomalías (MODIS Terra, 2001-2025)",
+   "caption": "Día del año en que se va la nieve en cada cuenca; la tabla da su z. Deshielos tardíos en 2003 (Alhorí, z = 2,73), 2004, 2010 y 2018 (Trevélez, z = 2,92), y tempranos en 2021 y 2023 (Poqueira, z = −3,34).",
+   "tool": "anomalies",
+   "csv": "data/anomalies_SMOD_Modis_annual_2001-01-01_2025-08-31.csv",
+   "png": "files/anomalies_SMOD_Modis_annual_2001-01-01_2025-08-31.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "anomalies",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SMOD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "threshold": 1.5
+    },
+    "python": "mo.anomalies(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SMOD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", threshold=1.5)"
+   },
+   "references": [
+    2,
+    5,
+    7,
+    8,
+    16,
+    18,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    }
+   ],
+   "sen": [
+    {
+     "region": "Alhori",
+     "trend": "r8",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "period": "1 Jan 2001 - 31 Aug 2025",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2025,
+     "slope": -0.3871000758150082,
+     "intercept": 100.34328495613563,
+     "p_value": 0.22457274413515438,
+     "significant": false
+    },
+    {
+     "region": "Berchules",
+     "trend": "r8",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "period": "1 Jan 2001 - 31 Aug 2025",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2025,
+     "slope": -0.12292463522580743,
+     "intercept": 93.42036907259143,
+     "p_value": 0.7792783284771574,
+     "significant": false
+    },
+    {
+     "region": "Poqueira",
+     "trend": "r8",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "period": "1 Jan 2001 - 31 Aug 2025",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2025,
+     "slope": -0.5094404927399442,
+     "intercept": 122.31906306521766,
+     "p_value": 0.17554880693397557,
+     "significant": false
+    },
+    {
+     "region": "Trevelez",
+     "trend": "r8",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "period": "1 Jan 2001 - 31 Aug 2025",
+     "origin": 2001,
+     "from": 2001,
+     "to": 2025,
+     "slope": -0.2673127702406668,
+     "intercept": 124.03371604182692,
+     "p_value": 0.5131510335318282,
+     "significant": false
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día del deshielo en cada cabecera (MODIS Terra, 2001-2025)",
+   "caption": "Ninguna tendencia es significativa: de −0,12 días al año en el Bérchules (p = 0,78) a −0,51 en el Poqueira (p = 0,18). Tampoco por encima de 2.500 m ni con Aqua.",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "SMOD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"SMOD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    2,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    16,
+    18,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Temperatura media de marzo a junio en cada cabecera (ERA5-Land, 2001-2025)",
+   "caption": "Sube de 0,053 a 0,069 °C al año (p = 0,037 en el Alhorí; de 0,05 a 0,065 en las demás; Mann-Kendall fuera de MonitorEO). Cada desviación típica de más va con un deshielo 8,9 días antes en Trevélez (p = 0,0007) y 6,8 en el Poqueira (p = 0,03). Píxel de 11 km: solo contexto.",
+   "tool": "time_series",
+   "csv": "data/TMEAN_ERA5-Land_annual_mean_2001-03-01_2025-06-30.csv",
+   "png": "files/TMEAN_ERA5-Land_annual_mean_2001-03-01_2025-06-30.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "start": "2001-03-01",
+     "end": "2025-06-30",
+     "step": "annual",
+     "season": [
+      "03-01",
+      "06-30"
+     ],
+     "metric": "mean"
+    },
+    "python": "mo.time_series(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"TMEAN\", sensor=\"ERA5-Land\", start=\"2001-03-01\", end=\"2025-06-30\", step=\"annual\", season=[\"03-01\", \"06-30\"], metric=\"mean\")"
+   },
+   "references": [
+    5,
+    14,
+    15,
+    16,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "TMEAN",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Precipitación de cada año hidrológico en cada cabecera (ERA5-Land, 2000-01 a 2024-25)",
+   "caption": "Sin tendencia (p ≥ 0,9), con 620-664 mm de media. Píxel de 11 km: solo contexto.",
+   "tool": "time_series",
+   "csv": "data/PRECIP_ERA5-Land_annual_sum_2000-09-01_2025-08-31.csv",
+   "png": "files/PRECIP_ERA5-Land_annual_sum_2000-09-01_2025-08-31.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "metric": "sum"
+    },
+    "python": "mo.time_series(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, variable=\"PRECIP\", sensor=\"ERA5-Land\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"annual\", season=[\"09-01\", \"08-31\"], metric=\"sum\")"
+   },
+   "references": [
+    5,
+    14,
+    15,
+    16,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "PRECIP",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Polvo sahariano sobre el parque cada día de febrero a junio (espesor óptico de polvo de CAMS)",
+   "caption": "Espesor óptico de polvo a 550 nm del modelo CAMS (unos 44 km). Solo hay datos desde finales de junio de 2021: cuatro primaveras (2022-2025), con 9, 2, 10 y 2 días de 0,3 o más y máximos de 0,66 el 15 de marzo de 2022 y el 7 de abril de 2024.",
+   "tool": "time_series",
+   "csv": "data/NRT_dust_aerosol_optical_depth_at_550nm_surface_daily_mean_2016-06-22_2025-08-31.csv",
+   "png": "files/NRT_dust_aerosol_optical_depth_at_550nm_surface_daily_mean_2016-06-22_2025-08-31.png",
+   "unit": "",
+   "step": "daily",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "collection": "ECMWF/CAMS/NRT",
+     "band": "dust_aerosol_optical_depth_at_550nm_surface",
+     "unit": "1",
+     "start": "2016-06-22",
+     "end": "2025-08-31",
+     "step": "daily",
+     "season": [
+      "02-01",
+      "06-30"
+     ],
+     "metric": "mean",
+     "scale": 5000
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": 389011}, collection=\"ECMWF/CAMS/NRT\", band=\"dust_aerosol_optical_depth_at_550nm_surface\", unit=\"1\", start=\"2016-06-22\", end=\"2025-08-31\", step=\"daily\", season=[\"02-01\", \"06-30\"], metric=\"mean\", scale=5000)"
+   },
+   "references": [
+    1,
+    5,
+    13,
+    16,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "figure",
+   "title": "Polvo sahariano, nieve y albedo de la nieve en la primavera de 2022",
+   "caption": "Arriba, el espesor óptico de polvo de CAMS (la línea, 0,3); en medio, la frecuencia de nieve por encima de 2.500 m de cada cuenca; abajo, el albedo de la nieve de MOD10A1. Tras el episodio de mediados de marzo de 2022 el albedo subió (de 0,60 a 0,85 en el Alhorí) porque nevó encima del polvo.",
+   "tool": null,
+   "image": "files/polvo_nieve_2022.png",
+   "file": "files/polvo_nieve_2022.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Nieve y albedo de la nieve antes y después de cada episodio de polvo (2022-2025)",
+   "caption": "Una fila por episodio (días seguidos con espesor óptico de polvo de 0,3 o más) y cuenca: su pico, la frecuencia de nieve y el albedo de la nieve medios de los 7 días antes y después, y los días con dato. De media, el albedo bajó 0,032 (mediana −0,055; Wilcoxon p = 0,14), y en ventanas sin polvo 0,023: la diferencia no es significativa (Mann-Whitney p = 0,51). El 6-8 de abril de 2024 el albedo cayó en las cuatro cuencas a la vez que la cubierta de nieve.",
+   "tool": null,
+   "csv": "data/episodios_polvo.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del albedo de la nieve de marzo a junio por encima de 2.500 m (MOD10A1, 2001-2025)",
+   "caption": "Mediana del albedo de la nieve de cada primavera: sin tendencia significativa en ninguna cuenca. Por meses, solo junio en el Alhorí (+0,0023 al año, p = 0,03).",
+   "tool": "trend_table",
+   "csv": "data/trend_MOD10A1_Snow_Albedo_Daily_Tile_annual_2001-03-01_2025-06-30_hamed-rao.csv",
+   "png": "files/trend_MOD10A1_Snow_Albedo_Daily_Tile_annual_2001-03-01_2025-06-30_hamed-rao.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "cuencas.gpkg",
+      "name_field": "cuenca",
+      "within": {
+       "wdpa_id": 389011
+      }
+     },
+     "start": "2001-03-01",
+     "end": "2025-06-30",
+     "step": "annual",
+     "season": [
+      "03-01",
+      "06-30"
+     ],
+     "metric": "median",
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 2500
+      }
+     ],
+     "collection": "MODIS/061/MOD10A1",
+     "band": "Snow_Albedo_Daily_Tile",
+     "band_scale": 0.01,
+     "unit": "1"
+    },
+    "python": "mo.trend_table(region={\"file\": \"cuencas.gpkg\", \"name_field\": \"cuenca\", \"within\": {\"wdpa_id\": 389011}}, start=\"2001-03-01\", end=\"2025-06-30\", step=\"annual\", season=[\"03-01\", \"06-30\"], metric=\"median\", test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 2500}], collection=\"MODIS/061/MOD10A1\", band=\"Snow_Albedo_Daily_Tile\", band_scale=0.01, unit=\"1\")"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    12,
+    16,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "Earth Engine data by its ID",
+     "title": "Earth Engine data by its ID",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#earth-engine-data-by-its-id",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#datos-de-earth-engine-por-su-id"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Tabla anual de cada cabecera (2001-2025)",
+   "caption": "Por año del deshielo y cuenca: el día del deshielo, los días con nieve, la precipitación, la temperatura de marzo a junio, el aerosol de febrero a junio de MAIAC y de CAMS (total y de polvo) y sus días por encima de los umbrales. Es la tabla de las regresiones del deshielo.",
+   "tool": null,
+   "csv": "data/tabla_anual_cuencas.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Contraste en Guadarrama: tendencia de los días con nieve por encima de 1.800 m (MODIS Terra)",
+   "caption": "−2,59 días al año (p < 0,001): pierde nieve al mismo ritmo que las cabeceras de Sierra Nevada.",
+   "tool": "trend_table",
+   "csv": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-3.csv",
+   "png": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-3.png",
+   "unit": "days",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "variable": "SCD",
+     "sensor": "Modis",
+     "start": "2000-09-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "days",
+     "season": [
+      "09-01",
+      "08-31"
+     ],
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555546231}, variable=\"SCD\", sensor=\"Modis\", start=\"2000-09-01\", end=\"2025-08-31\", step=\"annual\", metric=\"days\", season=[\"09-01\", \"08-31\"], test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}])"
+   },
+   "ylabel": "Snow Cover Days (SCD) [days]",
+   "slope_unit": "days/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SCD",
+     "title": "SCD: snow cover days",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#scd-snow-cover-days",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#scd-días-de-nieve"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Contraste en Guadarrama: tendencia del día del deshielo por encima de 1.800 m (MODIS Terra)",
+   "caption": "+0,31 días al año (p = 0,67): sin cambio en el deshielo, como en Sierra Nevada.",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao-2.csv",
+   "png": "files/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao-2.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "variable": "SMOD",
+     "sensor": "Modis",
+     "start": "2001-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1800
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 555546231}, variable=\"SMOD\", sensor=\"Modis\", start=\"2001-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1800}])"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    16,
+    18,
+    19,
+    20,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "data/SCD_Modis_annual_days_2000-09-01_2025-08-31.csv",
+   "title": "Table (CSV): Días con nieve de cada año hidrológico en las cuatro cabeceras (MODIS Terra, 2000-01 a 2024-25)",
+   "type": "CSV",
+   "bytes": 8488
+  },
+  {
+   "path": "files/SCD_Modis_annual_days_2000-09-01_2025-08-31.png",
+   "title": "Chart (PNG): Días con nieve de cada año hidrológico en las cuatro cabeceras (MODIS Terra, 2000-01 a 2024-25)",
+   "type": "PNG",
+   "bytes": 58233
+  },
+  {
+   "path": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia de los días con nieve en cada cabecera (MODIS Terra, 2000-01 a 2024-25)",
+   "type": "CSV",
+   "bytes": 934
+  },
+  {
+   "path": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia de los días con nieve en cada cabecera (MODIS Terra, 2000-01 a 2024-25)",
+   "type": "PNG",
+   "bytes": 64087
+  },
+  {
+   "path": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-2.csv",
+   "title": "Table (CSV): Tendencia de los días con nieve por encima de 2.500 m (MODIS Terra)",
+   "type": "CSV",
+   "bytes": 942
+  },
+  {
+   "path": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-2.png",
+   "title": "Chart (PNG): Tendencia de los días con nieve por encima de 2.500 m (MODIS Terra)",
+   "type": "PNG",
+   "bytes": 58237
+  },
+  {
+   "path": "data/trend_SCD_Modis_annual_2002-09-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia de los días con nieve con el otro satélite, Aqua (MYD10A1, 2002-03 a 2024-25)",
+   "type": "CSV",
+   "bytes": 958
+  },
+  {
+   "path": "files/trend_SCD_Modis_annual_2002-09-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia de los días con nieve con el otro satélite, Aqua (MYD10A1, 2002-03 a 2024-25)",
+   "type": "PNG",
+   "bytes": 63764
+  },
+  {
+   "path": "data/trend_SCF_Modis_monthly_2000-09-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia de la frecuencia de nieve de cada mes (MODIS Terra, 2001-2025)",
+   "type": "CSV",
+   "bytes": 9070
+  },
+  {
+   "path": "files/trend_SCF_Modis_monthly_2000-09-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia de la frecuencia de nieve de cada mes (MODIS Terra, 2001-2025)",
+   "type": "PNG",
+   "bytes": 249438
+  },
+  {
+   "path": "data/zones_SCD_Modis_days_2000-09-01_2025-08-31.csv",
+   "title": "Table (CSV): Días con nieve por franjas de altitud en cada cabecera (MODIS Terra, 2000-2025)",
+   "type": "CSV",
+   "bytes": 3858
+  },
+  {
+   "path": "files/zones_SCD_Modis_days_2000-09-01_2025-08-31.png",
+   "title": "Chart (PNG): Días con nieve por franjas de altitud en cada cabecera (MODIS Terra, 2000-2025)",
+   "type": "PNG",
+   "bytes": 118961
+  },
+  {
+   "path": "data/anomalies_SMOD_Modis_annual_2001-01-01_2025-08-31.csv",
+   "title": "Table (CSV): Día del deshielo de cada año y sus anomalías (MODIS Terra, 2001-2025)",
+   "type": "CSV",
+   "bytes": 16675
+  },
+  {
+   "path": "files/anomalies_SMOD_Modis_annual_2001-01-01_2025-08-31.png",
+   "title": "Chart (PNG): Día del deshielo de cada año y sus anomalías (MODIS Terra, 2001-2025)",
+   "type": "PNG",
+   "bytes": 59398
+  },
+  {
+   "path": "data/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del día del deshielo en cada cabecera (MODIS Terra, 2001-2025)",
+   "type": "CSV",
+   "bytes": 945
+  },
+  {
+   "path": "files/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del día del deshielo en cada cabecera (MODIS Terra, 2001-2025)",
+   "type": "PNG",
+   "bytes": 57142
+  },
+  {
+   "path": "data/TMEAN_ERA5-Land_annual_mean_2001-03-01_2025-06-30.csv",
+   "title": "Table (CSV): Temperatura media de marzo a junio en cada cabecera (ERA5-Land, 2001-2025)",
+   "type": "CSV",
+   "bytes": 8986
+  },
+  {
+   "path": "files/TMEAN_ERA5-Land_annual_mean_2001-03-01_2025-06-30.png",
+   "title": "Chart (PNG): Temperatura media de marzo a junio en cada cabecera (ERA5-Land, 2001-2025)",
+   "type": "PNG",
+   "bytes": 170503
+  },
+  {
+   "path": "data/PRECIP_ERA5-Land_annual_sum_2000-09-01_2025-08-31.csv",
+   "title": "Table (CSV): Precipitación de cada año hidrológico en cada cabecera (ERA5-Land, 2000-01 a 2024-25)",
+   "type": "CSV",
+   "bytes": 8855
+  },
+  {
+   "path": "files/PRECIP_ERA5-Land_annual_sum_2000-09-01_2025-08-31.png",
+   "title": "Chart (PNG): Precipitación de cada año hidrológico en cada cabecera (ERA5-Land, 2000-01 a 2024-25)",
+   "type": "PNG",
+   "bytes": 152423
+  },
+  {
+   "path": "data/NRT_dust_aerosol_optical_depth_at_550nm_surface_daily_mean_2016-06-22_2025-08-31.csv",
+   "title": "Table (CSV): Polvo sahariano sobre el parque cada día de febrero a junio (espesor óptico de polvo de CAMS)",
+   "type": "CSV",
+   "bytes": 83874
+  },
+  {
+   "path": "files/NRT_dust_aerosol_optical_depth_at_550nm_surface_daily_mean_2016-06-22_2025-08-31.png",
+   "title": "Chart (PNG): Polvo sahariano sobre el parque cada día de febrero a junio (espesor óptico de polvo de CAMS)",
+   "type": "PNG",
+   "bytes": 111605
+  },
+  {
+   "path": "files/polvo_nieve_2022.png",
+   "title": "Figure (PNG): Polvo sahariano, nieve y albedo de la nieve en la primavera de 2022",
+   "type": "PNG",
+   "bytes": 154255
+  },
+  {
+   "path": "data/episodios_polvo.csv",
+   "title": "Table (CSV): Nieve y albedo de la nieve antes y después de cada episodio de polvo (2022-2025)",
+   "type": "CSV",
+   "bytes": 2724
+  },
+  {
+   "path": "data/trend_MOD10A1_Snow_Albedo_Daily_Tile_annual_2001-03-01_2025-06-30_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del albedo de la nieve de marzo a junio por encima de 2.500 m (MOD10A1, 2001-2025)",
+   "type": "CSV",
+   "bytes": 1119
+  },
+  {
+   "path": "files/trend_MOD10A1_Snow_Albedo_Daily_Tile_annual_2001-03-01_2025-06-30_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del albedo de la nieve de marzo a junio por encima de 2.500 m (MOD10A1, 2001-2025)",
+   "type": "PNG",
+   "bytes": 56836
+  },
+  {
+   "path": "data/tabla_anual_cuencas.csv",
+   "title": "Table (CSV): Tabla anual de cada cabecera (2001-2025)",
+   "type": "CSV",
+   "bytes": 6758
+  },
+  {
+   "path": "data/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-3.csv",
+   "title": "Table (CSV): Contraste en Guadarrama: tendencia de los días con nieve por encima de 1.800 m (MODIS Terra)",
+   "type": "CSV",
+   "bytes": 383
+  },
+  {
+   "path": "files/trend_SCD_Modis_annual_2000-09-01_2025-08-31_hamed-rao-3.png",
+   "title": "Chart (PNG): Contraste en Guadarrama: tendencia de los días con nieve por encima de 1.800 m (MODIS Terra)",
+   "type": "PNG",
+   "bytes": 39331
+  },
+  {
+   "path": "data/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao-2.csv",
+   "title": "Table (CSV): Contraste en Guadarrama: tendencia del día del deshielo por encima de 1.800 m (MODIS Terra)",
+   "type": "CSV",
+   "bytes": 350
+  },
+  {
+   "path": "files/trend_SMOD_Modis_annual_2001-01-01_2025-08-31_hamed-rao-2.png",
+   "title": "Chart (PNG): Contraste en Guadarrama: tendencia del día del deshielo por encima de 1.800 m (MODIS Terra)",
+   "type": "PNG",
+   "bytes": 38288
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Benedetti, A., and Coauthors, 2009: Aerosol analysis and forecast in the ECMWF Integrated Forecast System. Part II: Data assimilation, J. Geophys. Res., 114, D13205.",
+   "doi": "10.1029/2008JD011115",
+   "url": "https://doi.org/10.1029/2008JD011115"
+  },
+  {
+   "citation": "Dietz, A. J., Wohner, C., & Kuenzer, C. (2012). European snow cover characteristics between 2000 and 2011 derived from improved MODIS daily snow cover products. Remote Sensing, 4(8), 2432–2454.",
+   "doi": "10.3390/rs4082432",
+   "url": "https://doi.org/10.3390/rs4082432"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Gascoin, S., Hagolle, O., Huc, M., Jarlan, L., Dejoux, J.-F., Szczypta, C., Marti, R., & Sánchez, R. (2015). A snow cover climatology for the Pyrenees from MODIS snow products. Hydrology and Earth System Sciences, 19(5), 2337–2351.",
+   "doi": "10.5194/hess-19-2337-2015",
+   "url": "https://doi.org/10.5194/hess-19-2337-2015"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Aqua Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MYD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MYD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., & Riggs, G. A. (2021). MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 61 [Data set]. NASA National Snow and Ice Data Center Distributed Active Archive Center.",
+   "doi": "10.5067/MODIS/MOD10A1.061",
+   "url": "https://doi.org/10.5067/MODIS/MOD10A1.061"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Hamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196.",
+   "doi": "10.1016/S0022-1694(97)00125-X",
+   "url": "https://doi.org/10.1016/S0022-1694(97)00125-X"
+  },
+  {
+   "citation": "Hammond, J. C., Saavedra, F. A., & Kampf, S. K. (2018). Global snow zone maps and trends in snow persistence 2001–2016. International Journal of Climatology, 38(12), 4369–4383.",
+   "doi": "10.1002/joc.5674",
+   "url": "https://doi.org/10.1002/joc.5674"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Morcrette, and Coauthors, 2009: Aerosol analysis and forecast in the ECMWF Integrated Forecast System. Part I: Forward modelling, J. Geophys. Res., 114, D06206.",
+   "doi": "10.1029/2008JD011235",
+   "url": "https://doi.org/10.1029/2008JD011235"
+  },
+  {
+   "citation": "Muñoz Sabater, J. (2019). ERA5-Land monthly averaged data from 1950 to present [Data set]. Copernicus Climate Change Service (C3S) Climate Data Store (CDS).",
+   "doi": "10.24381/cds.68d2bb30",
+   "url": "https://doi.org/10.24381/cds.68d2bb30"
+  },
+  {
+   "citation": "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., Boussetta, S., Choulga, M., Harrigan, S., Hersbach, H., Martens, B., Miralles, D. G., Piles, M., Rodríguez-Fernández, N. J., Zsoter, E., Buontempo, C., & Thépaut, J.-N. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, 13(9), 4349–4383.",
+   "doi": "10.5194/essd-13-4349-2021",
+   "url": "https://doi.org/10.5194/essd-13-4349-2021"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pearson, K. (1896). Mathematical contributions to the theory of evolution.—III. Regression, heredity, and panmixia. Philosophical Transactions of the Royal Society of London. Series A, 187, 253–318.",
+   "doi": "10.1098/rsta.1896.0007",
+   "url": "https://doi.org/10.1098/rsta.1896.0007"
+  },
+  {
+   "citation": "Riggs, G. A., Hall, D. K., & Román, M. O. (2017). Overview of NASA's MODIS and Visible Infrared Imaging Radiometer Suite (VIIRS) snow-cover Earth System Data Records. Earth System Science Data, 9(2), 765–777.",
+   "doi": "10.5194/essd-9-765-2017",
+   "url": "https://doi.org/10.5194/essd-9-765-2017"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Wu, Q. (2020). geemap: A Python package for interactive mapping with Google Earth Engine. Journal of Open Source Software, 5(51), 2305.",
+   "doi": "10.21105/joss.02305",
+   "url": "https://doi.org/10.21105/joss.02305"
+  }
+ ],
+ "credits": [
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Contains modified Copernicus Climate Change Service information 2001-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains",
+  "Contains modified Copernicus Climate Change Service information 2000-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains",
+  "Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time (ECMWF/CAMS/NRT): terms of use in https://developers.google.com/earth-engine/datasets/catalog/ECMWF_CAMS_NRT#terms-of-use"
+ ]
+}

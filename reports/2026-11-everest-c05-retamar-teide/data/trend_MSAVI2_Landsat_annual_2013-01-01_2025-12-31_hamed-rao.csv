@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+retamar,all,year,13,-0.5897435897435898,-2.8064088299981904,0.005009708672240658,True,-0.0011905007195447213,0.08131060631669847,2013,2025,1.0,,MSAVI2,Landsat,annual,mean,mean,hamed-rao,1,year-1,30.0

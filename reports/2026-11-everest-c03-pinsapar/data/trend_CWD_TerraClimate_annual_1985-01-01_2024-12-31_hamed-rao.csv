@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Sierra de las Nieves,all,year,40,0.2564102564102564,2.330206912141852,0.01979521783268402,True,2.7338597619030027,716.7904902445821,1985,2024,1.0,,CWD,TerraClimate,annual,sum,mean,hamed-rao,mm,mm year-1,4638.0

@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "title": "Results of MonitorEO-OBSNEV",
- "updated": "2026-11-28T00:08:49",
+ "updated": "2026-11-28T20:11:19",
  "software": {
-  "monitoreo": "0.3.92"
+  "monitoreo": "0.3.101"
  },
  "about": {
   "name": "MonitorEO-OBSNEV",
@@ -39,6 +39,885 @@
   "profile": "Seasonal profile"
  },
  "reports": [
+  {
+   "id": "2026-11-everest-c17-nieve-polvo-careo",
+   "title": "¿Cómo han cambiado desde 2000 la nieve y el deshielo en las cabeceras de las acequias de careo de Sierra Nevada, y los adelanta el polvo sahariano?",
+   "question": null,
+   "summary": "Resultados principales (caso parcial: no se ha medido la recarga). Hay cada vez menos días con nieve, pero la nieve de primavera se va más o menos en las mismas fechas. Desde el año hidrológico 2000-01 hasta el 2024-25, las cabeceras del Poqueira, el Trevélez, el Bérchules y el Alhorí pierden de 1,7 a 2,3 días de nieve al año (MODIS Terra; todas significativas, y lo confirman el satélite Aqua y la parte por encima de 2.500 m): si la tendencia fuera lineal, entre 41 y 56 días menos en 24 años, sobre una media de 69 a 112 días. La pérdida está en pleno invierno (diciembre, enero y febrero), no en primavera, y el día del deshielo no tiene tendencia significativa en ninguna cuenca. El deshielo de cada año se asocia sobre todo con la temperatura de marzo a junio, que sube de 0,05 a 0,07 °C al año. No se ha podido demostrar que el polvo sahariano adelante el deshielo ni que baje el albedo de la nieve más que en las semanas sin polvo, aunque la prueba es débil (solo cuatro primaveras con datos de polvo) y no significa que el polvo no influya. Guadarrama muestra el mismo patrón. Medidas propuestas para los gestores (una interpretación de los datos de nieve, no una medida de recarga, que hay que contrastar con aforos): (1) si el agua de la nieve llega cada vez más en invierno y en pulsos, las acequias que solo se abren en primavera captarán una parte menor: conviene estudiar su gestión invernal (abrirlas en los episodios de fusión de invierno) en las cuatro cabeceras; (2) con los datos de satélite, la prioridad de restauración serían el Bérchules y el Alhorí, las cabeceras más bajas, con menos nieve (69 y 73 días de media) y que más pierden en proporción (3,4 % y 2,3 % de su media al año, frente al 2,1 % del Poqueira y el 1,8 % de Trevélez); y (3) conseguir aforos de acequias y ríos y la cartografía de las acequias para medir la recarga.",
+   "region": {
+    "name": "Parque Nacional de Sierra Nevada",
+    "full_name": "Cabeceras del Poqueira, el Trevélez, el Bérchules y el Alhorí (su parte dentro del Parque Nacional de Sierra Nevada, España), con la Sierra de Guadarrama como contraste",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 858.8
+   },
+   "variables": [
+    {
+     "variable": "SCD",
+     "sensor": "MODIS",
+     "name": "Snow cover days",
+     "unit": "days"
+    },
+    {
+     "variable": "SCF",
+     "sensor": "MODIS",
+     "name": "Snow cover frequency",
+     "unit": "%"
+    },
+    {
+     "variable": "SMOD",
+     "sensor": "MODIS",
+     "name": "Snow melt-out day",
+     "unit": "day of year"
+    },
+    {
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "name": "Mean air temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "name": "Precipitation",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "ECMWF/CAMS/NRT dust_aerosol_optical_depth_at_550nm_surface",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": ""
+    },
+    {
+     "variable": "MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile",
+     "sensor": "",
+     "name": "Earth Engine image collection",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "gradients",
+     "name": "Gradients"
+    },
+    {
+     "id": "map",
+     "name": "Map"
+    }
+   ],
+   "periods": [
+    [
+     "2000-09-01",
+     "2025-08-31"
+    ],
+    [
+     "2001-01-01",
+     "2025-08-31"
+    ],
+    [
+     "2001-03-01",
+     "2025-06-30"
+    ],
+    [
+     "2002-09-01",
+     "2025-08-31"
+    ],
+    [
+     "2016-06-22",
+     "2025-08-31"
+    ]
+   ],
+   "years": [
+    2000,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "nieve",
+    "días de nieve",
+    "SCD",
+    "SCF",
+    "deshielo",
+    "SMOD",
+    "albedo de la nieve",
+    "polvo sahariano",
+    "aerosoles",
+    "CAMS",
+    "acequias de careo",
+    "recarga",
+    "Poqueira",
+    "Trevélez",
+    "Bérchules",
+    "Alhorí",
+    "Sierra Nevada",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c17-nieve-polvo-careo/report.json",
+   "thumbnail": "reports/2026-11-everest-c17-nieve-polvo-careo/thumbnail.png",
+   "maps": 0,
+   "charts": 16
+  },
+  {
+   "id": "2026-11-everest-c01-borreguiles",
+   "title": "¿Se ha adelantado el deshielo sobre los borreguiles de Sierra Nevada, y cómo responden su verdor, su humedad y su estación verde?",
+   "question": null,
+   "summary": "En 51 de los 64 borreguiles cartografiados la nieve se va antes que en los años 80: una mediana de 0,34 días antes cada año, unas dos semanas en 40 años (significativo en 9 borreguiles; en ninguno se retrasa). Los años de deshielo tardío el borreguil está más verde al final del verano (63 de 64; significativo en 34) y su estación verde es más larga, y los más altos son los más sensibles. Por ahora su verdor de verano no ha bajado desde 1985, mientras el de los pastos secos vecinos sí: la alarma está en los años de deshielo temprano, no en una pérdida ya visible. Se proponen diez borreguiles prioritarios para las acequias de careo, la restauración hidrológica y el seguimiento.",
+   "region": {
+    "name": "Parque Nacional de Sierra Nevada",
+    "full_name": "Borreguiles del Parque Nacional de Sierra Nevada (Granada y Almería, España)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 858.8
+   },
+   "variables": [
+    {
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "name": "Snow melt-out day",
+     "unit": "day of year"
+    },
+    {
+     "variable": "SMOD",
+     "sensor": "Sentinel-2",
+     "name": "Snow melt-out day",
+     "unit": "day of year"
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "WAVI",
+     "sensor": "Sentinel-2",
+     "name": "Water Adjusted Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "name": "Mean air temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "TMAX",
+     "sensor": "ERA5-Land",
+     "name": "Maximum air temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "name": "Precipitation",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2024-12-31"
+    ],
+    [
+     "1985-01-01",
+     "2025-06-30"
+    ],
+    [
+     "1985-01-01",
+     "2025-08-31"
+    ],
+    [
+     "1985-01-01",
+     "2025-09-30"
+    ],
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-03-28",
+     "2025-11-30"
+    ],
+    [
+     "2017-03-28",
+     "2025-12-31"
+    ],
+    [
+     "2018-01-01",
+     "2025-08-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "borreguiles",
+    "pastos húmedos",
+    "deshielo",
+    "SMOD",
+    "NDVI",
+    "LSWI",
+    "WAVI",
+    "estación verde",
+    "sensibilidad",
+    "hábitat 7140",
+    "hábitat 6230",
+    "acequias de careo",
+    "pastoreo",
+    "Sierra Nevada"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c01-borreguiles/report.json",
+   "thumbnail": "reports/2026-11-everest-c01-borreguiles/thumbnail.png",
+   "maps": 0,
+   "charts": 16
+  },
+  {
+   "id": "2026-11-everest-c03-pinsapar",
+   "title": "¿Dónde pierde verdor o sufre estrés hídrico el pinsapar de la Sierra de las Nieves desde 1985, y qué rodales se mantienen estables?",
+   "question": null,
+   "summary": "El pinsapar no pierde verdor en conjunto: de 1985 a 2025 su NDVI de verano sube en todas las franjas, orientaciones y sustratos, como el quejigar de control, aunque por encima de 1.400 m sube bastante menos. En 2017-2025 (Sentinel-2, 9 veranos) solo destacan por encima del azar las umbrías de 1.000-1.400 m y los rodales más densos, con un 8-10 % de su superficie en declive o estrés; el 4,6 % del conjunto está en el nivel que daría el azar. 2023 fue el verano de más estrés hídrico relativo en 40 años, y el déficit hídrico y la temperatura máxima suben. Caso parcial: sin análisis por píxel de Landsat. Los candidatos a clara, semilla y plantación son hipótesis para revisar en el campo.",
+   "region": {
+    "name": "Sierra de las Nieves",
+    "full_name": "Pinsapar del Parque Nacional de la Sierra de las Nieves (Málaga, España)",
+    "designation": "Parque Nacional",
+    "wdpa_id": 555700945,
+    "area_km2": 229.8,
+    "bounds": [
+     -5.057575,
+     36.635732,
+     -4.917989,
+     36.749732
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "MSI",
+     "sensor": "Sentinel-2",
+     "name": "Moisture Stress Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "MSI",
+     "sensor": "Landsat",
+     "name": "Moisture Stress Index",
+     "unit": ""
+    },
+    {
+     "variable": "TCW",
+     "sensor": "Landsat",
+     "name": "Tasseled Cap wetness",
+     "unit": ""
+    },
+    {
+     "variable": "EVI",
+     "sensor": "Sentinel-2",
+     "name": "Enhanced Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "TMAX",
+     "sensor": "ERA5-Land",
+     "name": "Maximum air temperature",
+     "unit": "°C"
+    },
+    {
+     "variable": "PRECIP",
+     "sensor": "TerraClimate",
+     "name": "Precipitation",
+     "unit": "mm/month"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2024-12-31"
+    ],
+    [
+     "1985-01-01",
+     "2025-09-30"
+    ],
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2018-01-01",
+     "2021-12-31"
+    ],
+    [
+     "2018-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2023-01-01",
+     "2023-12-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "pinsapar",
+    "Abies pinsapo",
+    "quejigar",
+    "verdor",
+    "NDVI",
+    "MSI",
+    "TCW",
+    "estrés hídrico",
+    "sequía",
+    "refugios",
+    "claras",
+    "regeneración",
+    "Sierra de las Nieves"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c03-pinsapar/report.json",
+   "thumbnail": "reports/2026-11-everest-c03-pinsapar/thumbnail.png",
+   "maps": 5,
+   "charts": 8
+  },
+  {
+   "id": "2026-11-everest-c11-pinares-claras-sequia",
+   "title": "¿Resisten mejor la sequía los pinares de repoblación aclarados, y dónde hay frondosas bajo el pinar que justifiquen aclarar o enriquecer?",
+   "question": null,
+   "summary": "Resultados principales (caso parcial). No hay un mapa oficial de claras con fecha e intensidad que se pueda descargar; en su lugar se usaron los rodales de pinar que el Atlas Europeo de Perturbaciones Forestales (EFDA) marca como cortados entre 1995 y 2011 y que en 2020 seguían teniendo arbolado de más de 5 m (claras o cortas parciales): 214 ha en Sierra Nevada y 630 ha en Guadarrama, comparadas con pinar sin cortas a la misma altitud y orientación (649 y 1.859 ha). Lo más claro es que los rodales cortados recuperan su dosel: en verano tienen menos verdor (NDVI) que el pinar sin cortas, pero la diferencia se cierra de forma significativa desde 2017 (en Sierra Nevada, de unas −0,05 en 2013 a −0,02 en 2025), aunque en 2025 sigue siendo negativa en los dos parques. En las sequías de 2012 y 2017, los rodales aclarados de Sierra Nevada perdieron algo menos verdor y humedad en verano (NDVI −4,1 % frente a −5,3 % en 2012 y −3,5 % frente a −5,3 % en 2017; LSWI −1,0 % frente a −4,7 % en 2017), en el sentido que da la literatura, pero no se puede afirmar que resistan mejor: la ventaja es pequeña y se confunde con la recuperación del dosel. En Guadarrama las sequías apenas bajan el verdor de verano del pinar. Las frondosas bajo el pinar no se ven bien desde el satélite con este método, y las clases orientativas (aclarar, enriquecer, no intervenir) son una hipótesis para revisar en campo, no una recomendación. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) pedir a la Junta de Andalucía y a los gestores de Guadarrama la capa de claras con fecha e intensidad y repetir el análisis con ella; (2) cruzar las clases orientativas con parcelas de regenerado del IFN o del OBSNEV antes de decidir dónde aclarar o enriquecer; y (3) por ahora, los datos no indican que las claras de 1995-2011 hayan empeorado la respuesta a la sequía, y su dosel se sigue recuperando.",
+   "region": {
+    "name": "Sierra Nevada y Sierra de Guadarrama",
+    "full_name": "Parques Nacionales de Sierra Nevada (WDPA 389011) y de la Sierra de Guadarrama (WDPA 555546231), España; sus pinares",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389011,
+    "area_km2": 1198.4,
+    "bounds": [
+     -4.186973,
+     36.920475,
+     -2.655632,
+     41.058062
+    ]
+   },
+   "variables": [
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "MSI",
+     "sensor": "Sentinel-2",
+     "name": "Moisture Stress Index",
+     "unit": ""
+    },
+    {
+     "variable": "SPEI12",
+     "sensor": "SPEIbase",
+     "name": "SPEI of 12 months",
+     "unit": ""
+    },
+    {
+     "variable": "CANOPY_HEIGHT",
+     "sensor": "ETH",
+     "name": "Canopy height",
+     "unit": "m"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    }
+   ],
+   "periods": [
+    [
+     "2005-01-01",
+     "2024-12-31"
+    ],
+    [
+     "2007-01-01",
+     "2016-12-31"
+    ],
+    [
+     "2013-04-01",
+     "2025-12-31"
+    ],
+    [
+     "2018-06-01",
+     "2025-12-31"
+    ]
+   ],
+   "years": [
+    2005,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "pinar de repoblación",
+    "claras",
+    "aclareo",
+    "sequía",
+    "resistencia",
+    "naturalización",
+    "frondosas",
+    "BACI",
+    "EFDA",
+    "NDVI",
+    "LSWI",
+    "MSI",
+    "SPEI",
+    "Sierra Nevada",
+    "Sierra de Guadarrama",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c11-pinares-claras-sequia/report.json",
+   "thumbnail": "reports/2026-11-everest-c11-pinares-claras-sequia/thumbnail.png",
+   "maps": 2,
+   "charts": 9
+  },
+  {
+   "id": "2026-11-everest-c05-retamar-teide",
+   "title": "¿Pesa más la sequía o los herbívoros en la pérdida de verdor del retamar de cumbre del Teide, y dónde convendría vallar?",
+   "question": null,
+   "summary": "Resultados principales (caso parcial). No se ha podido comparar el retamar dentro y fuera de los vallados ni antes y después de las campañas de caza de conejo y muflón: no hay polígonos ni fechas públicos de los vallados, y los grandes son de 2023 a 2026. Sí se ha medido la sequía. En el matorral de Las Cañadas (2.000 a 2.700 m, sin lo quemado en 2023), el verdor de primavera (MSAVI2 de Landsat 8/9) baja 0,0012 al año de 2013 a 2025 (p = 0,005): de 0,083 de media en 2013-2016 a 0,067 en 2024-2025. Baja de forma significativa en 4.064 ha (47 %), sube en 120 ha (1,4 %) y no cambia de forma significativa en 4.463 ha. La sequía de 2024-2025 es la mayor caída de la serie de Sentinel-2 (2024 fue el año de mayor déficit hídrico desde 1990), y en 2026 el verdor ha vuelto a sus valores de referencia. El clima explica parte de los altibajos entre años, pero no se sabe cuánto de la tendencia: el SPEI12 de mayo también baja, y sin los dos últimos años secos la bajada deja de ser significativa. Medidas propuestas para los gestores (deducidas de estos resultados y de la literatura, sin evaluar su coste): (1) pedir al parque o al Cabildo los polígonos de los vallados con su fecha de cierre y las zonas y fechas de caza de control, para hacer la comparación dentro y fuera (el cálculo está preparado y tendrá sentido hacia 2028); (2) mientras tanto, usar el mapa de la tendencia para elegir candidatos a vallado o a refuerzo en las zonas que más pierden (borde norte, arco de las paredes de Las Cañadas y sector sur); (3) considerar las cotas bajas (2.000-2.400 m), con el verdor más estable entre años, como posibles refugios para los reforzamientos; y (4) sustituir el «Matorral» del Mapa Forestal por una cartografía de retamares.",
+   "region": {
+    "name": "Teide",
+    "full_name": "Parque Nacional del Teide (Tenerife, Canarias, España); matorral de Las Cañadas y las cumbres entre 2.000 y 2.700 m",
+    "designation": "Parque Nacional",
+    "wdpa_id": 389013,
+    "area_km2": 188.2
+   },
+   "variables": [
+    {
+     "variable": "MSAVI2",
+     "sensor": "Landsat",
+     "name": "Modified Soil Adjusted Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "MSAVI2",
+     "sensor": "Sentinel-2",
+     "name": "Modified Soil Adjusted Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "SPEI12",
+     "sensor": "SPEIbase",
+     "name": "SPEI of 12 months",
+     "unit": ""
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "name": "Precipitation",
+     "unit": "mm/month"
+    }
+   ],
+   "analyses": [
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "areas",
+     "name": "Area by class"
+    },
+    {
+     "id": "gradients",
+     "name": "Gradients"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "1990-01-01",
+     "2024-12-31"
+    ],
+    [
+     "1990-01-01",
+     "2025-12-31"
+    ],
+    [
+     "1994-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2013-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-04-01",
+     "2023-03-31"
+    ],
+    [
+     "2017-04-01",
+     "2026-10-31"
+    ]
+   ],
+   "years": [
+    1985,
+    2026
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "retamar",
+    "Spartocytisus supranubius",
+    "sequía",
+    "herbívoros",
+    "conejo",
+    "muflón",
+    "vallados",
+    "MSAVI2",
+    "SPEI",
+    "déficit hídrico",
+    "Teide",
+    "Tenerife",
+    "gestión"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c05-retamar-teide/report.json",
+   "thumbnail": "reports/2026-11-everest-c05-retamar-teide/thumbnail.png",
+   "maps": 0,
+   "charts": 10
+  },
+  {
+   "id": "2026-11-everest-c02-turberas",
+   "title": "¿Se están secando las turberas y los pastos húmedos de Peneda-Gerês, Picos de Europa y Sierra Nevada, y cuáles conviene restaurar primero?",
+   "question": null,
+   "summary": "No hay un secado general en 40 años: de 1985 a 2025 la humedad de verano que ve Landsat (LSWI) baja de forma significativa en 4 de las 134 turberas y sube en 56. Hay señales concretas: cuatro turberas de la Serra do Gerês/Amarela (45 ha) pierden humedad y se secan en el 44-63 % de su superficie, y en la Mourela las turberas se parecen cada vez más a su entorno. Los años secos se notan (2025 en Peneda-Gerês). Se propone visitar primero PG_GE_19, PG_CL_10, PG_GE_04, PG_GE_14, PG_GE_01 y la Mourela, revisar un posible fuego de 2025 en PG_GE_17 e instalar piezómetros para calibrar el índice.",
+   "region": {
+    "name": "Turberas de Peneda-Gerês, Picos de Europa y Sierra Nevada",
+    "full_name": "134 turberas y pastos húmedos de los parques nacionales de Peneda-Gerês (Portugal), Picos de Europa y Sierra Nevada (España)",
+    "area_km2": 11.3
+   },
+   "variables": [
+    {
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "MSI",
+     "sensor": "Landsat",
+     "name": "Moisture Stress Index",
+     "unit": ""
+    },
+    {
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "name": "Normalized Difference Vegetation Index",
+     "unit": ""
+    },
+    {
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "name": "Land Surface Water Index",
+     "unit": ""
+    },
+    {
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "name": "Climatic water deficit",
+     "unit": "mm/month"
+    },
+    {
+     "variable": "SOILM",
+     "sensor": "TerraClimate",
+     "name": "Soil moisture",
+     "unit": "mm"
+    },
+    {
+     "variable": "NBR",
+     "sensor": "Sentinel-2",
+     "name": "Normalized Burn Ratio",
+     "unit": ""
+    }
+   ],
+   "analyses": [
+    {
+     "id": "map",
+     "name": "Map"
+    },
+    {
+     "id": "trend",
+     "name": "Trend"
+    },
+    {
+     "id": "areas",
+     "name": "Area by class"
+    },
+    {
+     "id": "series",
+     "name": "Time series"
+    },
+    {
+     "id": "comparison",
+     "name": "Comparison of periods"
+    },
+    {
+     "id": "burn_severity",
+     "name": "Burn severity"
+    }
+   ],
+   "periods": [
+    [
+     "1985-01-01",
+     "2024-12-31"
+    ],
+    [
+     "1985-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2017-01-01",
+     "2017-12-31"
+    ],
+    [
+     "2017-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2025-01-01",
+     "2025-12-31"
+    ],
+    [
+     "2025-06-15",
+     "2025-07-31"
+    ],
+    [
+     "2025-09-01",
+     "2025-10-15"
+    ]
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "published": "2026-11-28",
+   "authors": [
+    "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+    "Universidad de Granada"
+   ],
+   "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+   "keywords": [
+    "turberas",
+    "pastos húmedos",
+    "borreguiles",
+    "hábitat 7140",
+    "humedad",
+    "LSWI",
+    "MSI",
+    "TCW",
+    "BACI",
+    "sequía",
+    "restauración",
+    "Reglamento de Restauración de la Naturaleza",
+    "Peneda-Gerês",
+    "Picos de Europa",
+    "Sierra Nevada"
+   ],
+   "tags": [
+    "borrador",
+    "EVEREST"
+   ],
+   "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+    "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+   },
+   "path": "reports/2026-11-everest-c02-turberas/report.json",
+   "thumbnail": "reports/2026-11-everest-c02-turberas/thumbnail.png",
+   "maps": 0,
+   "charts": 18
+  },
   {
    "id": "2026-11-everest-ordesa-alud-1996",
    "title": "¿Cuánto bosque destruyó el alud de La Canal del invierno 1995-96 en Ordesa y se ha recuperado desde entonces?",

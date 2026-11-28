@@ -1,0 +1,5 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Alhori,all,year,25,0.15333333333333332,1.0743285429429017,0.2826754565899556,False,0.0019866967580269975,0.29253800306082556,2001,2025,1.0,,MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile,,annual,median,mean,hamed-rao,1,year-1,463.31271652791656
+Berchules,all,year,25,-0.02666666666666667,-0.18683974659876554,0.85178628234001,False,-0.00039844768283865434,0.3516655066190877,2001,2025,1.0,,MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile,,annual,median,mean,hamed-rao,1,year-1,463.31271652791656
+Poqueira,all,year,25,-0.04,-0.2802596198981483,0.7792783284771574,False,-0.0006127141830570061,0.42759512816580636,2001,2025,1.0,,MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile,,annual,median,mean,hamed-rao,1,year-1,463.31271652791656
+Trevelez,all,year,25,-0.006666666666666667,-0.046709936649691385,0.9627444106905074,False,-0.00010526440130034945,0.3753168122359828,2001,2025,1.0,,MODIS/061/MOD10A1 Snow_Albedo_Daily_Tile,,annual,median,mean,hamed-rao,1,year-1,463.31271652791656

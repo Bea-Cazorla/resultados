@@ -1,0 +1,1516 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c01-borreguiles",
+ "title": "¿Se ha adelantado el deshielo sobre los borreguiles de Sierra Nevada, y cómo responden su verdor, su humedad y su estación verde?",
+ "question": null,
+ "summary": "En 51 de los 64 borreguiles cartografiados la nieve se va antes que en los años 80: una mediana de 0,34 días antes cada año, unas dos semanas en 40 años (significativo en 9 borreguiles; en ninguno se retrasa). Los años de deshielo tardío el borreguil está más verde al final del verano (63 de 64; significativo en 34) y su estación verde es más larga, y los más altos son los más sensibles. Por ahora su verdor de verano no ha bajado desde 1985, mientras el de los pastos secos vecinos sí: la alarma está en los años de deshielo temprano, no en una pérdida ya visible. Se proponen diez borreguiles prioritarios para las acequias de careo, la restauración hidrológica y el seguimiento.",
+ "answer": "Resumen para la gestión. (1) El deshielo llega antes. En 51 de los 64 borreguiles (pastos húmedos de alta montaña) la nieve se va antes que en los años 80 (Landsat, 1985-2025): una mediana de 0,34 días antes cada año, unas dos semanas en 40 años (−13,7 días). La tendencia es estadísticamente clara en 9 borreguiles y en ninguno se retrasa. Los pastos secos de alrededor lo adelantan igual o algo más (media de cada zona: −0,35 frente a −0,47 días por año, ninguna significativa). En la misma época la temperatura media de primavera (marzo-junio) ha subido 0,056 °C por año y la máxima de verano 0,065 °C por año (ERA5-Land, ambas significativas), mientras la precipitación anual no muestra tendencia. (2) Cuando la nieve dura más, el borreguil está más verde al final del verano: en 63 de 64 borreguiles el verdor de mediados de julio a mediados de septiembre (NDVI) es mayor los años de deshielo tardío, y en 34 la relación es significativa (unos 36 años por borreguil). Esos años la estación verde también acaba más tarde y es más larga y productiva (Sentinel-2, 2018-2025): cada día que se retrasa el deshielo alarga la estación verde casi un día (0,9) y la hace terminar 0,8 días más tarde. (3) Los borreguiles más altos son los más sensibles: la sensibilidad crece con la cota (correlación de Spearman 0,68); por encima de 2.400 m, 23 de 24 borreguiles responden de forma significativa y su verdor cambia el doble por cada 10 días de deshielo (mediana de 0,009 de NDVI frente a 0,004 por debajo). El índice topográfico de humedad (TWI, 90 m) no separa los sensibles de los que no lo son. (4) Los diez borreguiles prioritarios (los más sensibles y con el deshielo que más se adelanta) son B33, B32, B08, B35, B31, B45, B10, B51, B16 y B49, entre 2.360 y 2.790 m, sobre todo en las cabeceras del sector central de la sierra (en torno a 3,24-3,28° O; B08 y B10, en el sector occidental).\n\nQué implica para la gestión. Con deshielos cada vez más tempranos cabe esperar borreguiles más secos y con una estación verde más corta a final de verano, sobre todo en los altos. Tiene sentido: (1) dirigir las acequias de careo y la restauración hidrológica a los borreguiles prioritarios, que son los que más pierden cuando la nieve se va pronto; (2) usar el día de deshielo de cada primavera como aviso temprano (Sentinel-2 lo da con un retraso de hasta unos 5 días, más si hay nubes): un año de deshielo temprano anticipa menos pasto en agosto-septiembre, y conviene adelantar la salida del ganado o bajar la carga a final de verano; (3) incluir los borreguiles prioritarios en el seguimiento de los hábitats 7140 y 6230*. Pese al adelanto del deshielo, el verdor de verano de los borreguiles no ha bajado desde 1985 (sube de forma significativa en 25 y baja en 4), mientras el de los pastos secos vecinos sí baja, y lo mismo su humedad (LSWI): por ahora los borreguiles amortiguan el cambio, y la señal de alarma es su respuesta en los años de deshielo temprano, no una pérdida ya visible.\n\nEl deshielo. La tendencia del día de deshielo (SMOD) de Landsat por borreguil tiene una mediana de −0,34 días por año (media −0,30): negativa en 51 de 64, significativa negativa en 9 y significativa positiva en ninguno. La de la media de los 64 borreguiles (−0,32 días por año) no es significativa (p = 0,19, 37 años válidos): la variación entre años es grande frente al cambio de 40 años. Con Sentinel-2, el día medio de deshielo de los borreguiles fue 129, 106, 107, 83, 118, 71, 110 y 111 de 2018 a 2025: 2023 fue el más temprano (día 71, mediados de marzo) y 2018 el más tardío (día 129, principios de mayo). Landsat y Sentinel-2 concuerdan en los años comunes (r = 0,76), con Landsat 8,7 días más tarde de media. Los borreguiles se quedan sin nieve 12,2 días antes que los pastos y roquedos de la misma cota (Sentinel-2, 2018-2025).\n\nVerdor y humedad de final de verano (15 de julio-15 de septiembre). Los borreguiles se distinguen bien de los pastos secos y roquedos de la misma cota: el NDVI de Sentinel-2 es 0,233 mayor de media en 2017-2025 (borreguiles 0,34-0,45; control 0,14-0,17), el WAVI 0,162 y el LSWI 0,069 (borreguiles 0,04-0,13; control 0,00-0,03). El año más verde y húmedo fue 2018 (NDVI 0,45; LSWI 0,126), el de deshielo más tardío. Con Landsat armonizado (1985-2025), la tendencia del NDVI por borreguil tiene una mediana de +0,0007 por año (25 suben y 4 bajan de forma significativa) y la del LSWI de +0,0005 por año (21 suben y 3 bajan). Para la media de cada zona, el NDVI sube +0,0008 por año en los borreguiles (p = 0,19) y baja −0,0010 por año en el control (p = 0,005); el LSWI, +0,0004 (p = 0,21) frente a −0,0005 (p = 0,003).\n\nSensibilidad del verdor al deshielo. La sensibilidad (cambio del NDVI de final de verano de Landsat por cada 10 días de deshielo más tardío) tiene una mediana de 0,0055 (de 0 a 0,0147): positiva en 63 borreguiles, significativa positiva en 34 y significativa negativa en ninguno. Entre años, la media de los borreguiles tiene una correlación de 0,43 entre el deshielo y el NDVI (37 años). La sensibilidad crece con la cota (ρ de Spearman = 0,68, p < 0,001; mediana de 0,0093 por encima de 2.400 m, con 23 de 24 significativos, y de 0,0042 por debajo), no depende del TWI (ρ = −0,03, p = 0,81) y tiende a ser algo mayor en los que más adelantan el deshielo (ρ = −0,22, p = 0,085). Con Sentinel-2 (8 años) la pendiente es positiva en 51 (NDVI), 39 (WAVI) y 41 (LSWI) borreguiles, pero significativa solo en 1, 5 y 5. Los diez más sensibles sin contar la tendencia del deshielo son B09, B03, B06, B45, B16, B33, B05, B10, B32 y B35 (de 0,0097 a 0,0147 de NDVI por 10 días, todos con p < 0,005); cuatro de ellos (B03, B05, B06 y B09) están juntos en el extremo occidental, donde el deshielo se ha adelantado menos (de −0,19 a −0,34 días por año): son candidatos al seguimiento aunque no entren en la lista de prioridad.\n\nEstación verde (Sentinel-2, 2018-2025). Dentro de cada borreguil, por cada día que se retrasa el deshielo, el fin de la estación verde se retrasa 0,82 días (r = 0,33), la duración aumenta 0,89 días (r = 0,33), el pico se retrasa 0,34 días (r = 0,22) y la integral del NDVI aumenta 0,45 NDVI·día (r = 0,39), todas con p < 10⁻⁶ (512 borreguil-años). El inicio no depende del deshielo (r = −0,07, p = 0,10): con el umbral usado refleja más el reverdecimiento de mayo-junio. 2023, el año de deshielo más temprano, tuvo la estación verde más pobre (integral de 27,7 NDVI·día, frente a 64,8-69,8 en 2018, 2019 y 2025).\n\nClima del parque (solo contexto, píxeles de 4,6 a 11 km). Temperatura media de marzo-junio: +0,056 °C por año (p = 0,0001); máxima de junio-agosto: +0,065 °C por año (p = 0,0001); precipitación anual: −0,57 mm por año (p = 0,72), ERA5-Land 1985-2025; déficit hídrico climático (CWD) anual: +3,03 mm por año (p = 0,004), TerraClimate 1985-2024. El adelanto del deshielo es coherente con una primavera más cálida sin cambio claro de la precipitación.\n\nEstado del caso: completado (2026-11-28), con las limitaciones que se dicen abajo; es un borrador, aún no revisado por los gestores del parque.",
+ "method": "Borreguiles: no hay una capa de borreguiles de la REDIAM/OBSNEV descargable con un certificado válido; se usó la clase «Borreguiles» (64 polígonos, 1.029,8 ha, de 5 a 82 ha) del mapa de tipos de ecosistemas de Sierra Nevada de Pérez-Luque et al. (2019, PANGAEA, CC BY 4.0), numerados de oeste a este (B01-B64), cada uno como una región (una serie por borreguil) y, unidos, como una sola.\n\nControl: control_ring de MonitorEO con los borreguiles como zona afectada, un hueco de 100 m, un anillo de 3.000 m, dentro de los «Pastizales, canchales y roquedos de alta montaña» del mismo mapa y emparejado por altitud: 15.049,6 ha de control y 1.030,2 ha de borreguiles, ambos con la altitud entre 1.940 y 2.852 m (percentiles 5 y 95 de la de los borreguiles). Para la serie larga de deshielo de Landsat del control se usó un anillo de 500 m (6.553,8 ha, la misma altitud, escala de 60 m), porque el de 3 km superó la memoria de Earth Engine. En las tablas y gráficos de borreguiles frente a control, «affected» son los borreguiles y «control», el control.\n\nImágenes (image_count, NDVI, 1 de marzo-30 de septiembre): Sentinel-2 tiene datos todos los años de 2017-2025 (106-249 imágenes por temporada, 31-45 observaciones válidas por píxel); Landsat tiene 2-15 observaciones válidas por píxel y temporada, ninguna en 2012 (hueco entre Landsat 5 y 8) y cobertura parcial en 2008 (58 %).\n\nDeshielo: SMOD (día de deshielo, métrica melt) anual, temporada 1 de marzo-31 de agosto, de Sentinel-2 (2018-2025; 2017 se omite porque Sentinel-2 SR empieza el 28 de marzo) y de Landsat (1985-2025), con tendencias de Mann-Kendall con el test de Hamed y Rao (autocorrelación) y la pendiente de Sen por borreguil.\n\nVerdor y humedad de final de verano: NDVI, WAVI (tolera el suelo encharcado; solo Sentinel-2) y LSWI, mediana del 15 de julio al 15 de septiembre, de Sentinel-2 (2017-2025) por borreguil y para borreguiles frente a control, y NDVI y LSWI de Landsat armonizado (1985-2025) con sus tendencias. No se usó el MSI (que MonitorEO sí tiene), sino el LSWI, que mide lo mismo (infrarrojo cercano frente a onda corta) con el signo contrario.\n\nEstación verde: NDVI de Sentinel-2 cada 16 días, abril-noviembre de 2017-2025. Fuera de MonitorEO (análisis local del caso), para cada borreguil y año con 8 o más pasos válidos: inicio y fin (primer y último paso con el NDVI por encima de la mitad de su amplitud), duración, día del pico e integral del NDVI sobre el mínimo del año.\n\nSensibilidad (como Albano et al., 2019): pendiente de la regresión lineal entre el NDVI de final de verano y el día de deshielo de cada año, por borreguil, con Landsat (1985-2025, sin los años con menos de 5 imágenes en la temporada: 1985, 2006, 2011 y 2012) y con Sentinel-2 (2018-2025), como cambio del NDVI por 10 días de retraso del deshielo. Se relacionó con la cota (Copernicus DEM) y el TWI (MERIT Hydro, 90 m) con correlaciones de Spearman. Prioridad = suma de los rangos de la sensibilidad y de la tendencia del deshielo. Las dos tablas propias (borreguiles prioritarios y estación verde por año) se copiaron de los resultados de ese análisis.\n\nClima (solo contexto): tendencias sobre el Parque Nacional (WDPA 389011) de la temperatura media de primavera, la máxima de verano y la precipitación anual de ERA5-Land (1985-2025; la de 2025 hasta septiembre) y del CWD anual de TerraClimate (1985-2024), con el test de Hamed y Rao.\n\nLlamadas: 30 a MonitorEO 0.3.96 (27 con respuesta válida y 3 que superaron la memoria de Earth Engine), el 2026-11-28.",
+ "sections": [
+  {
+   "title": "Limitaciones y lo que no se pudo hacer",
+   "text": "Cartografía de borreguiles. Se usó la clase «Borreguiles» de un mapa de ecosistemas a escala de paisaje (base SIOSE más la cartografía de vegetación de 2001), no la cartografía de detalle de borreguiles y humedales de la REDIAM/OBSNEV. Los polígonos (5-82 ha) incluyen ladera y pasto no higrófilo alrededor de las manchas húmedas, y algunos están bajos (cota media mínima de 1.758 m) para ser borreguiles de cumbre. Conviene repetir el caso con la capa oficial.\n\nCensura del deshielo en los borreguiles bajos. La temporada del SMOD empieza el 1 de marzo: un píxel ya sin nieve en marzo toma el día de su primera imagen clara. El 19,7 % de los valores de Sentinel-2 son del día 70 o antes, y 15 borreguiles (cota mediana de 2.061 m) lo tienen en 3 o más años. Su SMOD está sesgado hacia tarde y su sensibilidad es menos fiable; parte de la relación entre la sensibilidad y la cota puede venir de ahí.\n\nLandsat es poco denso: 2-15 observaciones válidas por temporada, ningún dato en 2012, pocas imágenes en 1985, 2006 y 2011 (excluidos de la regresión) y cobertura parcial en 2008. Su SMOD sale 8,7 días más tarde que el de Sentinel-2 en los años comunes. La tendencia del NDVI y del LSWI de Landsat puede estar algo inflada por el cambio de Landsat 5/7 a 8/9 pese al armonizado.\n\nMezcla de píxeles y TWI grueso. Un borreguil de 5-10 ha son unos 55-110 píxeles de Landsat, muchos con mezcla de roca y pasto seco. El TWI de 90 m no resuelve vaguadas de decenas de metros: que no explique la sensibilidad no descarta que la topografía de detalle la explique (haría falta un MDT de 5 m o el LiDAR del PNOA).\n\nControl. El control (pastos y roquedos de cumbre emparejados por el rango de cota) pierde la nieve 12 días más tarde que los borreguiles en 2018-2025: no tiene la misma distribución de cota ni de orientación, y no es un «borreguil sin cambio», sino la vegetación seca vecina.\n\nLa sensibilidad es una asociación, no una causa: un año de deshielo tardío puede ser también un año de más nieve y precipitación de primavera, y no se han separado esos efectos. El método de la fenología es sencillo; el inicio de la estación verde no responde al deshielo y no debe usarse sin revisar, y Sentinel-2 da solo 8 años. No se usó el SPEI3, que sí está en MonitorEO (SPEIbase, 0,5°, hasta 2024; con un píxel de unos 55 km solo daría contexto), sino el CWD de TerraClimate; el clima de 4,6-11 km es solo contexto entre años.\n\nLlamadas fallidas: la tendencia del SMOD de Landsat del control de 3 km (también con una escala de 90 m) y una serie de 1985-1998 superaron la memoria de Earth Engine; se repitió con el anillo de 500 m y una escala de 60 m.\n\nNo se hizo el mapa de tendencias por píxel del SMOD y el NDVI dentro de los borreguiles (por la cuota de Earth Engine; es el siguiente paso para ver qué partes de cada borreguil cambian), ni la validación con las parcelas de flora higrófila y GLORIA del OBSNEV, ni el cruce con el mapa de acequias de careo y con la carga y las fechas de pastoreo por cuartel (no se encontraron en abierto, y no se ha comprobado que estén publicadas). Los nombres de los borreguiles (que el mapa de origen no trae) habría que ponerlos con la cartografía del parque."
+  },
+  {
+   "title": "Qué se ha comprobado y qué no",
+   "text": "Comprobado: cada cifra sale de una respuesta de MonitorEO, de sus ficheros o del análisis local del caso; una revisión independiente recalculó desde los CSV las cifras principales (tendencias del SMOD, el NDVI y el LSWI por borreguil, el SMOD de Sentinel-2 por año, la sensibilidad y su relación con la cota, el TWI y la tendencia del deshielo, la estación verde, las prioridades, el clima y el control) y coinciden. El SMOD de Landsat y el de Sentinel-2 concuerdan (r = 0,76) en los años comunes, y los borreguiles son claramente más verdes y húmedos que el control. Los DOI de las referencias pasaron por scite (verify_papers): todos verificados, ninguno retractado.\n\nNo comprobado: que los polígonos del mapa de ecosistemas coincidan con los borreguiles reales en el terreno; la relación con el pastoreo y las acequias; la exactitud del SMOD en los borreguiles bajos y en los circos en sombra.\n\nCorrección de la revisión de 2026-11-28: una primera versión decía que MonitorEO no tiene el MSI ni el SPEI3; los tiene los dos (el MSI en el catálogo de la versión usada y el SPEI3 con el sensor SPEIbase)."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "La sensibilidad del verdor al deshielo se calcula como Albano et al. (2019), que midieron con Landsat la sensibilidad de las praderas de montaña de Sierra Nevada (California) a la variabilidad climática entre años. La duración de la nieve explica buena parte del crecimiento de los pastos de montaña entre años (Choler, 2015), y las series ópticas de alta resolución permiten relacionar el deshielo con el NDVI máximo de los hábitats alpinos (Dedieu et al., 2016). El SMOD de Landsat y Sentinel-2 y sus tendencias siguen a Barrou Dumont et al. (2025), que encontraron un adelanto del deshielo en los Alpes franceses y los Pirineos entre 1986 y 2023.\n\nAlbano, C. M., et al. (2019). Spatial patterns of meadow sensitivities to interannual climate variability in the Sierra Nevada. Ecohydrology. https://doi.org/10.1002/eco.2128\n\nBarrou Dumont, Z., et al. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429. https://doi.org/10.5194/tc-19-2407-2025\n\nCholer, P. (2015). Growth response of temperate mountain grasslands to inter-annual variations in snow cover duration. Biogeosciences, 12, 3885–3897. https://doi.org/10.5194/bg-12-3885-2015\n\nDedieu, J.-P., et al. (2016). On the importance of high-resolution time series of optical imagery for quantifying the effects of snow cover duration on alpine plant habitat. Remote Sensing, 8, 481. https://doi.org/10.3390/rs8060481"
+  },
+  {
+   "title": "Fuentes y datos externos",
+   "text": "Pérez-Luque, A. J., Bonet-García, F. J., y Zamora Rodríguez, R. (2019). Map of Ecosystems Types in Sierra Nevada mountain (southern Spain) [Data set]. PANGAEA, CC BY 4.0. https://doi.org/10.1594/PANGAEA.910176 (14,7 MB; clase 2, borreguiles, y clase 13, pastizales, canchales y roquedos de alta montaña, para el control).\n\nPendientes: la cartografía de borreguiles y humedales de la REDIAM/OBSNEV, el mapa de acequias de careo, la carga y las fechas de pastoreo por cuartel, y las parcelas de flora higrófila y GLORIA.\n\nCálculos con MonitorEO (Observatorio de Cambio Global de Sierra Nevada, 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al., 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de cada variable, conjunto de datos y método, y los créditos de los datos, son los que devolvió MonitorEO y se listan al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Parque Nacional de Sierra Nevada",
+  "full_name": "Borreguiles del Parque Nacional de Sierra Nevada (Granada y Almería, España)",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389011,
+  "area_km2": 858.8
+ },
+ "variables": [
+  {
+   "variable": "SMOD",
+   "sensor": "Landsat",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "SMOD",
+   "sensor": "Sentinel-2",
+   "name": "Snow melt-out day",
+   "unit": "day of year"
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Sentinel-2",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Sentinel-2",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "WAVI",
+   "sensor": "Sentinel-2",
+   "name": "Water Adjusted Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Landsat",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "TMEAN",
+   "sensor": "ERA5-Land",
+   "name": "Mean air temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "TMAX",
+   "sensor": "ERA5-Land",
+   "name": "Maximum air temperature",
+   "unit": "°C"
+  },
+  {
+   "variable": "PRECIP",
+   "sensor": "ERA5-Land",
+   "name": "Precipitation",
+   "unit": "mm/month"
+  },
+  {
+   "variable": "CWD",
+   "sensor": "TerraClimate",
+   "name": "Climatic water deficit",
+   "unit": "mm/month"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "trend",
+   "name": "Trend"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  }
+ ],
+ "periods": [
+  [
+   "1985-01-01",
+   "2024-12-31"
+  ],
+  [
+   "1985-01-01",
+   "2025-06-30"
+  ],
+  [
+   "1985-01-01",
+   "2025-08-31"
+  ],
+  [
+   "1985-01-01",
+   "2025-09-30"
+  ],
+  [
+   "1985-01-01",
+   "2025-12-31"
+  ],
+  [
+   "2017-03-28",
+   "2025-11-30"
+  ],
+  [
+   "2017-03-28",
+   "2025-12-31"
+  ],
+  [
+   "2018-01-01",
+   "2025-08-31"
+  ]
+ ],
+ "years": [
+  1985,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "borreguiles",
+  "pastos húmedos",
+  "deshielo",
+  "SMOD",
+  "NDVI",
+  "LSWI",
+  "WAVI",
+  "estación verde",
+  "sensibilidad",
+  "hábitat 7140",
+  "hábitat 6230",
+  "acequias de careo",
+  "pastoreo",
+  "Sierra Nevada"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "Dónde están los borreguiles más sensibles al deshielo",
+   "caption": "Cada punto es un borreguil (su tamaño, su superficie) y su color, su sensibilidad: cuánto cambia el NDVI de final de verano de Landsat por cada 10 días de deshielo más tardío (1985-2025). Llevan nombre los diez más sensibles (B09, B03, B06, B45, B16, B33, B05, B10, B32 y B35), cuatro de ellos juntos en el extremo occidental.",
+   "tool": null,
+   "image": "files/fig_mapa_sensibilidad.png",
+   "file": "files/fig_mapa_sensibilidad.png",
+   "call": null,
+   "references": [
+    25
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Los diez borreguiles prioritarios (más sensibles y con el deshielo que más se adelanta)",
+   "caption": "Orden de prioridad (suma de los rangos de la sensibilidad y de la tendencia del deshielo), superficie, cota media, TWI, sensibilidad (cambio del NDVI de final de verano por 10 días de deshielo más tardío), tendencia del día de deshielo de Landsat 1985-2025 (días por año; negativa, más temprano) y su p-valor (Hamed y Rao), y su posición. Están entre 2.360 y 2.790 m, sobre todo en las cabeceras del sector central.",
+   "tool": null,
+   "csv": "data/borreguiles_prioritarios.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    25
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo de cada borreguil (Landsat, 1985-2025)",
+   "caption": "Pendiente de Sen del día de deshielo (SMOD) de cada uno de los 64 borreguiles, con el test de Mann-Kendall de Hamed y Rao. Mediana de −0,34 días por año (unas dos semanas en 40 años): negativa en 51, significativa negativa en 9 y significativa positiva en ninguno.",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "borreguiles.gpkg",
+      "name_field": "id"
+     },
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "season": [
+      "03-01",
+      "08-31"
+     ],
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"borreguiles.gpkg\", \"name_field\": \"id\"}, variable=\"SMOD\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", season=[\"03-01\", \"08-31\"], test=\"hamed-rao\")"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    21,
+    24,
+    25,
+    29
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Día de deshielo de los borreguiles y del control a la misma cota (Sentinel-2, 2018-2025)",
+   "caption": "Media del día de deshielo de los borreguiles («affected») y de los pastos y roquedos de cumbre a la misma cota («control»). Los borreguiles se quedan sin nieve 12,2 días antes de media; 2023 fue el año más temprano y 2018 el más tardío.",
+   "tool": "time_series",
+   "csv": "data/SMOD_Sentinel-2_annual_melt_2018-01-01_2025-08-31.csv",
+   "png": "files/SMOD_Sentinel-2_annual_melt_2018-01-01_2025-08-31.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "SMOD",
+     "sensor": "Sentinel-2",
+     "start": "2018-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "season": [
+      "03-01",
+      "08-31"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"SMOD\", sensor=\"Sentinel-2\", start=\"2018-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", season=[\"03-01\", \"08-31\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "references": [
+    2,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    20,
+    24,
+    25,
+    26,
+    27
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del día de deshielo de los borreguiles y de los pastos secos vecinos (Landsat, 1985-2025)",
+   "caption": "Borreguiles («affected»): −0,35 días por año (p = 0,24); control (anillo de 500 m, 6.553,8 ha): −0,47 días por año (p = 0,08). El adelanto del deshielo no es propio de los borreguiles: los pastos y roquedos secos de alrededor lo muestran igual o algo mayor, aunque ninguna de las dos tendencias es significativa para la media de toda la zona.",
+   "tool": "trend_table",
+   "csv": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao-2.csv",
+   "png": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao-2.png",
+   "unit": "day of year",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "control_ring_100_500_20261128-165244.gpkg",
+      "name_field": "region"
+     },
+     "variable": "SMOD",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "melt",
+     "season": [
+      "03-01",
+      "08-31"
+     ],
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ],
+     "scale": 60
+    },
+    "python": "mo.trend_table(region={\"file\": \"control_ring_100_500_20261128-165244.gpkg\", \"name_field\": \"region\"}, variable=\"SMOD\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"melt\", season=[\"03-01\", \"08-31\"], test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}], scale=60)"
+   },
+   "ylabel": "Snow Melt-Out Day (SMOD) [day of year]",
+   "slope_unit": "day of year/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    21,
+    24,
+    25,
+    27,
+    29
+   ],
+   "manual": [
+    {
+     "variable": "SMOD",
+     "title": "SMOD: snow melt-out day",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#smod-snow-melt-out-day",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#smod-día-de-deshielo"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "figure",
+   "title": "Más nieve, más verde al final del verano; y los borreguiles altos, más sensibles",
+   "caption": "Izquierda: NDVI de final de verano frente al día de deshielo de cada año (Landsat, media de los 64 borreguiles; r = 0,43, 37 años). Derecha: sensibilidad de cada borreguil frente a su cota media, por clase de TWI: crece con la cota (Spearman 0,68) y no depende del TWI.",
+   "tool": null,
+   "image": "files/fig_smod_ndvi_sensibilidad.png",
+   "file": "files/fig_smod_ndvi_sensibilidad.png",
+   "call": null,
+   "references": [
+    25
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor de final de verano de los borreguiles y del control (NDVI de Sentinel-2, 2017-2025)",
+   "caption": "Mediana del NDVI del 15 de julio al 15 de septiembre. Los borreguiles («affected», 0,34-0,45) tienen de media 0,233 más que los pastos y roquedos de la misma cota («control», 0,14-0,17): los polígonos recogen vegetación húmeda. El año más verde, 2018, fue el de deshielo más tardío.",
+   "tool": "time_series",
+   "csv": "data/NDVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "png": "files/NDVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2017-03-28",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2017-03-28\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "references": [
+    11,
+    12,
+    16,
+    20,
+    25,
+    26,
+    27,
+    30
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Humedad de final de verano de los borreguiles y del control (LSWI de Sentinel-2, 2017-2025)",
+   "caption": "Mediana del LSWI del 15 de julio al 15 de septiembre: borreguiles («affected») 0,04-0,13, control 0,00-0,03; una diferencia media de 0,069. 2018 fue el año más húmedo (0,126).",
+   "tool": "time_series",
+   "csv": "data/LSWI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "png": "files/LSWI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "LSWI",
+     "sensor": "Sentinel-2",
+     "start": "2017-03-28",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"LSWI\", sensor=\"Sentinel-2\", start=\"2017-03-28\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "references": [
+    11,
+    12,
+    16,
+    20,
+    25,
+    26,
+    27,
+    33
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor ajustado al agua de los borreguiles y del control (WAVI de Sentinel-2, 2017-2025)",
+   "caption": "Mediana del WAVI (que tolera el suelo encharcado) del 15 de julio al 15 de septiembre: los borreguiles («affected») tienen de media 0,162 más que el control.",
+   "tool": "time_series",
+   "csv": "data/WAVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "png": "files/WAVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "WAVI",
+     "sensor": "Sentinel-2",
+     "start": "2017-03-28",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"WAVI\", sensor=\"Sentinel-2\", start=\"2017-03-28\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "references": [
+    11,
+    12,
+    16,
+    20,
+    25,
+    26,
+    27,
+    32
+   ],
+   "manual": [
+    {
+     "variable": "WAVI",
+     "title": "WAVI: Water Adjusted Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#wavi-water-adjusted-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#wavi-índice-de-vegetación-ajustado-al-agua"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del verdor de final de verano de los borreguiles y del control (NDVI de Landsat armonizado, 1985-2025)",
+   "caption": "Borreguiles («affected»): +0,0008 por año (p = 0,19); control: −0,0010 por año (p = 0,005). El verdor de los pastos secos vecinos baja y el de los borreguiles se mantiene: por ahora amortiguan el adelanto del deshielo.",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "png": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     },
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], quality={\"harmonize\": True}, test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    6,
+    8,
+    9,
+    12,
+    14,
+    16,
+    18,
+    19,
+    21,
+    25,
+    27,
+    28,
+    29,
+    30
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia de la humedad de final de verano de los borreguiles y del control (LSWI de Landsat armonizado, 1985-2025)",
+   "caption": "Borreguiles («affected»): +0,0004 por año (p = 0,21); control: −0,0005 por año (p = 0,003). La humedad de los pastos secos baja de forma significativa; la de los borreguiles, no.",
+   "tool": "trend_table",
+   "csv": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "png": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "control_ring_100_3000_20261128-154003.gpkg",
+      "name_field": "region"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     },
+     "test": "hamed-rao",
+     "where": [
+      {
+       "variable": "ELEVATION",
+       "sensor": "Copernicus",
+       "min": 1939.952401675184,
+       "max": 2851.810402349577
+      }
+     ]
+    },
+    "python": "mo.trend_table(region={\"file\": \"control_ring_100_3000_20261128-154003.gpkg\", \"name_field\": \"region\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], quality={\"harmonize\": True}, test=\"hamed-rao\", where=[{\"variable\": \"ELEVATION\", \"sensor\": \"Copernicus\", \"min\": 1939.952401675184, \"max\": 2851.810402349577}])"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    6,
+    8,
+    9,
+    12,
+    14,
+    16,
+    18,
+    19,
+    21,
+    25,
+    27,
+    28,
+    29,
+    33
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    },
+    {
+     "variable": "ELEVATION",
+     "title": "ELEVATION and SLOPE: elevation and slope",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#elevation-and-slope-elevation-and-slope",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#elevation-y-slope-elevación-y-pendiente"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Tendencia del verdor de final de verano de cada borreguil (NDVI de Landsat armonizado, 1985-2025)",
+   "caption": "Pendiente de Sen del NDVI del 15 de julio al 15 de septiembre de cada borreguil: mediana de +0,0007 por año; 25 suben y 4 bajan de forma significativa. Puede estar algo inflada por el cambio de Landsat 5/7 a 8/9 pese al armonizado.",
+   "tool": "trend_table",
+   "csv": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
+   "png": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "file": "borreguiles.gpkg",
+      "name_field": "id"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "1985-01-01",
+     "end": "2025-12-31",
+     "step": "annual",
+     "metric": "median",
+     "season": [
+      "07-15",
+      "09-15"
+     ],
+     "quality": {
+      "harmonize": true
+     },
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"file\": \"borreguiles.gpkg\", \"name_field\": \"id\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"1985-01-01\", end=\"2025-12-31\", step=\"annual\", metric=\"median\", season=[\"07-15\", \"09-15\"], quality={\"harmonize\": True}, test=\"hamed-rao\")"
+   },
+   "slope_unit": "per year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    6,
+    8,
+    9,
+    14,
+    16,
+    18,
+    19,
+    21,
+    25,
+    28,
+    29,
+    30
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Deshielo y estación verde de cada año (media de los borreguiles, Sentinel-2, 2018-2025)",
+   "caption": "Día de deshielo (SMOD de Sentinel-2) y día de inicio, pico y fin de la estación verde, su duración en días y la integral del NDVI sobre el mínimo del año (NDVI·día), media de los borreguiles. 2023, el año de deshielo más temprano (día 71), tuvo la estación verde más pobre (27,7).",
+   "tool": null,
+   "csv": "data/estacion_verde_por_ano.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    25
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Verdor de cada borreguil cada 16 días (NDVI de Sentinel-2, abril-noviembre de 2017-2025)",
+   "caption": "La serie de la que se sacaron el inicio, el pico, el fin, la duración y la integral de la estación verde de cada borreguil y año (elige el borreguil).",
+   "tool": "time_series",
+   "csv": "data/NDVI_Sentinel-2_16-day_median_2017-03-28_2025-11-30.csv",
+   "png": "files/NDVI_Sentinel-2_16-day_median_2017-03-28_2025-11-30.png",
+   "unit": "",
+   "step": "16-day",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "file": "borreguiles.gpkg",
+      "name_field": "id"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2017-03-28",
+     "end": "2025-11-30",
+     "step": "16-day",
+     "metric": "median",
+     "season": [
+      "04-01",
+      "11-30"
+     ]
+    },
+    "python": "mo.time_series(region={\"file\": \"borreguiles.gpkg\", \"name_field\": \"id\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2017-03-28\", end=\"2025-11-30\", step=\"16-day\", metric=\"median\", season=[\"04-01\", \"11-30\"])"
+   },
+   "references": [
+    11,
+    16,
+    20,
+    25,
+    26,
+    30
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Temperatura media de primavera en el parque (marzo-junio, ERA5-Land, 1985-2025)",
+   "caption": "+0,056 °C por año (p = 0,0001, Hamed y Rao). Píxeles de unos 11 km, solo contexto.",
+   "tool": "trend_table",
+   "csv": "data/trend_TMEAN_ERA5-Land_annual_1985-01-01_2025-06-30_hamed-rao.csv",
+   "png": "files/trend_TMEAN_ERA5-Land_annual_1985-01-01_2025-06-30_hamed-rao.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "TMEAN",
+     "sensor": "ERA5-Land",
+     "start": "1985-01-01",
+     "end": "2025-06-30",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "03-01",
+      "06-30"
+     ],
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"TMEAN\", sensor=\"ERA5-Land\", start=\"1985-01-01\", end=\"2025-06-30\", step=\"annual\", metric=\"mean\", season=[\"03-01\", \"06-30\"], test=\"hamed-rao\")"
+   },
+   "slope_unit": "°C/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    16,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    29,
+    31
+   ],
+   "manual": [
+    {
+     "variable": "TMEAN",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "caption": "+0,065 °C por año (p = 0,0001, Hamed y Rao). Píxeles de unos 11 km, solo contexto.",
+   "tool": "trend_table",
+   "csv": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-08-31_hamed-rao.csv",
+   "png": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-08-31_hamed-rao.png",
+   "unit": "°C",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "TMAX",
+     "sensor": "ERA5-Land",
+     "start": "1985-01-01",
+     "end": "2025-08-31",
+     "step": "annual",
+     "metric": "mean",
+     "season": [
+      "06-01",
+      "08-31"
+     ],
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"TMAX\", sensor=\"ERA5-Land\", start=\"1985-01-01\", end=\"2025-08-31\", step=\"annual\", metric=\"mean\", season=[\"06-01\", \"08-31\"], test=\"hamed-rao\")"
+   },
+   "slope_unit": "°C/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    16,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    29,
+    31
+   ],
+   "manual": [
+    {
+     "variable": "TMAX",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Precipitación anual en el parque (ERA5-Land, 1985-2025)",
+   "caption": "−0,57 mm por año (p = 0,72): sin tendencia. 2025, hasta septiembre.",
+   "tool": "trend_table",
+   "csv": "data/trend_PRECIP_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
+   "png": "files/trend_PRECIP_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "PRECIP",
+     "sensor": "ERA5-Land",
+     "start": "1985-01-01",
+     "end": "2025-09-30",
+     "step": "annual",
+     "metric": "sum",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"PRECIP\", sensor=\"ERA5-Land\", start=\"1985-01-01\", end=\"2025-09-30\", step=\"annual\", metric=\"sum\", test=\"hamed-rao\")"
+   },
+   "slope_unit": "mm/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    16,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25,
+    29,
+    31
+   ],
+   "manual": [
+    {
+     "variable": "PRECIP",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "kind": "chart",
+   "chart": "trends",
+   "title": "Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "caption": "+3,03 mm por año (p = 0,004, Hamed y Rao). Píxeles de unos 4,6 km, solo contexto.",
+   "tool": "trend_table",
+   "csv": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "png": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "unit": "mm",
+   "step": "annual",
+   "call": {
+    "tool": "trend_table",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "CWD",
+     "sensor": "TerraClimate",
+     "start": "1985-01-01",
+     "end": "2024-12-31",
+     "step": "annual",
+     "metric": "sum",
+     "test": "hamed-rao"
+    },
+    "python": "mo.trend_table(region={\"wdpa_id\": 389011}, variable=\"CWD\", sensor=\"TerraClimate\", start=\"1985-01-01\", end=\"2024-12-31\", step=\"annual\", metric=\"sum\", test=\"hamed-rao\")"
+   },
+   "slope_unit": "mm/year",
+   "alpha": 0.05,
+   "test": "hamed-rao",
+   "references": [
+    1,
+    16,
+    18,
+    19,
+    21,
+    25,
+    29,
+    31
+   ],
+   "manual": [
+    {
+     "variable": "CWD",
+     "title": "Climate: precipitation, temperature and water balance",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#climate-precipitation-temperature-and-water-balance",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#clima-precipitación-temperatura-y-balance-de-agua"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/fig_mapa_sensibilidad.png",
+   "title": "Figure (PNG): Dónde están los borreguiles más sensibles al deshielo",
+   "type": "PNG",
+   "bytes": 73808
+  },
+  {
+   "path": "data/borreguiles_prioritarios.csv",
+   "title": "Table (CSV): Los diez borreguiles prioritarios (más sensibles y con el deshielo que más se adelanta)",
+   "type": "CSV",
+   "bytes": 660
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo de cada borreguil (Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 13036
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo de cada borreguil (Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 256859
+  },
+  {
+   "path": "data/SMOD_Sentinel-2_annual_melt_2018-01-01_2025-08-31.csv",
+   "title": "Table (CSV): Día de deshielo de los borreguiles y del control a la misma cota (Sentinel-2, 2018-2025)",
+   "type": "CSV",
+   "bytes": 1551
+  },
+  {
+   "path": "files/SMOD_Sentinel-2_annual_melt_2018-01-01_2025-08-31.png",
+   "title": "Chart (PNG): Día de deshielo de los borreguiles y del control a la misma cota (Sentinel-2, 2018-2025)",
+   "type": "PNG",
+   "bytes": 99950
+  },
+  {
+   "path": "data/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao-2.csv",
+   "title": "Table (CSV): Tendencia del día de deshielo de los borreguiles y de los pastos secos vecinos (Landsat, 1985-2025)",
+   "type": "CSV",
+   "bytes": 559
+  },
+  {
+   "path": "files/trend_SMOD_Landsat_annual_1985-01-01_2025-08-31_hamed-rao-2.png",
+   "title": "Chart (PNG): Tendencia del día de deshielo de los borreguiles y de los pastos secos vecinos (Landsat, 1985-2025)",
+   "type": "PNG",
+   "bytes": 50546
+  },
+  {
+   "path": "files/fig_smod_ndvi_sensibilidad.png",
+   "title": "Figure (PNG): Más nieve, más verde al final del verano; y los borreguiles altos, más sensibles",
+   "type": "PNG",
+   "bytes": 117244
+  },
+  {
+   "path": "data/NDVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "title": "Table (CSV): Verdor de final de verano de los borreguiles y del control (NDVI de Sentinel-2, 2017-2025)",
+   "type": "CSV",
+   "bytes": 1727
+  },
+  {
+   "path": "files/NDVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "title": "Chart (PNG): Verdor de final de verano de los borreguiles y del control (NDVI de Sentinel-2, 2017-2025)",
+   "type": "PNG",
+   "bytes": 68030
+  },
+  {
+   "path": "data/LSWI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "title": "Table (CSV): Humedad de final de verano de los borreguiles y del control (LSWI de Sentinel-2, 2017-2025)",
+   "type": "CSV",
+   "bytes": 1747
+  },
+  {
+   "path": "files/LSWI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "title": "Chart (PNG): Humedad de final de verano de los borreguiles y del control (LSWI de Sentinel-2, 2017-2025)",
+   "type": "PNG",
+   "bytes": 76994
+  },
+  {
+   "path": "data/WAVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.csv",
+   "title": "Table (CSV): Verdor ajustado al agua de los borreguiles y del control (WAVI de Sentinel-2, 2017-2025)",
+   "type": "CSV",
+   "bytes": 1732
+  },
+  {
+   "path": "files/WAVI_Sentinel-2_annual_median_2017-03-28_2025-12-31.png",
+   "title": "Chart (PNG): Verdor ajustado al agua de los borreguiles y del control (WAVI de Sentinel-2, 2017-2025)",
+   "type": "PNG",
+   "bytes": 63173
+  },
+  {
+   "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia del verdor de final de verano de los borreguiles y del control (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "CSV",
+   "bytes": 556
+  },
+  {
+   "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia del verdor de final de verano de los borreguiles y del control (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "PNG",
+   "bytes": 44819
+  },
+  {
+   "path": "data/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Tendencia de la humedad de final de verano de los borreguiles y del control (LSWI de Landsat armonizado, 1985-2025)",
+   "type": "CSV",
+   "bytes": 556
+  },
+  {
+   "path": "files/trend_LSWI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Tendencia de la humedad de final de verano de los borreguiles y del control (LSWI de Landsat armonizado, 1985-2025)",
+   "type": "PNG",
+   "bytes": 46315
+  },
+  {
+   "path": "data/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.csv",
+   "title": "Table (CSV): Tendencia del verdor de final de verano de cada borreguil (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "CSV",
+   "bytes": 12800
+  },
+  {
+   "path": "files/trend_NDVI_Landsat_annual_1985-01-01_2025-12-31_hamed-rao-2.png",
+   "title": "Chart (PNG): Tendencia del verdor de final de verano de cada borreguil (NDVI de Landsat armonizado, 1985-2025)",
+   "type": "PNG",
+   "bytes": 242665
+  },
+  {
+   "path": "data/estacion_verde_por_ano.csv",
+   "title": "Table (CSV): Deshielo y estación verde de cada año (media de los borreguiles, Sentinel-2, 2018-2025)",
+   "type": "CSV",
+   "bytes": 413
+  },
+  {
+   "path": "data/NDVI_Sentinel-2_16-day_median_2017-03-28_2025-11-30.csv",
+   "title": "Table (CSV): Verdor de cada borreguil cada 16 días (NDVI de Sentinel-2, abril-noviembre de 2017-2025)",
+   "type": "CSV",
+   "bytes": 772194
+  },
+  {
+   "path": "files/NDVI_Sentinel-2_16-day_median_2017-03-28_2025-11-30.png",
+   "title": "Chart (PNG): Verdor de cada borreguil cada 16 días (NDVI de Sentinel-2, abril-noviembre de 2017-2025)",
+   "type": "PNG",
+   "bytes": 447144
+  },
+  {
+   "path": "data/trend_TMEAN_ERA5-Land_annual_1985-01-01_2025-06-30_hamed-rao.csv",
+   "title": "Table (CSV): Temperatura media de primavera en el parque (marzo-junio, ERA5-Land, 1985-2025)",
+   "type": "CSV",
+   "bytes": 366
+  },
+  {
+   "path": "files/trend_TMEAN_ERA5-Land_annual_1985-01-01_2025-06-30_hamed-rao.png",
+   "title": "Chart (PNG): Temperatura media de primavera en el parque (marzo-junio, ERA5-Land, 1985-2025)",
+   "type": "PNG",
+   "bytes": 39909
+  },
+  {
+   "path": "data/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-08-31_hamed-rao.csv",
+   "title": "Table (CSV): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "type": "CSV",
+   "bytes": 369
+  },
+  {
+   "path": "files/trend_TMAX_ERA5-Land_annual_1985-01-01_2025-08-31_hamed-rao.png",
+   "title": "Chart (PNG): Temperatura máxima de verano en el parque (junio-agosto, ERA5-Land, 1985-2025)",
+   "type": "PNG",
+   "bytes": 36935
+  },
+  {
+   "path": "data/trend_PRECIP_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.csv",
+   "title": "Table (CSV): Precipitación anual en el parque (ERA5-Land, 1985-2025)",
+   "type": "CSV",
+   "bytes": 365
+  },
+  {
+   "path": "files/trend_PRECIP_ERA5-Land_annual_1985-01-01_2025-09-30_hamed-rao.png",
+   "title": "Chart (PNG): Precipitación anual en el parque (ERA5-Land, 1985-2025)",
+   "type": "PNG",
+   "bytes": 34571
+  },
+  {
+   "path": "data/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.csv",
+   "title": "Table (CSV): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "type": "CSV",
+   "bytes": 365
+  },
+  {
+   "path": "files/trend_CWD_TerraClimate_annual_1985-01-01_2024-12-31_hamed-rao.png",
+   "title": "Chart (PNG): Déficit hídrico climático anual en el parque (CWD de TerraClimate, 1985-2024)",
+   "type": "PNG",
+   "bytes": 34341
+  },
+  {
+   "path": "files/borreguiles_sensibilidad.csv",
+   "title": "Cada borreguil con su superficie, cota, TWI, tendencias, sensibilidad y estación verde media (CSV)",
+   "type": "CSV",
+   "bytes": 14131
+  },
+  {
+   "path": "files/estacion_verde.csv",
+   "title": "Estación verde de cada borreguil y año (Sentinel-2, 2018-2025; CSV)",
+   "type": "CSV",
+   "bytes": 19840
+  },
+  {
+   "path": "files/borreguiles.gpkg",
+   "title": "Los 64 borreguiles usados (B01-B64, de Pérez-Luque et al. 2019; GeoPackage)",
+   "type": "GPKG",
+   "bytes": 606208
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Abatzoglou, J. T., Dobrowski, S. Z., Parks, S. A., & Hegewisch, K. C. (2018). TerraClimate, a high-resolution global dataset of monthly climate and climatic water balance from 1958–2015. Scientific Data, 5, 170191.",
+   "doi": "10.1038/sdata.2017.191",
+   "url": "https://doi.org/10.1038/sdata.2017.191"
+  },
+  {
+   "citation": "Barrou Dumont, Z., Gascoin, S., Inglada, J., Dietz, A., Köhler, J., Lafaysse, M., Monteiro, D., Carmagnola, C., Bayle, A., Dedieu, J.-P., Hagolle, O., & Choler, P. (2025). Trends in the annual snow melt-out day over the French Alps and Pyrenees from 38 years of high-resolution satellite data (1986–2023). The Cryosphere, 19(7), 2407–2429.",
+   "doi": "10.5194/tc-19-2407-2025",
+   "url": "https://doi.org/10.5194/tc-19-2407-2025"
+  },
+  {
+   "citation": "Chander, G., Markham, B. L., & Helder, D. L. (2009). Summary of current radiometric calibration coefficients for Landsat MSS, TM, ETM+, and EO-1 ALI sensors. Remote Sensing of Environment, 113(5), 893–903.",
+   "doi": "10.1016/j.rse.2009.01.007",
+   "url": "https://doi.org/10.1016/j.rse.2009.01.007"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1982). Landsat 4-5 Thematic Mapper Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P918ROHC",
+   "url": "https://doi.org/10.5066/P918ROHC"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9TU80IG",
+   "url": "https://doi.org/10.5066/P9TU80IG"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-1, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P975CC9B",
+   "url": "https://doi.org/10.5066/P975CC9B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-1C TOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-742ikth",
+   "url": "https://doi.org/10.5270/S2_-742ikth"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "European Space Agency, & Airbus (2022). Copernicus DEM [Data set]. European Space Agency.",
+   "doi": "10.5270/ESA-c5d3d65",
+   "url": "https://doi.org/10.5270/ESA-c5d3d65"
+  },
+  {
+   "citation": "Farr, T. G., Rosen, P. A., Caro, E., Crippen, R., Duren, R., Hensley, S., Kobrick, M., Paller, M., Rodriguez, E., Roth, L., Seal, D., Shaffer, S., Shimada, J., Umland, J., Werner, M., Oskin, M., Burbank, D., & Alsdorf, D. (2007). The Shuttle Radar Topography Mission. Reviews of Geophysics, 45(2), RG2004.",
+   "doi": "10.1029/2005RG000183",
+   "url": "https://doi.org/10.1029/2005RG000183"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gascoin, S., Grizonnet, M., Bouchet, M., Salgues, G., & Hagolle, O. (2019). Theia Snow collection: high-resolution operational snow cover maps from Sentinel-2 and Landsat-8 data. Earth System Science Data, 11(2), 493–514.",
+   "doi": "10.5194/essd-11-493-2019",
+   "url": "https://doi.org/10.5194/essd-11-493-2019"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hall, D. K., Riggs, G. A., & Salomonson, V. V. (1995). Development of methods for mapping global snow cover using moderate resolution imaging spectroradiometer data. Remote Sensing of Environment, 54(2), 127–140.",
+   "doi": "10.1016/0034-4257(95)00137-P",
+   "url": "https://doi.org/10.1016/0034-4257(95)00137-P"
+  },
+  {
+   "citation": "Hamed, K. H., & Rao, A. R. (1998). A modified Mann-Kendall trend test for autocorrelated data. Journal of Hydrology, 204(1–4), 182–196.",
+   "doi": "10.1016/S0022-1694(97)00125-X",
+   "url": "https://doi.org/10.1016/S0022-1694(97)00125-X"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Muñoz Sabater, J. (2019). ERA5-Land monthly averaged data from 1950 to present [Data set]. Copernicus Climate Change Service (C3S) Climate Data Store (CDS).",
+   "doi": "10.24381/cds.68d2bb30",
+   "url": "https://doi.org/10.24381/cds.68d2bb30"
+  },
+  {
+   "citation": "Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., Boussetta, S., Choulga, M., Harrigan, S., Hersbach, H., Martens, B., Miralles, D. G., Piles, M., Rodríguez-Fernández, N. J., Zsoter, E., Buontempo, C., & Thépaut, J.-N. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. Earth System Science Data, 13(9), 4349–4383.",
+   "doi": "10.5194/essd-13-4349-2021",
+   "url": "https://doi.org/10.5194/essd-13-4349-2021"
+  },
+  {
+   "citation": "NASA JPL (2013). NASA Shuttle Radar Topography Mission Global 1 arc second [Data set]. NASA Land Processes Distributed Active Archive Center.",
+   "doi": "10.5067/MEaSUREs/SRTM/SRTMGL1.003",
+   "url": "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Rizzoli, P., Martone, M., Gonzalez, C., Wecklich, C., Borla Tridon, D., Bräutigam, B., Bachmann, M., Schulze, D., Fritz, T., Huber, M., Wessel, B., Krieger, G., Zink, M., & Moreira, A. (2017). Generation and performance assessment of the global TanDEM-X digital elevation model. ISPRS Journal of Photogrammetry and Remote Sensing, 132, 119–139.",
+   "doi": "10.1016/j.isprsjprs.2017.08.008",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2017.08.008"
+  },
+  {
+   "citation": "Roy, D. P., Kovalskyy, V., Zhang, H. K., Vermote, E. F., Yan, L., Kumar, S. S., & Egorov, A. (2016). Characterization of Landsat-7 to Landsat-8 reflective wavelength and normalized difference vegetation index continuity. Remote Sensing of Environment, 185, 57–70.",
+   "doi": "10.1016/j.rse.2015.12.024",
+   "url": "https://doi.org/10.1016/j.rse.2015.12.024"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Villa, P., Bresciani, M., Braga, F., & Bolpagni, R. (2014). Comparative assessment of broadband vegetation indices over aquatic vegetation. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 7(7), 3117–3127.",
+   "doi": "10.1109/JSTARS.2014.2315718",
+   "url": "https://doi.org/10.1109/JSTARS.2014.2315718"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Landsat Collection 2 Level-1 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2018-2025",
+  "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "Contains modified Copernicus Sentinel data 2017-2025",
+  "Contains modified Copernicus Climate Change Service information 1985-2025; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains"
+ ]
+}

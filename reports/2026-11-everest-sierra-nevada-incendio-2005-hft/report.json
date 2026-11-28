@@ -309,7 +309,7 @@
     "tool": "burn_severity",
     "args": {
      "region": {
-      "file": "/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg",
+      "file": "zonas_hft.gpkg",
       "name_field": "region"
      },
      "sensor": "Landsat",
@@ -321,7 +321,7 @@
       "water": false
      }
     },
-    "python": "mo.burn_severity(region={\"file\": \"/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
+    "python": "mo.burn_severity(region={\"file\": \"zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
    },
    "crs": "EPSG:32630",
    "proj4": "+proj=utm +zone=30 +datum=WGS84 +units=m +no_defs",
@@ -381,7 +381,7 @@
     "tool": "burn_severity",
     "args": {
      "region": {
-      "file": "/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg",
+      "file": "zonas_hft.gpkg",
       "name_field": "region"
      },
      "sensor": "Landsat",
@@ -393,7 +393,7 @@
       "water": false
      }
     },
-    "python": "mo.burn_severity(region={\"file\": \"/Users/javier/Downloads/Claude/everest/resultados/sierra_nevada/hft/zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
+    "python": "mo.burn_severity(region={\"file\": \"zonas_hft.gpkg\", \"name_field\": \"region\"}, sensor=\"Landsat\", start=\"2005-06-15\", end=\"2005-09-20\", other_start=\"2005-09-25\", other_end=\"2005-11-30\", quality={\"water\": False})"
    },
    "classes": [
     {
@@ -715,7 +715,7 @@
   }
  ],
  "software": {
-  "monitoreo": "0.3.92"
+  "monitoreo": "0.3.101"
  },
  "references": [
   {

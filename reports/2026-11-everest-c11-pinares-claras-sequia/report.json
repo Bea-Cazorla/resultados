@@ -1,0 +1,1132 @@
+{
+ "schema": 1,
+ "id": "2026-11-everest-c11-pinares-claras-sequia",
+ "title": "¿Resisten mejor la sequía los pinares de repoblación aclarados, y dónde hay frondosas bajo el pinar que justifiquen aclarar o enriquecer?",
+ "question": null,
+ "summary": "Resultados principales (caso parcial). No hay un mapa oficial de claras con fecha e intensidad que se pueda descargar; en su lugar se usaron los rodales de pinar que el Atlas Europeo de Perturbaciones Forestales (EFDA) marca como cortados entre 1995 y 2011 y que en 2020 seguían teniendo arbolado de más de 5 m (claras o cortas parciales): 214 ha en Sierra Nevada y 630 ha en Guadarrama, comparadas con pinar sin cortas a la misma altitud y orientación (649 y 1.859 ha). Lo más claro es que los rodales cortados recuperan su dosel: en verano tienen menos verdor (NDVI) que el pinar sin cortas, pero la diferencia se cierra de forma significativa desde 2017 (en Sierra Nevada, de unas −0,05 en 2013 a −0,02 en 2025), aunque en 2025 sigue siendo negativa en los dos parques. En las sequías de 2012 y 2017, los rodales aclarados de Sierra Nevada perdieron algo menos verdor y humedad en verano (NDVI −4,1 % frente a −5,3 % en 2012 y −3,5 % frente a −5,3 % en 2017; LSWI −1,0 % frente a −4,7 % en 2017), en el sentido que da la literatura, pero no se puede afirmar que resistan mejor: la ventaja es pequeña y se confunde con la recuperación del dosel. En Guadarrama las sequías apenas bajan el verdor de verano del pinar. Las frondosas bajo el pinar no se ven bien desde el satélite con este método, y las clases orientativas (aclarar, enriquecer, no intervenir) son una hipótesis para revisar en campo, no una recomendación. Medidas propuestas para los gestores (deducidas de estos resultados, sin evaluar su coste): (1) pedir a la Junta de Andalucía y a los gestores de Guadarrama la capa de claras con fecha e intensidad y repetir el análisis con ella; (2) cruzar las clases orientativas con parcelas de regenerado del IFN o del OBSNEV antes de decidir dónde aclarar o enriquecer; y (3) por ahora, los datos no indican que las claras de 1995-2011 hayan empeorado la respuesta a la sequía, y su dosel se sigue recuperando.",
+ "answer": "1. Qué se ha comparado. Sin cartografía oficial de tratamientos, los rodales «tratados» son el pinar (CORINE 312) de cada Parque Nacional que el EFDA v2.1.1 (Viana-Soto y Senf 2025) marca con una corta en 1995-2011 como última perturbación y que en 2020 tiene un dosel de 5 m o más (altura del dosel de ETH; Lang et al. 2023): 214,1 ha en Sierra Nevada y 630,4 ha en Guadarrama. El control es pinar sin ninguna perturbación del EFDA en 1985-2023, con dosel de 5 m o más, muestreado en bloques de 90 m con la misma altitud (bandas de 100 m) y orientación: 648,8 ha y 1.859,0 ha. El emparejamiento es bueno (mediana de altitud de 1.822 m en el tratado y 1.827 m en el control de Sierra Nevada; 1.767 y 1.760 m en Guadarrama; orientaciones parecidas; dosel de 17-18,6 m). En Guadarrama, el 36 % de lo tratado tuvo su última corta en 1996 (227,7 ha) y el 25 % en 2006 (159,8 ha); en Sierra Nevada, 26,9 ha son de 2005, el año del incendio de Lanjarón (puede haber cortas de saneamiento).\n\n2. Las sequías. El SPEI de 12 meses confirma las sequías de 2012, 2017 y 2022-2024. Su mínimo anual en Sierra Nevada es de −2,05 en 2012, −1,94 en 2017, −2,07 en 2022, −2,60 en 2023 y −2,94 en 2024; en Guadarrama, de −2,27 en 2012, −2,53 en 2017, −1,78 en 2022 y −1,97 en 2023 (píxeles de 0,5°: el clima regional).\n\n3. Los rodales aclarados recuperan su dosel. Tienen menos NDVI (de −0,025 a −0,045), menos LSWI y más MSI que el control: dosel más abierto y más suelo o matorral visible. Esa diferencia se cierra: su tendencia de verano desde 2017 es positiva y significativa en los dos parques, para el NDVI (+0,0018 al año en Sierra Nevada, p = 0,035; +0,0008 en Guadarrama, p = 0,009) y el LSWI (+0,0014, p = 0,035; +0,0015, p = 0,019). En Sierra Nevada la diferencia de NDVI pasa de unas −0,05 en 2013 a −0,02 en 2025; en 2025 sigue siendo negativa (unas −0,02 en los dos parques, y en Guadarrama casi sin cambio desde 2020). Las series mensuales lo confirman: la mediana de referencia de la diferencia de NDVI pasa de −0,0435 (Sierra Nevada) y −0,0361 (Guadarrama) en 2009-2012 a −0,036 y −0,0235 en 2014-2017.\n\n4. Respuesta a la sequía: una ventaja pequeña y dudosa. Impacto del primer verano frente a la mediana de los tres veranos anteriores, tratado frente a control: en Sierra Nevada, NDVI −4,1 % frente a −5,3 % en 2012 y −3,5 % frente a −5,3 % en 2017, y LSWI −1,0 % frente a −4,7 % en 2017. En Guadarrama los veranos secos de 2012 y 2017 no bajaron el NDVI ni el LSWI del pinar (NDVI +1,5 % y +2,4 % en 2012; +4,4 % y +3,9 % en 2017), y en 2022 bajaron poco y por igual (NDVI −2,1 % y −1,5 %; LSWI −2,9 % en los dos). La sequía de 2022 tampoco se ve en Sierra Nevada con Sentinel-2 (NDVI +1,4 % y +1,3 %; LSWI +8,8 % y +8,3 %; MSI −4,7 % y −5,3 %: el verano de 2022 fue menos seco en el dosel que 2019-2021). La ventaja de Sierra Nevada en 2012 y 2017 (1,2 y 1,8 puntos de NDVI; 3,7 de LSWI) es del mismo orden que la convergencia anual de la diferencia: con una referencia de 3 años, el método atribuye a la sequía parte de esa tendencia. No es una prueba de mayor resistencia.\n\n5. Frondosas bajo el pinar: no se ven con este método. Se buscó el regenerado de frondosas por la subida del NDVI de Sentinel-2 de la primavera (marzo-abril) al verano (15 de junio-31 de julio) de 2019-2025 en 11.806,9 ha de pinar de Sierra Nevada y 12.569,1 ha de Guadarrama. En Guadarrama las frondosas de CORINE tienen la amplitud esperable (mediana 0,194 frente a 0,025 del pinar), pero la del pinar no cambia con la distancia a las frondosas (0,026 a menos de 250 m y 0,028 a 1-2 km; Spearman −0,017). En Sierra Nevada la amplitud del pinar crece con la altitud (−0,068 por debajo de 1.500 m, +0,007 por encima de 2.100 m; Spearman 0,443) y se ordena por laderas: refleja la fenología del propio pinar y la nieve de primavera, no un sotobosque; sin el efecto de la altitud, la relación con la distancia a frondosas casi desaparece (ρ = −0,07). Las frondosas de CORINE de Sierra Nevada incluyen encinar, que no da señal estacional (mediana −0,025). Las clases orientativas salen así: en Sierra Nevada, 3.472,1 ha «clara de diversificación», 1.477,3 «enriquecer», 109,7 «no intervenir» y 6.747,8 «seguimiento»; en Guadarrama, 1.370,5, 3.049,5, 37,6 y 8.111,5 ha. En Sierra Nevada el umbral es tan bajo (0,010) que la clase «clara» recoge sobre todo pinar alto de la cara sur: no deben usarse sin validarlas en campo. Comparando el pinar de amplitud alta («mixto») con el de amplitud baja («puro»), emparejados (182 ha cada uno por parque), las diferencias en las sequías son de 1-2 puntos, sin peso con 3 años de referencia (NDVI de 2017 en Sierra Nevada: −4,7 % y −6,3 %).",
+ "method": "Capas de partida (download_image de MonitorEO, malla de 30 m en EPSG:3035 sobre cada parque): Copernicus DEM, CORINE Land Cover 2018 (banda landcover) y altura del dosel de ETH de 2020 (Lang et al. 2023).\n\nRodales tratados y control (fuera de MonitorEO): el EFDA v2.1.1 de España (Viana-Soto y Senf 2025; Zenodo, registro 13333034), recortado a cada parque. Tratado: pinar (CORINE 312) dentro del Parque Nacional y de la máscara forestal del EFDA, con agente agregado «corta», última perturbación en 1995-2011 y dosel de ETH de 5 m o más en 2020. Control: pinar sin ninguna perturbación del EFDA en 1985-2023, a más de 30 m de cualquier píxel perturbado y con dosel de 5 m o más, muestreado en bloques de 3×3 píxeles (90 m) estratificados por banda de altitud (100 m) y orientación (4 clases), hasta 3 veces la superficie del tratado en cada estrato.\n\nImágenes (image_count): Sentinel-2 mensual 2018-2025 y Landsat anual de mayo a octubre (con Landsat 7) 2007-2025: ningún mes ni año sin datos; cobertura mensual mínima de Sentinel-2 de 0,71-0,81 según la zona, y Landsat 2012 (con Landsat 7) da 6,7 observaciones válidas por píxel en el tratado de Sierra Nevada.\n\nComparación antes y después de cada sequía, tratado frente a control (recovery_metrics con pairs, reference_years 3, min_coverage 0,5): métricas de Marcos et al. (2023) del tratado, del control y de su diferencia. Se interpretan las versiones anuales de verano (1 de junio-30 de septiembre): 2012 (NDVI de Landsat 2007-2016, con Landsat 7 y harmonize), 2017 (NDVI y LSWI de Landsat 2013-2025) y 2022 (NDVI, LSWI y MSI de Sentinel-2 2018-06/2025). Las mensuales (2012: NDVI y TCW de Landsat con Landsat 7, sin harmonize; 2017: NDVI y LSWI) son solo un contraste. Tendencia de la diferencia después del evento con Mann-Kendall y la pendiente de Sen; para 2022 no la hay (solo 4 veranos).\n\nSequía: time_series del SPEI12 de SPEIbase, mensual de 2005 a 2024, sobre cada parque.\n\nNaturalización (fuera de MonitorEO salvo las imágenes): download_image de la mediana del NDVI de Sentinel-2 de 2019-2025 del 15 de junio al 31 de julio y del 1 de marzo al 30 de abril; la amplitud (verano − primavera) de cada píxel de pinar, su relación con la distancia a frondosas o bosques mixtos de CORINE (311, 313), la altura del dosel y la altitud, el residuo sin el efecto de la altitud, unas clases orientativas (umbral: el percentil 90 de la amplitud del pinar a más de 1 km de frondosas, 0,010 en Sierra Nevada y 0,094 en Guadarrama) y dos zonas emparejadas por altitud y orientación (quintil superior «pinar mixto» frente al inferior «pinar puro», 182 ha cada una por parque) para comparar las sequías de 2017 (Landsat) y 2022 (Sentinel-2) en verano.\n\nLas 27 llamadas a MonitorEO (0.3.96) terminaron sin avisos (warnings); las mensuales de 2022 y las de naturalización se cancelaron (unos 11 minutos por llamada) y se sustituyeron por las de verano. La tabla de la comparación de cada sequía reúne las métricas de las respuestas de recovery_metrics.",
+ "sections": [
+  {
+   "title": "Lo que no se ha comprobado y las limitaciones",
+   "text": "Estado: parcial. No hay cartografía oficial de tratamientos (Junta de Andalucía/REDIAM; Comunidad de Madrid y Castilla y León): el servidor de descargas de la REDIAM no se pudo usar y no se encontró una capa abierta de claras con fecha e intensidad. El EFDA no distingue clara, clara de diversificación, corta sanitaria o corta tras incendio, no da la intensidad y su atribución de agente no se ha validado aquí. No se ha comprobado que estos rodales sean claras y no otras cortas.\n\nRepoblación aproximada: CORINE 312 (coníferas, 100 m) dentro del Parque Nacional; en Guadarrama gran parte es pinar natural de Pinus sylvestris gestionado, no repoblación. No se usó el Mapa Forestal de España ni el de repoblaciones.\n\nDiseño: los tratados se escogen por haber sido cortados (no al azar) y su dosel aún converge con el control; con una referencia de 3 años, parte de esa convergencia se lee como «menor impacto». Haría falta un modelo con la tendencia previa o grupos de tratamiento por año de corta. Las métricas en MAD de las diferencias anuales (por ejemplo, 285,77) son enormes porque la MAD de 3 valores es casi cero: no se usan.\n\nRodales tratados fragmentados (añadido en la revisión del 2026-11-28): son muchos parches pequeños (342 en Sierra Nevada y 752 en Guadarrama; mediana de 0,36 y 0,45 ha; el 36 % y el 29 % de su superficie está en parches de menos de 0,81 ha, menos de 3×3 píxeles), dibujados en la malla de 30 m EPSG:3035, mientras que Landsat y Sentinel-2 se muestrean en su propia malla UTM. Muchos píxeles del tratado mezclan pinar vecino no tratado, y el control (bloques compactos de 90 m) tiene muchos menos bordes. Esto atenúa la diferencia tratado − control y añade efecto borde; no crea por sí solo la tendencia de convergencia, pero las diferencias son probablemente menores que las reales.\n\n2012: el hueco de Landsat (de mayo de 2012 a marzo de 2013) se cubrió con Landsat 7 (bandeado); la serie mensual no está armonizada (cambio de sensor en 2013) y la TCW mensual de 2012 (tratado −8,4 % y control −10,6 % en Sierra Nevada; −41,5 % y −48,8 % en Guadarrama) es solo orientativa. No se analizó 2005: casi todos los tratados son de 1995-2011. Las series mensuales son ruidosas en invierno (nieve).\n\nNaturalización: la amplitud del NDVI de verano menos primavera mezcla la fenología del pino, la nieve tardía, el pasto y el matorral; la encina no se ve; las clases son heurísticas y no se han validado en campo (no hay parcelas de regenerado del IFN o del OBSNEV a mano). No se usó un mapa de bosques nativos (solo CORINE 311 y 313). El SPEI12 tiene píxeles de 0,5°.\n\nLo que haría falta: la cartografía de tratamientos selvícolas con fecha e intensidad, el mapa de repoblaciones, parcelas de regenerado (IFN, OBSNEV), y los datos de la Red SEDA o de ICP Forests."
+  },
+  {
+   "title": "Qué dice la literatura",
+   "text": "El metaanálisis de Sohn et al. (2016) concluye que las claras pueden mitigar el estrés por sequía, sobre todo en el crecimiento posterior (scite señala un trabajo posterior en contra); aquí, en Sierra Nevada, la caída de verano de 2012 y 2017 fue algo menor en lo aclarado, en el mismo sentido, pero sin poder separarla de la recuperación del dosel. En repoblaciones de Pinus nigra y P. sylvestris del sur de España, Navarro-Cerrillo et al. (2019) estudian las claras como alternativa ante la mortalidad por sequía, y en P. nigra se ha visto más crecimiento tras la sequía después de claras (artículo de 2021 en Forests) y, con claras fuertes, más resistencia (Vilà-Vilardell et al. 2024); sus métricas de crecimiento radial no son comparables con el NDVI del dosel. Rubio-Cuadrado et al. (2018) estudian la resiliencia del crecimiento tras la sequía en repoblaciones de pino silvestre y en bosques marginales de pino y roble del centro peninsular (solo se ha leído el título).\n\nGómez-Aparicio et al. (2009), con 442 parcelas de repoblaciones del sur de España, encontraron regenerado nulo por encima de 1.500 pinos/ha, más reclutamiento a densidades moderadas (500-1.000 pinos/ha), un reclutamiento de encina que cae exponencialmente con la distancia al encinar y un banco de plántulas casi solo de P. sylvestris en las repoblaciones altas. Recomiendan claras en repoblaciones densas y enriquecimiento lejos de los bosques naturales: es la lógica de las clases orientativas, pero la señal de satélite usada aquí no reproduce el efecto de la distancia, porque el regenerado bajo el dosel (y la encina perenne) no se ve en el NDVI.\n\nGómez-Aparicio, L., et al. (2009). Are pine plantations valid tools for restoring Mediterranean forests? An assessment along abiotic and biotic gradients. Ecological Applications. https://doi.org/10.1890/08-1656.1\n\nIncreased Post-Drought Growth after Thinning in Pinus nigra Plantations (2021). Forests. https://doi.org/10.3390/f12080985\n\nNavarro-Cerrillo, R. M., Sánchez-Salguero, R., Rodríguez Vallejo, C., et al. (2019). Is thinning an alternative when trees could die in response to drought? The case of planted Pinus nigra and P. sylvestris stands in southern Spain. Forest Ecology and Management. https://doi.org/10.1016/j.foreco.2018.11.006\n\nRubio-Cuadrado, Á., Camarero, J. J., Aspízua, R., et al. (2018). Abiotic factors modulate post-drought growth resilience of Scots pine plantations and rear-edge Scots pine and oak forests. Dendrochronologia. https://doi.org/10.1016/j.dendro.2018.08.001\n\nSohn, J. A., Saha, S., & Bauhus, J. (2016). Potential of forest thinning to mitigate drought stress: A meta-analysis. Forest Ecology and Management. https://doi.org/10.1016/j.foreco.2016.07.046 (trabajo posterior en contra señalado por scite: https://doi.org/10.3389/fevo.2021.706414)\n\nVilà-Vilardell, L., Valor, T., Hood-Nowotny, R. C., et al. (2024). Thinning followed by slash burning enhances growth and reduces vulnerability to drought for Pinus nigra. Ecological Applications. https://doi.org/10.1002/eap.3030"
+  },
+  {
+   "title": "Fuentes y referencias del método",
+   "text": "Hunt, E. R., Jr., & Rock, B. N. (1989), el índice MSI: https://doi.org/10.1016/0034-4257(89)90046-1\n\nLang, N., et al. (2023), la altura del dosel de ETH: https://doi.org/10.1038/s41559-023-02206-6\n\nMarcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment. https://doi.org/10.1016/j.rse.2022.113441\n\nViana-Soto, A., & Senf, C. (2025). The European Forest Disturbance Atlas: a forest disturbance monitoring system using the Landsat archive. Earth System Science Data, 17, 2373. https://doi.org/10.5194/essd-17-2373-2025 (datos: https://zenodo.org/records/13333034)\n\nXiao, X., et al. (2004), el índice LSWI: https://doi.org/10.1016/j.rse.2004.03.010\n\nDatos y cálculo: Landsat Collection 2 Level-2 (cortesía del U.S. Geological Survey), Copernicus Sentinel-2, Copernicus DEM GLO-30, CORINE Land Cover 2018 (Copernicus Land Monitoring Service), altura del dosel de ETH de 2020 (CC BY 4.0), SPEIbase (DIGITAL.CSIC, CC BY 4.0) y EFDA v2.1.1, con MonitorEO (Observatorio de Cambio Global de Sierra Nevada 2026, https://doi.org/10.5281/zenodo.23814894) y Google Earth Engine (Gorelick et al. 2017, https://doi.org/10.1016/j.rse.2017.06.031). Las referencias de los datos y los métodos que devuelve cada herramienta, con sus créditos, están al final de la página."
+  }
+ ],
+ "region": {
+  "name": "Sierra Nevada y Sierra de Guadarrama",
+  "full_name": "Parques Nacionales de Sierra Nevada (WDPA 389011) y de la Sierra de Guadarrama (WDPA 555546231), España; sus pinares",
+  "designation": "Parque Nacional",
+  "wdpa_id": 389011,
+  "area_km2": 1198.4,
+  "bounds": [
+   -4.186973,
+   36.920475,
+   -2.655632,
+   41.058062
+  ]
+ },
+ "variables": [
+  {
+   "variable": "NDVI",
+   "sensor": "Landsat",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "LSWI",
+   "sensor": "Landsat",
+   "name": "Land Surface Water Index",
+   "unit": ""
+  },
+  {
+   "variable": "NDVI",
+   "sensor": "Sentinel-2",
+   "name": "Normalized Difference Vegetation Index",
+   "unit": ""
+  },
+  {
+   "variable": "MSI",
+   "sensor": "Sentinel-2",
+   "name": "Moisture Stress Index",
+   "unit": ""
+  },
+  {
+   "variable": "SPEI12",
+   "sensor": "SPEIbase",
+   "name": "SPEI of 12 months",
+   "unit": ""
+  },
+  {
+   "variable": "CANOPY_HEIGHT",
+   "sensor": "ETH",
+   "name": "Canopy height",
+   "unit": "m"
+  }
+ ],
+ "analyses": [
+  {
+   "id": "map",
+   "name": "Map"
+  },
+  {
+   "id": "series",
+   "name": "Time series"
+  }
+ ],
+ "periods": [
+  [
+   "2005-01-01",
+   "2024-12-31"
+  ],
+  [
+   "2007-01-01",
+   "2016-12-31"
+  ],
+  [
+   "2013-04-01",
+   "2025-12-31"
+  ],
+  [
+   "2018-06-01",
+   "2025-12-31"
+  ]
+ ],
+ "years": [
+  2005,
+  2025
+ ],
+ "published": "2026-11-28",
+ "authors": [
+  "Observatorio de Cambio Global de Sierra Nevada (OBSNEV)",
+  "Universidad de Granada"
+ ],
+ "collection": "EVEREST · casos de estudio aplicados a la gestión (noviembre de 2026)",
+ "keywords": [
+  "pinar de repoblación",
+  "claras",
+  "aclareo",
+  "sequía",
+  "resistencia",
+  "naturalización",
+  "frondosas",
+  "BACI",
+  "EFDA",
+  "NDVI",
+  "LSWI",
+  "MSI",
+  "SPEI",
+  "Sierra Nevada",
+  "Sierra de Guadarrama",
+  "gestión"
+ ],
+ "tags": [
+  "borrador",
+  "EVEREST"
+ ],
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+  "text": "they can be copied, redistributed and adapted for any purpose, also commercially, citing the source."
+ },
+ "thumbnail": "thumbnail.png",
+ "results": [
+  {
+   "id": "r1",
+   "kind": "figure",
+   "title": "Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2013-2025 (NDVI de Landsat 8/9)",
+   "caption": "Diferencia tratado − control del NDVI medio de verano (1 de junio-30 de septiembre) en Sierra Nevada (azul) y Guadarrama (naranja); la línea vertical es la sequía de 2017. La diferencia se cierra: en Sierra Nevada pasa de unas −0,05 en 2013 a −0,02 en 2025 (Sen +0,0018 al año desde 2017, p = 0,035), y en Guadarrama sube hasta 2020 y luego casi no cambia (+0,0008 al año, p = 0,009). En 2025 sigue siendo negativa en los dos parques: el dosel se sigue recuperando.",
+   "tool": null,
+   "image": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "file": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r2",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Métricas de la sequía de 2017 en el verdor de verano, tratado frente a control (NDVI de Landsat)",
+   "caption": "Métricas de Marcos et al. (2023) del tratado, del control y de su diferencia en cada parque. Impacto del primer verano frente a los tres anteriores: en Sierra Nevada, −3,5 % en lo aclarado y −5,3 % en el control; en Guadarrama, +4,4 % y +3,9 % (sin caída). Las métricas en MAD de la diferencia no se usan (la MAD de 3 valores es casi cero).",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.csv",
+   "png": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2013-04-01",
+     "end": "2025-12-31",
+     "event": "2017-06-01",
+     "pairs": [
+      [
+       "tratado_sn",
+       "control_sn"
+      ],
+      [
+       "tratado_gu",
+       "control_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ]
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-04-01\", end=\"2025-12-31\", event=\"2017-06-01\", pairs=[[\"tratado_sn\", \"control_sn\"], [\"tratado_gu\", \"control_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"])"
+   },
+   "references": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    14,
+    15,
+    16,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "kind": "figure",
+   "title": "Humedad de verano de los rodales aclarados menos la del pinar sin cortas, 2013-2025 (LSWI de Landsat 8/9)",
+   "caption": "Diferencia tratado − control del LSWI medio de verano. También se cierra desde 2017 (Sen +0,0014 al año en Sierra Nevada, p = 0,035; +0,0015 en Guadarrama, p = 0,019). En 2017 el LSWI de verano bajó un 1,0 % en lo aclarado y un 4,7 % en el control de Sierra Nevada.",
+   "tool": null,
+   "image": "files/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "file": "files/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r4",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Métricas de la sequía de 2017 en la humedad de verano, tratado frente a control (LSWI de Landsat)",
+   "caption": "En Guadarrama el LSWI de verano no bajó en 2017 (+4,1 % en lo aclarado y +3,8 % en el control).",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.csv",
+   "png": "files/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "LSWI",
+     "sensor": "Landsat",
+     "start": "2013-04-01",
+     "end": "2025-12-31",
+     "event": "2017-06-01",
+     "pairs": [
+      [
+       "tratado_sn",
+       "control_sn"
+      ],
+      [
+       "tratado_gu",
+       "control_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ]
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"LSWI\", sensor=\"Landsat\", start=\"2013-04-01\", end=\"2025-12-31\", event=\"2017-06-01\", pairs=[[\"tratado_sn\", \"control_sn\"], [\"tratado_gu\", \"control_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"])"
+   },
+   "references": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    14,
+    15,
+    16,
+    19,
+    23
+   ],
+   "manual": [
+    {
+     "variable": "LSWI",
+     "title": "LSWI: Land Surface Water Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#lswi-land-surface-water-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#lswi-índice-de-agua-superficial-terrestre"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "kind": "figure",
+   "title": "Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2007-2016 (NDVI de Landsat 5, 7 y 8)",
+   "caption": "Diferencia tratado − control del NDVI medio de verano alrededor de la sequía de 2012, con Landsat 7 para cubrir el hueco de 2012 y la armonización entre sensores. En 2012 el NDVI de verano bajó un 4,1 % en lo aclarado y un 5,3 % en el control de Sierra Nevada; en Guadarrama no bajó (+1,5 % y +2,4 %). La tendencia posterior de la diferencia no es significativa (p = 0,31).",
+   "tool": null,
+   "image": "files/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.png",
+   "file": "files/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r6",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Métricas de la sequía de 2012 en el verdor de verano, tratado frente a control (NDVI de Landsat)",
+   "caption": "Métricas de Marcos et al. (2023) del tratado, del control y de su diferencia en cada parque, con una referencia de los tres veranos anteriores.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.csv",
+   "png": "files/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2007-01-01",
+     "end": "2016-12-31",
+     "event": "2012-06-01",
+     "pairs": [
+      [
+       "tratado_sn",
+       "control_sn"
+      ],
+      [
+       "tratado_gu",
+       "control_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ],
+     "quality": {
+      "landsat7": true,
+      "harmonize": true
+     }
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2007-01-01\", end=\"2016-12-31\", event=\"2012-06-01\", pairs=[[\"tratado_sn\", \"control_sn\"], [\"tratado_gu\", \"control_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"], quality={\"landsat7\": True, \"harmonize\": True})"
+   },
+   "references": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "kind": "figure",
+   "title": "Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2018-2025 (NDVI de Sentinel-2)",
+   "caption": "Diferencia tratado − control del NDVI medio de verano alrededor de la sequía de 2022. La sequía de 2022 apenas se ve: en Sierra Nevada el NDVI de verano subió (+1,4 % y +1,3 %), y en Guadarrama bajó poco y por igual (−2,1 % en lo aclarado y −1,5 % en el control). Con 4 veranos posteriores no se calcula la tendencia.",
+   "tool": null,
+   "image": "files/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "file": "files/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r8",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Métricas de la sequía de 2022 en el verdor de verano, tratado frente a control (NDVI de Sentinel-2)",
+   "caption": "Métricas de Marcos et al. (2023) del tratado, del control y de su diferencia en cada parque.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.csv",
+   "png": "files/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Sentinel-2",
+     "start": "2018-06-01",
+     "end": "2025-12-31",
+     "event": "2022-06-01",
+     "pairs": [
+      [
+       "tratado_sn",
+       "control_sn"
+      ],
+      [
+       "tratado_gu",
+       "control_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ]
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Sentinel-2\", start=\"2018-06-01\", end=\"2025-12-31\", event=\"2022-06-01\", pairs=[[\"tratado_sn\", \"control_sn\"], [\"tratado_gu\", \"control_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"])"
+   },
+   "references": [
+    3,
+    7,
+    9,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Métricas de la sequía de 2022 en el estrés hídrico de verano, tratado frente a control (MSI de Sentinel-2)",
+   "caption": "El MSI sube con el estrés hídrico. En 2022 bajó en Sierra Nevada (−4,7 % en lo aclarado y −5,3 % en el control): el verano de 2022 fue menos seco en el dosel que 2019-2021. En Guadarrama subió poco y por igual (+1,7 % y +1,8 %). Los rodales aclarados tienen más MSI que el control (dosel más abierto).",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_MSI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.csv",
+   "png": "files/recovery_MSI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas.gpkg",
+      "name_field": "region"
+     },
+     "variable": "MSI",
+     "sensor": "Sentinel-2",
+     "start": "2018-06-01",
+     "end": "2025-12-31",
+     "event": "2022-06-01",
+     "pairs": [
+      [
+       "tratado_sn",
+       "control_sn"
+      ],
+      [
+       "tratado_gu",
+       "control_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ]
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas.gpkg\", \"name_field\": \"region\"}, variable=\"MSI\", sensor=\"Sentinel-2\", start=\"2018-06-01\", end=\"2025-12-31\", event=\"2022-06-01\", pairs=[[\"tratado_sn\", \"control_sn\"], [\"tratado_gu\", \"control_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"])"
+   },
+   "references": [
+    3,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19
+   ],
+   "manual": [
+    {
+     "variable": "MSI",
+     "title": "MSI: Moisture Stress Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#msi-moisture-stress-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#msi-índice-de-estrés-hídrico"
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Tabla de todas las comparaciones tratado frente a control y pinar «mixto» frente a «puro»",
+   "caption": "Una fila por sequía, variable, sensor, paso (anual de verano o mensual) y serie (tratado, control y su diferencia): mediana y MAD de referencia, impacto (impact_pct, en %), tiempos de recuperación, % recuperado y tendencias de Sen antes y después con su p-valor. Reúne las métricas de las respuestas de recovery_metrics; las de las diferencias en MAD no se usan.",
+   "tool": null,
+   "csv": "data/resumen_baci.csv",
+   "png": null,
+   "unit": "",
+   "step": null,
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Sequía de 12 meses en Sierra Nevada (SPEI12 de SPEIbase, 2005-2024)",
+   "caption": "SPEI de 12 meses de cada mes (píxeles de 0,5°: el clima regional). Mínimos anuales de −2,05 en 2012, −1,94 en 2017, −2,07 en 2022, −2,60 en 2023 y −2,94 en 2024.",
+   "tool": "time_series",
+   "csv": "data/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31.csv",
+   "png": "files/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "SPEI12",
+     "sensor": "SPEIbase",
+     "start": "2005-01-01",
+     "end": "2024-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": 389011}, variable=\"SPEI12\", sensor=\"SPEIbase\", start=\"2005-01-01\", end=\"2024-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    1,
+    2,
+    9,
+    16,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "SPEI12",
+     "title": "PDSI and SPEI: drought indices",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#pdsi-and-spei-drought-indices",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#pdsi-y-spei-índices-de-sequía"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "chart",
+   "chart": "series",
+   "title": "Sequía de 12 meses en la Sierra de Guadarrama (SPEI12 de SPEIbase, 2005-2024)",
+   "caption": "Mínimos anuales de −2,27 en 2012, −2,53 en 2017, −1,78 en 2022 y −1,97 en 2023.",
+   "tool": "time_series",
+   "csv": "data/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31-2.csv",
+   "png": "files/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31-2.png",
+   "unit": "",
+   "step": "monthly",
+   "call": {
+    "tool": "time_series",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "variable": "SPEI12",
+     "sensor": "SPEIbase",
+     "start": "2005-01-01",
+     "end": "2024-12-31",
+     "step": "monthly"
+    },
+    "python": "mo.time_series(region={\"wdpa_id\": 555546231}, variable=\"SPEI12\", sensor=\"SPEIbase\", start=\"2005-01-01\", end=\"2024-12-31\", step=\"monthly\")"
+   },
+   "references": [
+    1,
+    2,
+    9,
+    16,
+    21,
+    22
+   ],
+   "manual": [
+    {
+     "variable": "SPEI12",
+     "title": "PDSI and SPEI: drought indices",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#pdsi-and-spei-drought-indices",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#pdsi-y-spei-índices-de-sequía"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "figure",
+   "title": "¿Hay frondosas bajo el pinar? Subida del verdor de la primavera al verano y clases orientativas (sin validar)",
+   "caption": "A la izquierda, la amplitud del NDVI de Sentinel-2 (mediana de 15 de junio-31 de julio menos la de 1 de marzo-30 de abril, 2019-2025) en cada píxel de pinar; a la derecha, las clases orientativas que salen de ella, la altura del dosel y la distancia a frondosas de CORINE. En Sierra Nevada la amplitud se ordena por altitud y laderas (negativa en la cara norte, positiva en la sur): refleja la fenología del pinar y la nieve, no un sotobosque. En Guadarrama no cambia con la distancia a las frondosas. Las clases son una hipótesis para revisar en campo, no una recomendación.",
+   "tool": null,
+   "image": "files/figura_naturalizacion.png",
+   "file": "files/figura_naturalizacion.png",
+   "call": null,
+   "references": [
+    16
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "chart",
+   "chart": "table",
+   "title": "Sequía de 2017 en el pinar con más señal estacional («mixto») frente al de menos («puro») (NDVI de Landsat)",
+   "caption": "Dos zonas de 182 ha por parque emparejadas por altitud y orientación. En Sierra Nevada el NDVI de verano bajó un 4,7 % en el «mixto» y un 6,3 % en el «puro»; en Guadarrama subió (+3,2 % y +2,1 %). Diferencias de 1-2 puntos, sin peso con 3 años de referencia.",
+   "tool": "recovery_metrics",
+   "csv": "data/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31-2.csv",
+   "png": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31-2.png",
+   "unit": "",
+   "step": "annual",
+   "call": {
+    "tool": "recovery_metrics",
+    "args": {
+     "region": {
+      "file": "zonas_natural.gpkg",
+      "name_field": "region"
+     },
+     "variable": "NDVI",
+     "sensor": "Landsat",
+     "start": "2013-04-01",
+     "end": "2025-12-31",
+     "event": "2017-06-01",
+     "pairs": [
+      [
+       "pinar_mixto_sn",
+       "pinar_puro_sn"
+      ],
+      [
+       "pinar_mixto_gu",
+       "pinar_puro_gu"
+      ]
+     ],
+     "step": "annual",
+     "reference_years": 3,
+     "min_coverage": 0.5,
+     "season": [
+      "06-01",
+      "09-30"
+     ]
+    },
+    "python": "mo.recovery_metrics(region={\"file\": \"zonas_natural.gpkg\", \"name_field\": \"region\"}, variable=\"NDVI\", sensor=\"Landsat\", start=\"2013-04-01\", end=\"2025-12-31\", event=\"2017-06-01\", pairs=[[\"pinar_mixto_sn\", \"pinar_puro_sn\"], [\"pinar_mixto_gu\", \"pinar_puro_gu\"]], step=\"annual\", reference_years=3, min_coverage=0.5, season=[\"06-01\", \"09-30\"])"
+   },
+   "references": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    14,
+    15,
+    16,
+    19,
+    20
+   ],
+   "manual": [
+    {
+     "variable": "NDVI",
+     "title": "NDVI: Normalized Difference Vegetation Index",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#ndvi-normalized-difference-vegetation-index",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#ndvi-índice-de-vegetación-de-diferencia-normalizada"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "map",
+   "title": "Altura del dosel en Sierra Nevada (ETH, 2020)",
+   "caption": "Altura del dosel de 2020 (Lang et al. 2023) a 30 m: con ella se exigieron 5 m o más a los rodales tratados y al control. La mediana es de 17,0 m en el tratado y 18,0 m en el control.",
+   "tool": "download_image",
+   "cog": "maps/CANOPY_HEIGHT_ETH_median.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "value",
+     "label": "Canopy height",
+     "unit": "m",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 23.176376342773438,
+      "palette": [
+       "#ffffe5",
+       "#f7fcb9",
+       "#d9f0a3",
+       "#addd8e",
+       "#78c679",
+       "#41ab5d",
+       "#238443",
+       "#006837",
+       "#004529"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 34.95588684082031,
+      "p_low": 0.0,
+      "p_high": 23.176375789642357,
+      "mean": 8.508719717454003,
+      "count": 941622
+     }
+    }
+   ],
+   "band": "value",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "download_image",
+    "args": {
+     "region": {
+      "wdpa_id": 389011
+     },
+     "variable": "CANOPY_HEIGHT",
+     "sensor": "ETH",
+     "resolution": 30,
+     "crs": "EPSG:3035"
+    },
+    "python": "mo.download_image(region={\"wdpa_id\": 389011}, variable=\"CANOPY_HEIGHT\", sensor=\"ETH\", resolution=30, crs=\"EPSG:3035\")"
+   },
+   "crs": "EPSG:3035",
+   "proj4": "+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs",
+   "extent": [
+    3112770.0,
+    1645680.0,
+    3191550.0,
+    1673040.0
+   ],
+   "bounds": [
+    -3.572566,
+    36.920475,
+    -2.655632,
+    37.286822
+   ],
+   "size": [
+    2626,
+    912
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    9,
+    12,
+    16,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "CANOPY_HEIGHT",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "map",
+   "title": "Altura del dosel en la Sierra de Guadarrama (ETH, 2020)",
+   "caption": "Altura del dosel de 2020 a 30 m. La mediana es de 17,3 m en el tratado y 18,6 m en el control.",
+   "tool": "download_image",
+   "cog": "maps/CANOPY_HEIGHT_ETH_median-2.tif",
+   "nodata": -9999,
+   "bands": [
+    {
+     "name": "value",
+     "label": "Canopy height",
+     "unit": "m",
+     "legend": {
+      "type": "continuous",
+      "min": 0.0,
+      "max": 26.505464553833008,
+      "palette": [
+       "#ffffe5",
+       "#f7fcb9",
+       "#d9f0a3",
+       "#addd8e",
+       "#78c679",
+       "#41ab5d",
+       "#238443",
+       "#006837",
+       "#004529"
+      ],
+      "how": "stretched between the percentiles 1 and 99 of the values of the file"
+     },
+     "stats": {
+      "min": 0.0,
+      "max": 32.69729995727539,
+      "p_low": 0.0,
+      "p_high": 26.505464363098145,
+      "mean": 13.42575957021101,
+      "count": 382846
+     }
+    }
+   ],
+   "band": "value",
+   "significance": null,
+   "images": null,
+   "call": {
+    "tool": "download_image",
+    "args": {
+     "region": {
+      "wdpa_id": 555546231
+     },
+     "variable": "CANOPY_HEIGHT",
+     "sensor": "ETH",
+     "resolution": 30,
+     "crs": "EPSG:3035"
+    },
+    "python": "mo.download_image(region={\"wdpa_id\": 555546231}, variable=\"CANOPY_HEIGHT\", sensor=\"ETH\", resolution=30, crs=\"EPSG:3035\")"
+   },
+   "crs": "EPSG:3035",
+   "proj4": "+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs",
+   "extent": [
+    3129930.0,
+    2067420.0,
+    3168210.0,
+    2100450.0
+   ],
+   "bounds": [
+    -4.186973,
+    40.701552,
+    -3.674403,
+    41.058062
+   ],
+   "size": [
+    1276,
+    1101
+   ],
+   "resolution": 30.0,
+   "basemap": "pnoa",
+   "references": [
+    9,
+    12,
+    16,
+    21
+   ],
+   "manual": [
+    {
+     "variable": "CANOPY_HEIGHT",
+     "title": "CANOPY_HEIGHT and TREE_COVER: canopy height and tree cover",
+     "url": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Concepts#canopy_height-and-tree_cover-canopy-height-and-tree-cover",
+     "url_es": "https://github.com/monitoreo-obsnev/monitoreo/wiki/Conceptos#canopy_height-y-tree_cover-altura-del-dosel-y-cobertura-arbórea"
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "title": "Figure (PNG): Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2013-2025 (NDVI de Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 71991
+  },
+  {
+   "path": "data/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.csv",
+   "title": "Table (CSV): Métricas de la sequía de 2017 en el verdor de verano, tratado frente a control (NDVI de Landsat)",
+   "type": "CSV",
+   "bytes": 2047
+  },
+  {
+   "path": "files/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.png",
+   "title": "Figure (PNG): Humedad de verano de los rodales aclarados menos la del pinar sin cortas, 2013-2025 (LSWI de Landsat 8/9)",
+   "type": "PNG",
+   "bytes": 70913
+  },
+  {
+   "path": "data/recovery_LSWI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31.csv",
+   "title": "Table (CSV): Métricas de la sequía de 2017 en la humedad de verano, tratado frente a control (LSWI de Landsat)",
+   "type": "CSV",
+   "bytes": 2036
+  },
+  {
+   "path": "files/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.png",
+   "title": "Figure (PNG): Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2007-2016 (NDVI de Landsat 5, 7 y 8)",
+   "type": "PNG",
+   "bytes": 76843
+  },
+  {
+   "path": "data/recovery_NDVI_Landsat_2012-06-01_annual_2007-01-01_2016-12-31.csv",
+   "title": "Table (CSV): Métricas de la sequía de 2012 en el verdor de verano, tratado frente a control (NDVI de Landsat)",
+   "type": "CSV",
+   "bytes": 1936
+  },
+  {
+   "path": "files/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "title": "Figure (PNG): Verdor de verano de los rodales aclarados menos el del pinar sin cortas, 2018-2025 (NDVI de Sentinel-2)",
+   "type": "PNG",
+   "bytes": 63481
+  },
+  {
+   "path": "data/recovery_NDVI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.csv",
+   "title": "Table (CSV): Métricas de la sequía de 2022 en el verdor de verano, tratado frente a control (NDVI de Sentinel-2)",
+   "type": "CSV",
+   "bytes": 1874
+  },
+  {
+   "path": "data/recovery_MSI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.csv",
+   "title": "Table (CSV): Métricas de la sequía de 2022 en el estrés hídrico de verano, tratado frente a control (MSI de Sentinel-2)",
+   "type": "CSV",
+   "bytes": 1865
+  },
+  {
+   "path": "files/recovery_MSI_Sentinel-2_2022-06-01_annual_2018-06-01_2025-12-31.png",
+   "title": "Chart (PNG): Métricas de la sequía de 2022 en el estrés hídrico de verano, tratado frente a control (MSI de Sentinel-2)",
+   "type": "PNG",
+   "bytes": 61271
+  },
+  {
+   "path": "data/resumen_baci.csv",
+   "title": "Table (CSV): Tabla de todas las comparaciones tratado frente a control y pinar «mixto» frente a «puro»",
+   "type": "CSV",
+   "bytes": 34481
+  },
+  {
+   "path": "data/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31.csv",
+   "title": "Table (CSV): Sequía de 12 meses en Sierra Nevada (SPEI12 de SPEIbase, 2005-2024)",
+   "type": "CSV",
+   "bytes": 22579
+  },
+  {
+   "path": "files/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31.png",
+   "title": "Chart (PNG): Sequía de 12 meses en Sierra Nevada (SPEI12 de SPEIbase, 2005-2024)",
+   "type": "PNG",
+   "bytes": 78040
+  },
+  {
+   "path": "data/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31-2.csv",
+   "title": "Table (CSV): Sequía de 12 meses en la Sierra de Guadarrama (SPEI12 de SPEIbase, 2005-2024)",
+   "type": "CSV",
+   "bytes": 24293
+  },
+  {
+   "path": "files/SPEI12_SPEIbase_monthly_mean_2005-01-01_2024-12-31-2.png",
+   "title": "Chart (PNG): Sequía de 12 meses en la Sierra de Guadarrama (SPEI12 de SPEIbase, 2005-2024)",
+   "type": "PNG",
+   "bytes": 100633
+  },
+  {
+   "path": "files/figura_naturalizacion.png",
+   "title": "Figure (PNG): ¿Hay frondosas bajo el pinar? Subida del verdor de la primavera al verano y clases orientativas (sin validar)",
+   "type": "PNG",
+   "bytes": 208149
+  },
+  {
+   "path": "data/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31-2.csv",
+   "title": "Table (CSV): Sequía de 2017 en el pinar con más señal estacional («mixto») frente al de menos («puro») (NDVI de Landsat)",
+   "type": "CSV",
+   "bytes": 2065
+  },
+  {
+   "path": "files/recovery_NDVI_Landsat_2017-06-01_annual_2013-04-01_2025-12-31-2.png",
+   "title": "Chart (PNG): Sequía de 2017 en el pinar con más señal estacional («mixto») frente al de menos («puro») (NDVI de Landsat)",
+   "type": "PNG",
+   "bytes": 81785
+  },
+  {
+   "path": "maps/CANOPY_HEIGHT_ETH_median.tif",
+   "title": "Map (GeoTIFF): Altura del dosel en Sierra Nevada (ETH, 2020)",
+   "type": "GeoTIFF",
+   "bytes": 4186523
+  },
+  {
+   "path": "maps/CANOPY_HEIGHT_ETH_median-2.tif",
+   "title": "Map (GeoTIFF): Altura del dosel en la Sierra de Guadarrama (ETH, 2020)",
+   "type": "GeoTIFF",
+   "bytes": 1671971
+  }
+ ],
+ "software": {
+  "monitoreo": "0.3.101"
+ },
+ "references": [
+  {
+   "citation": "Beguería, S., Vicente Serrano, S. M., Reig-Gracia, F., & Latorre Garcés, B. (2024). SPEIbase v.2.10 [Data set]. DIGITAL.CSIC.",
+   "doi": "10.20350/digitalCSIC/16497",
+   "url": "https://doi.org/10.20350/digitalCSIC/16497"
+  },
+  {
+   "citation": "Beguería, S., Vicente-Serrano, S. M., Reig, F., & Latorre, B. (2014). Standardized precipitation evapotranspiration index (SPEI) revisited: Parameter fitting, evapotranspiration models, tools, datasets and drought monitoring. International Journal of Climatology, 34(10), 3001–3023.",
+   "doi": "10.1002/joc.3887",
+   "url": "https://doi.org/10.1002/joc.3887"
+  },
+  {
+   "citation": "Cleveland, R. B., Cleveland, W. S., McRae, J. E., & Terpenning, I. (1990). STL: A seasonal-trend decomposition procedure based on loess. Journal of Official Statistics, 6(1), 3–73. Fortran code of the authors:",
+   "doi": null,
+   "url": "https://netlib.org/a/stl"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (1999). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9C7I13B",
+   "url": "https://doi.org/10.5066/P9C7I13B"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2013). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9OGBGM6",
+   "url": "https://doi.org/10.5066/P9OGBGM6"
+  },
+  {
+   "citation": "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2 [Data set]. U.S. Geological Survey.",
+   "doi": "10.5066/P9IAXOVV",
+   "url": "https://doi.org/10.5066/P9IAXOVV"
+  },
+  {
+   "citation": "European Space Agency (2022). Sentinel-2 MSI Level-2A BOA Reflectance [Data set].",
+   "doi": "10.5270/S2_-znk9xsj",
+   "url": "https://doi.org/10.5270/S2_-znk9xsj"
+  },
+  {
+   "citation": "Foga, S., Scaramuzza, P. L., Guo, S., Zhu, Z., Dilley, R. D., Beckmann, T., Schmidt, G. L., Dwyer, J. L., Hughes, M. J., & Laue, B. (2017). Cloud detection algorithm comparison and validation for operational Landsat data products. Remote Sensing of Environment, 194, 379–390.",
+   "doi": "10.1016/j.rse.2017.03.026",
+   "url": "https://doi.org/10.1016/j.rse.2017.03.026"
+  },
+  {
+   "citation": "Gorelick, N., Hancher, M., Dixon, M., Ilyushchenko, S., Thau, D., & Moore, R. (2017). Google Earth Engine: Planetary-scale geospatial analysis for everyone. Remote Sensing of Environment, 202, 18–27.",
+   "doi": "10.1016/j.rse.2017.06.031",
+   "url": "https://doi.org/10.1016/j.rse.2017.06.031"
+  },
+  {
+   "citation": "Hunt, E. R., Jr., & Rock, B. N. (1989). Detection of changes in leaf water content using near- and middle-infrared reflectances. Remote Sensing of Environment, 30(1), 43–54.",
+   "doi": "10.1016/0034-4257(89)90046-1",
+   "url": "https://doi.org/10.1016/0034-4257(89)90046-1"
+  },
+  {
+   "citation": "Kendall, M. G. (1938). A new measure of rank correlation. Biometrika, 30(1–2), 81–93.",
+   "doi": "10.1093/biomet/30.1-2.81",
+   "url": "https://doi.org/10.1093/biomet/30.1-2.81"
+  },
+  {
+   "citation": "Lang, N., Jetz, W., Schindler, K., & Wegner, J. D. (2023). A high-resolution canopy height model of the Earth. Nature Ecology & Evolution, 7(11), 1778–1789.",
+   "doi": "10.1038/s41559-023-02206-6",
+   "url": "https://doi.org/10.1038/s41559-023-02206-6"
+  },
+  {
+   "citation": "Main-Knorn, M., Pflug, B., Louis, J., Debaecker, V., Müller-Wilm, U., & Gascon, F. (2017). Sen2Cor for Sentinel-2. In L. Bruzzone, F. Bovolo, & J. A. Benediktsson (Eds.), Image and Signal Processing for Remote Sensing XXIII. SPIE.",
+   "doi": "10.1117/12.2278218",
+   "url": "https://doi.org/10.1117/12.2278218"
+  },
+  {
+   "citation": "Mann, H. B. (1945). Nonparametric tests against trend. Econometrica, 13(3), 245–259.",
+   "doi": "10.2307/1907187",
+   "url": "https://doi.org/10.2307/1907187"
+  },
+  {
+   "citation": "Marcos, B., Gonçalves, J., Alcaraz-Segura, D., Cunha, M., & Honrado, J. P. (2023). Assessing the resilience of ecosystem functioning to wildfires using satellite-derived metrics of post-fire trajectories. Remote Sensing of Environment, 286, 113441.",
+   "doi": "10.1016/j.rse.2022.113441",
+   "url": "https://doi.org/10.1016/j.rse.2022.113441"
+  },
+  {
+   "citation": "Observatorio de Cambio Global de Sierra Nevada (2026). MonitorEO [Software]. Zenodo.",
+   "doi": "10.5281/zenodo.23814894",
+   "url": "https://doi.org/10.5281/zenodo.23814894"
+  },
+  {
+   "citation": "Pasquarella, V. J., Brown, C. F., Czerwinski, W., & Rucklidge, W. J. (2023). Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW) (pp. 2125–2135).",
+   "doi": "10.1109/CVPRW59228.2023.00206",
+   "url": "https://doi.org/10.1109/CVPRW59228.2023.00206"
+  },
+  {
+   "citation": "Roy, D. P., Kovalskyy, V., Zhang, H. K., Vermote, E. F., Yan, L., Kumar, S. S., & Egorov, A. (2016). Characterization of Landsat-7 to Landsat-8 reflective wavelength and normalized difference vegetation index continuity. Remote Sensing of Environment, 185, 57–70.",
+   "doi": "10.1016/j.rse.2015.12.024",
+   "url": "https://doi.org/10.1016/j.rse.2015.12.024"
+  },
+  {
+   "citation": "Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. Journal of the American Statistical Association, 63(324), 1379–1389.",
+   "doi": "10.1080/01621459.1968.10480934",
+   "url": "https://doi.org/10.1080/01621459.1968.10480934"
+  },
+  {
+   "citation": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment, 8(2), 127–150.",
+   "doi": "10.1016/0034-4257(79)90013-0",
+   "url": "https://doi.org/10.1016/0034-4257(79)90013-0"
+  },
+  {
+   "citation": "UNEP-WCMC & IUCN (2026). Protected Planet: The World Database on Protected Areas (WDPA) [On-line], November 2026. Cambridge, UK: UNEP-WCMC and IUCN.",
+   "doi": null,
+   "url": "https://www.protectedplanet.net"
+  },
+  {
+   "citation": "Vicente-Serrano, S. M., Beguería, S., & López-Moreno, J. I. (2010). A multiscalar drought index sensitive to global warming: The Standardized Precipitation Evapotranspiration Index. Journal of Climate, 23(7), 1696–1718.",
+   "doi": "10.1175/2009JCLI2909.1",
+   "url": "https://doi.org/10.1175/2009JCLI2909.1"
+  },
+  {
+   "citation": "Xiao, X., Zhang, Q., Braswell, B., Urbanski, S., Boles, S., Wofsy, S., Moore, B., & Ojima, D. (2004). Modeling gross primary production of temperate deciduous broadleaf forest using satellite images and climate data. Remote Sensing of Environment, 91(2), 256–270.",
+   "doi": "10.1016/j.rse.2004.03.010",
+   "url": "https://doi.org/10.1016/j.rse.2004.03.010"
+  }
+ ],
+ "credits": [
+  "Landsat Collection 2 Level-2 data courtesy of the U.S. Geological Survey",
+  "Contains modified Copernicus Sentinel data 2018-2025",
+  "SPEIbase (Beguería, Vicente Serrano, Reig-Gracia & Latorre Garcés, DIGITAL.CSIC), licence CC BY 4.0",
+  "Global canopy height 2020 of ETH Zurich (Lang et al. 2023), licence CC BY 4.0",
+  "PNOA orthophoto CC BY 4.0 scne.es (Instituto Geográfico Nacional, Spain)"
+ ]
+}

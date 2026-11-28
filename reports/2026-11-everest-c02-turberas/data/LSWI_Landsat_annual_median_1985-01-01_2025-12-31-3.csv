@@ -1,0 +1,122 @@
+region,date,value,n_pixels,n_images,variable,sensor,step,metric,stat,unit,scale_m
+affected,1985-07-01,0.08371473852495276,2106,3,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1986-07-01,0.11104973440924139,2107,3,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1987-07-01,0.08825816632271664,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1988-07-01,0.12028942747194368,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1989-07-01,0.11772418675195598,2106,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1990-07-01,0.1439848834487834,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1991-07-01,0.11561977934835312,2107,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1992-07-01,0.12440315825036949,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1993-07-01,0.1039979762098361,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1994-07-01,0.06648934836541856,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1995-07-01,0.05174827891771783,2104,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1996-07-01,0.13802410220808434,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1997-07-01,0.13269135273817284,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1998-07-01,0.14736074461585277,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,1999-07-01,0.04063773487646377,2107,10,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2000-07-01,0.0846760277383215,2107,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2001-07-01,0.13477323903893842,2107,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2002-07-01,0.123465937641647,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2003-07-01,0.11589232291492926,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2004-07-01,0.14582708324530846,2107,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2005-07-01,0.055735273917400865,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2006-07-01,0.06471173938342466,2107,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2007-07-01,0.10014767661823575,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2008-07-01,,0,0,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2009-07-01,0.12114336232243092,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2010-07-01,0.18181351766229173,2107,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2011-07-01,0.09622079518317646,2105,1,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2012-07-01,,0,0,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2013-07-01,0.1693383740854511,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2014-07-01,0.1128692989904271,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2015-07-01,0.09473103675959849,2106,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2016-07-01,0.12442279469839564,2106,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2017-07-01,0.0932306895863781,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2018-07-01,0.17687625373101273,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2019-07-01,0.11578275068465214,2107,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2020-07-01,0.13580026468484682,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2021-07-01,0.13646873649843444,2107,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2022-07-01,0.11053308373813084,2107,12,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2023-07-01,0.1329911491807565,2107,10,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2024-07-01,0.12821594011339743,2107,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected,2025-07-01,0.14061207763151207,2107,11,LSWI,Landsat,annual,median,mean,1,30.0
+control,1985-07-01,0.029632258036382083,90998,3,LSWI,Landsat,annual,median,mean,1,30.0
+control,1986-07-01,0.04958003437085319,93222,3,LSWI,Landsat,annual,median,mean,1,30.0
+control,1987-07-01,0.044257972558935224,93423,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1988-07-01,0.05762383952298382,93259,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1989-07-01,0.056925246775399466,93169,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,1990-07-01,0.058677336523031746,93196,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1991-07-01,0.06737916858244887,93351,4,LSWI,Landsat,annual,median,mean,1,30.0
+control,1992-07-01,0.0745916857712589,93564,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,1993-07-01,0.05890370744808085,93540,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1994-07-01,0.04347522850952282,93520,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1995-07-01,0.05400124490275432,91386,4,LSWI,Landsat,annual,median,mean,1,30.0
+control,1996-07-01,0.06052168425997425,92905,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,1997-07-01,0.05547699589668542,92868,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,1998-07-01,0.0555596880973316,93176,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,1999-07-01,0.0314924010713608,93272,10,LSWI,Landsat,annual,median,mean,1,30.0
+control,2000-07-01,0.03892155050888453,93304,11,LSWI,Landsat,annual,median,mean,1,30.0
+control,2001-07-01,0.050898818912825786,93749,11,LSWI,Landsat,annual,median,mean,1,30.0
+control,2002-07-01,0.051842053875668134,92801,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2003-07-01,0.05133168204681453,93299,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2004-07-01,0.057868118884946876,93280,4,LSWI,Landsat,annual,median,mean,1,30.0
+control,2005-07-01,0.03935073598798717,93376,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2006-07-01,0.035715011675142974,93028,4,LSWI,Landsat,annual,median,mean,1,30.0
+control,2007-07-01,0.045083138063704405,93309,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2008-07-01,,0,0,LSWI,Landsat,annual,median,mean,1,30.0
+control,2009-07-01,0.04184731884926037,93234,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2010-07-01,0.0846601400455322,93152,4,LSWI,Landsat,annual,median,mean,1,30.0
+control,2011-07-01,0.03728920021052816,90643,1,LSWI,Landsat,annual,median,mean,1,30.0
+control,2012-07-01,,0,0,LSWI,Landsat,annual,median,mean,1,30.0
+control,2013-07-01,0.03382935787026914,92975,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2014-07-01,0.018315293291482102,93028,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2015-07-01,0.01188042317469184,92676,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2016-07-01,0.025109364796473934,93322,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2017-07-01,0.02327797582194074,93341,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2018-07-01,0.04974184034262942,93419,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2019-07-01,0.025884583739890405,93678,6,LSWI,Landsat,annual,median,mean,1,30.0
+control,2020-07-01,0.03543634690546107,92847,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2021-07-01,0.04415423725405582,93074,5,LSWI,Landsat,annual,median,mean,1,30.0
+control,2022-07-01,0.02281601318414783,93749,12,LSWI,Landsat,annual,median,mean,1,30.0
+control,2023-07-01,0.04790699585561831,93584,10,LSWI,Landsat,annual,median,mean,1,30.0
+control,2024-07-01,0.0367691664493376,93581,11,LSWI,Landsat,annual,median,mean,1,30.0
+control,2025-07-01,0.03843260556655498,93534,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1985-07-01,0.05408248048857067,,3,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1986-07-01,0.0614697000383882,,3,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1987-07-01,0.04400019376378142,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1988-07-01,0.06266558794895986,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1989-07-01,0.06079893997655651,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1990-07-01,0.08530754692575165,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1991-07-01,0.048240610765904246,,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1992-07-01,0.049811472479110594,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1993-07-01,0.04509426876175525,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1994-07-01,0.023014119855895743,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1995-07-01,-0.0022529659850364925,,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1996-07-01,0.07750241794811008,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1997-07-01,0.07721435684148742,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1998-07-01,0.09180105651852118,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,1999-07-01,0.009145333805102969,,10,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2000-07-01,0.04575447722943697,,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2001-07-01,0.08387442012611264,,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2002-07-01,0.07162388376597886,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2003-07-01,0.06456064086811474,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2004-07-01,0.08795896436036159,,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2005-07-01,0.016384537929413696,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2006-07-01,0.028996727708281683,,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2007-07-01,0.05506453855453134,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2009-07-01,0.07929604347317054,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2010-07-01,0.09715337761675953,,4,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2011-07-01,0.0589315949726483,,1,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2013-07-01,0.13550901621518197,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2014-07-01,0.094554005698945,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2015-07-01,0.08285061358490664,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2016-07-01,0.0993134299019217,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2017-07-01,0.06995271376443736,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2018-07-01,0.12713441338838333,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2019-07-01,0.08989816694476174,,6,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2020-07-01,0.10036391777938575,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2021-07-01,0.09231449924437862,,5,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2022-07-01,0.087717070553983,,12,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2023-07-01,0.08508415332513819,,10,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2024-07-01,0.09144677366405983,,11,LSWI,Landsat,annual,median,mean,1,30.0
+affected - control,2025-07-01,0.10217947206495709,,11,LSWI,Landsat,annual,median,mean,1,30.0

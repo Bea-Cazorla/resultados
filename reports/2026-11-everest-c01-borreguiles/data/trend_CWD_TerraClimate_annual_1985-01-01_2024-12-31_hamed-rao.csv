@@ -1,0 +1,2 @@
+region,key,label,n,tau,z,p_value,significant,slope,intercept,first_year,last_year,n_ratio,r1,variable,sensor,step,metric,stat,test,unit,slope_unit,scale_m
+Sierra Nevada,all,year,40,0.31794871794871793,2.8894565710558964,0.0038590830841730584,True,3.0278376034852457,478.98175354087766,1985,2024,1.0,,CWD,TerraClimate,annual,sum,mean,hamed-rao,mm,mm year-1,4638.0
